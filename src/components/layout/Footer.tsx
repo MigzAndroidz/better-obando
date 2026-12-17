@@ -26,38 +26,39 @@ const Footer: React.FC = () => {
     url.startsWith('http://') || url.startsWith('https://');
 
   return (
-    <footer className="bg-slate-950 text-white border-t border-slate-900 mt-16">
-      <div className="container mx-auto px-4 pt-12 pb-8">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+    <footer className="mt-8 bg-bay text-on-bay on-bay">
+      <div className="h-1 bg-sun" aria-hidden />
+      <div className="mx-auto max-w-6xl px-4 pb-8 pt-10 sm:px-6">
+        <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4">
           <div>
-            <div className="flex items-center gap-3 mb-4">
+            <div className="mb-4 flex items-center gap-3">
               <img
                 src="/images/better-obando-logo.png"
-                alt="Better Obando Logo"
-                className="h-12 w-12 object-contain shrink-0"
+                alt=""
+                className="h-12 w-12 shrink-0 object-contain"
                 width={48}
                 height={48}
               />
               <div>
-                <div className="font-bold text-base text-white">
+                <div className="font-display text-lg font-semibold">
                   {t('site_name')}
                 </div>
-                <div className="text-xs text-slate-400">
+                <div className="text-sm text-on-bay/75">
                   Bayan ng Obando, Bulacan
                 </div>
               </div>
             </div>
-            <p className="text-slate-400 text-xs sm:text-sm mb-4 leading-relaxed">
+            <p className="mb-4 text-sm leading-relaxed text-on-bay/80">
               An independent, community-driven civic platform providing
               residents, businesses, and pilgrims of Obando with accessible
               information, hotlines, and public services.
             </p>
-            <div className="flex space-x-3">
+            <div className="flex gap-2">
               {footerNavigation.socialLinks.map(link => (
                 <a
                   key={link.label}
                   href={link.href}
-                  className="p-2 rounded-lg bg-slate-900 text-slate-400 hover:text-white hover:bg-primary-900 transition-colors"
+                  className="inline-flex h-11 w-11 items-center justify-center rounded-full bg-white/10 text-on-bay hover:bg-white/20"
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={link.label}
@@ -70,9 +71,9 @@ const Footer: React.FC = () => {
 
           {footerNavigation.mainSections.map(section => (
             <div key={section.title}>
-              <h3 className="text-sm font-bold uppercase tracking-wider text-slate-200 mb-4">
+              <h2 className="mb-3 font-display text-base font-semibold">
                 {section.title}
-              </h3>
+              </h2>
               <ul className="space-y-2">
                 {section.links.map(link => (
                   <li key={link.label}>
@@ -81,14 +82,14 @@ const Footer: React.FC = () => {
                         href={link.href}
                         target="_blank"
                         rel="noreferrer"
-                        className="text-slate-400 hover:text-primary-300 text-xs transition-colors"
+                        className="text-sm text-on-bay/80 hover:text-on-bay hover:underline"
                       >
                         {link.label}
                       </a>
                     ) : (
                       <Link
                         to={link.href}
-                        className="text-slate-400 hover:text-primary-300 text-xs transition-colors"
+                        className="text-sm text-on-bay/80 hover:text-on-bay hover:underline"
                       >
                         {link.label}
                       </Link>
@@ -100,32 +101,23 @@ const Footer: React.FC = () => {
           ))}
         </div>
 
-        <div className="border-t border-slate-900 mt-10 pt-6 flex flex-col md:flex-row justify-between items-center text-xs text-slate-500">
-          <p className="mb-3 md:mb-0">{t('footer.copyright')}</p>
-          <div className="flex space-x-4">
-            <Link
-              to="/about"
-              className="hover:text-slate-300 transition-colors"
-            >
+        <div className="mt-10 flex flex-col gap-3 border-t border-white/15 pt-6 text-sm text-on-bay/70 sm:flex-row sm:items-center sm:justify-between">
+          <p>{t('footer.copyright')}</p>
+          <div className="flex flex-wrap gap-x-4 gap-y-2">
+            <Link to="/about" className="hover:text-on-bay">
               About
             </Link>
-            <Link
-              to="/barangays"
-              className="hover:text-slate-300 transition-colors"
-            >
+            <Link to="/barangays" className="hover:text-on-bay">
               Barangays
             </Link>
-            <Link
-              to="/community-tools"
-              className="hover:text-slate-300 transition-colors"
-            >
+            <Link to="/community-tools" className="hover:text-on-bay">
               Hotlines & Tools
             </Link>
             <a
               href="https://bettergov.ph"
               target="_blank"
               rel="noreferrer"
-              className="text-primary-400 hover:underline"
+              className="font-semibold text-sun hover:underline"
             >
               BetterGov.ph
             </a>

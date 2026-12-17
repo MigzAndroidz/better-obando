@@ -1,4 +1,5 @@
 import { cn } from '../../lib/utils';
+
 export default function Section({
   children,
   className,
@@ -9,8 +10,8 @@ export default function Section({
   id?: string;
 }) {
   return (
-    <section className={cn('py-12 bg-white', className)} id={id}>
-      <div className={cn('container mx-auto px-4', className)}>{children}</div>
+    <section className={cn('bg-sand py-10 sm:py-14', className)} id={id}>
+      <div className="mx-auto w-full max-w-6xl px-4 sm:px-6">{children}</div>
     </section>
   );
 }

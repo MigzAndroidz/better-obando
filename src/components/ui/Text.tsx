@@ -1,3 +1,5 @@
+import { cn } from '../../lib/utils';
+
 export function Text({
   size = 'md',
   transform = 'none',
@@ -9,14 +11,25 @@ export function Text({
   className?: string;
   children: React.ReactNode;
 }) {
+  const sizes = {
+    sm: 'text-sm',
+    md: 'text-base',
+    lg: 'text-lg',
+  };
   const transformClasses = {
     none: '',
     uppercase: 'uppercase',
     lowercase: 'lowercase',
   };
+
   return (
     <p
-      className={`text-${size} mb-2 max-w-lg ${transformClasses[transform]} ${className}`}
+      className={cn(
+        'mb-2 text-muted leading-relaxed',
+        sizes[size],
+        transformClasses[transform],
+        className
+      )}
     >
       {children}
     </p>

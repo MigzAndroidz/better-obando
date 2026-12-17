@@ -65,16 +65,16 @@ export default function GovernmentStructureView() {
     <div className="pb-16 space-y-16">
       {/* 1. Header / Hero Section */}
       <section className="text-center pt-6 sm:pt-10 pb-4">
-        <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-primary-100/80 text-primary-800 border border-primary-200/60 mb-4 shadow-xs">
-          <Landmark className="h-3.5 w-3.5 text-primary-700" />
+        <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-shore text-link border border-net mb-4 shadow-xs">
+          <Landmark className="h-3.5 w-3.5 text-link" />
           <span>Government Structure</span>
         </div>
 
-        <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 tracking-tight">
+        <h1 className="text-3xl sm:text-4xl lg:text-5xl font-display font-semibold text-ink tracking-tight">
           Government Structure & Officials
         </h1>
 
-        <p className="text-base sm:text-lg text-gray-600 max-w-2xl mx-auto mt-3 leading-relaxed">
+        <p className="text-base sm:text-lg text-muted max-w-2xl mx-auto mt-3 leading-relaxed">
           Meet the leadership, legislative council, and administrative offices
           serving the Municipality of Obando, Bulacan.
         </p>
@@ -83,30 +83,30 @@ export default function GovernmentStructureView() {
         <div className="flex flex-wrap justify-center gap-2.5 mt-6">
           <a
             href="#executive"
-            className="px-4 py-2 text-xs font-bold rounded-xl bg-white hover:bg-primary-50 text-gray-700 hover:text-primary-800 border border-gray-200 hover:border-primary-300 transition-all shadow-xs inline-flex items-center gap-1.5"
+            className="inline-flex min-h-11 items-center gap-1.5 rounded-full border border-net bg-foam px-4 text-sm font-semibold text-ink hover:border-lagoon hover:text-link"
           >
-            <Star className="h-3.5 w-3.5 text-accent-500" />
+            <Star className="h-3.5 w-3.5 text-accent-700" />
             Executive Branch
           </a>
           <a
             href="#legislative"
-            className="px-4 py-2 text-xs font-bold rounded-xl bg-white hover:bg-primary-50 text-gray-700 hover:text-primary-800 border border-gray-200 hover:border-primary-300 transition-all shadow-xs inline-flex items-center gap-1.5"
+            className="inline-flex min-h-11 items-center gap-1.5 rounded-full border border-net bg-foam px-4 text-sm font-semibold text-ink hover:border-lagoon hover:text-link"
           >
-            <Landmark className="h-3.5 w-3.5 text-primary-600" />
+            <Landmark className="h-3.5 w-3.5 text-link" />
             Legislative Council
           </a>
           <a
             href="#offices"
-            className="px-4 py-2 text-xs font-bold rounded-xl bg-white hover:bg-primary-50 text-gray-700 hover:text-primary-800 border border-gray-200 hover:border-primary-300 transition-all shadow-xs inline-flex items-center gap-1.5"
+            className="inline-flex min-h-11 items-center gap-1.5 rounded-full border border-net bg-foam px-4 text-sm font-semibold text-ink hover:border-lagoon hover:text-link"
           >
-            <Building2 className="h-3.5 w-3.5 text-primary-600" />
+            <Building2 className="h-3.5 w-3.5 text-link" />
             Key Municipal Offices
           </a>
           <Link
             to="/government/transparency-documents/citizens-charter"
-            className="px-4 py-2 text-xs font-bold rounded-xl bg-primary-50 hover:bg-primary-100 text-primary-800 border border-primary-200 transition-all shadow-xs inline-flex items-center gap-1.5"
+            className="inline-flex min-h-11 items-center gap-1.5 rounded-full border border-lagoon bg-shore px-4 text-sm font-semibold text-link"
           >
-            <FileText className="h-3.5 w-3.5 text-primary-600" />
+            <FileText className="h-3.5 w-3.5 text-link" />
             Citizen's Charter
           </Link>
         </div>
@@ -115,14 +115,14 @@ export default function GovernmentStructureView() {
       {/* 2. Executive Branch Section */}
       <section id="executive" className="scroll-mt-24">
         <div className="text-center mb-8">
-          <div className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider bg-primary-900 text-accent-400 border border-primary-800 shadow-xs mb-3">
+          <div className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider bg-bay text-accent-400 border border-bay shadow-xs mb-3">
             <Star className="h-3.5 w-3.5 fill-accent-400 text-accent-400" />
             <span>Executive Branch</span>
           </div>
-          <h2 className="text-2xl sm:text-3xl font-extrabold text-gray-900">
+          <h2 className="text-2xl sm:text-3xl font-display font-semibold text-ink">
             Executive Branch
           </h2>
-          <p className="text-sm text-gray-600 mt-1 max-w-xl mx-auto">
+          <p className="text-sm text-muted mt-1 max-w-xl mx-auto">
             The executive officials leading the governance and frontline public
             administration of Obando
           </p>
@@ -134,16 +134,10 @@ export default function GovernmentStructureView() {
             return (
               <div
                 key={official.id}
-                className="rounded-2xl border border-gray-200/90 shadow-sm hover:shadow-md transition-all overflow-hidden bg-white flex flex-col justify-between"
+                className="rounded-2xl border border-net shadow-sm hover:shadow-md transition-all overflow-hidden bg-foam flex flex-col justify-between"
               >
                 {/* Header Banner */}
-                <div
-                  className={`p-6 text-center text-white ${
-                    isMayor
-                      ? 'bg-gradient-to-br from-[#082F65] via-[#032759] to-[#011D42]'
-                      : 'bg-gradient-to-br from-[#0A3F7A] via-[#032759] to-[#026C80]'
-                  }`}
-                >
+                <div className="bg-bay p-6 text-center text-on-bay">
                   <span className="inline-block px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-white/15 text-white border border-white/20 mb-2.5">
                     {official.roleBadge}
                   </span>
@@ -156,13 +150,13 @@ export default function GovernmentStructureView() {
                 </div>
 
                 {/* Body Details */}
-                <div className="p-6 space-y-3 bg-white flex-grow flex flex-col justify-between">
+                <div className="p-6 space-y-3 bg-foam flex-grow flex flex-col justify-between">
                   <div className="space-y-2.5">
                     <a
                       href={`mailto:${official.email}`}
-                      className="bg-slate-50 hover:bg-primary-50/70 border border-slate-200/80 hover:border-primary-200 rounded-xl p-3.5 flex items-center gap-3 text-sm text-gray-700 hover:text-primary-900 transition-colors group"
+                      className="bg-shore hover:bg-shore border border-net hover:border-lagoon rounded-xl p-3.5 flex items-center gap-3 text-sm text-muted hover:text-link transition-colors group"
                     >
-                      <div className="p-1.5 rounded-lg bg-white border border-gray-100 text-primary-600 group-hover:bg-primary-600 group-hover:text-white transition-colors shrink-0">
+                      <div className="p-1.5 rounded-lg bg-foam border border-net text-link group-hover:bg-lagoon group-hover:text-white transition-colors shrink-0">
                         <Mail className="h-4 w-4" />
                       </div>
                       <span className="font-medium truncate">
@@ -172,16 +166,16 @@ export default function GovernmentStructureView() {
 
                     <a
                       href={`tel:${official.phone.replace(/[^0-9]/g, '')}`}
-                      className="bg-slate-50 hover:bg-primary-50/70 border border-slate-200/80 hover:border-primary-200 rounded-xl p-3.5 flex items-center gap-3 text-sm text-gray-700 hover:text-primary-900 transition-colors group"
+                      className="bg-shore hover:bg-shore border border-net hover:border-lagoon rounded-xl p-3.5 flex items-center gap-3 text-sm text-muted hover:text-link transition-colors group"
                     >
-                      <div className="p-1.5 rounded-lg bg-white border border-gray-100 text-primary-600 group-hover:bg-primary-600 group-hover:text-white transition-colors shrink-0">
+                      <div className="p-1.5 rounded-lg bg-foam border border-net text-link group-hover:bg-lagoon group-hover:text-white transition-colors shrink-0">
                         <Phone className="h-4 w-4" />
                       </div>
                       <span className="font-medium">{official.phone}</span>
                     </a>
 
-                    <div className="bg-slate-50 border border-slate-200/80 rounded-xl p-3.5 flex items-center gap-3 text-sm text-gray-700">
-                      <div className="p-1.5 rounded-lg bg-white border border-gray-100 text-primary-600 shrink-0">
+                    <div className="bg-shore border border-net rounded-xl p-3.5 flex items-center gap-3 text-sm text-muted">
+                      <div className="p-1.5 rounded-lg bg-foam border border-net text-link shrink-0">
                         <Clock className="h-4 w-4" />
                       </div>
                       <span className="font-medium">{official.hours}</span>
@@ -189,10 +183,10 @@ export default function GovernmentStructureView() {
                   </div>
 
                   {official.departmentSlug && (
-                    <div className="pt-3 border-t border-gray-100 mt-4">
+                    <div className="pt-3 border-t border-net mt-4">
                       <Link
                         to={official.departmentSlug}
-                        className="text-xs font-bold text-primary-700 hover:text-primary-900 inline-flex items-center justify-between w-full p-2 rounded-lg hover:bg-primary-50 transition-colors"
+                        className="text-xs font-bold text-link hover:text-link inline-flex items-center justify-between w-full p-2 rounded-lg hover:bg-shore transition-colors"
                       >
                         <span>
                           {isMayor
@@ -217,10 +211,10 @@ export default function GovernmentStructureView() {
             <Landmark className="h-3.5 w-3.5 text-accent-400" />
             <span>Legislative Branch</span>
           </div>
-          <h2 className="text-2xl sm:text-3xl font-extrabold text-gray-900">
+          <h2 className="text-2xl sm:text-3xl font-display font-semibold text-ink">
             Sangguniang Bayan Members
           </h2>
-          <p className="text-sm text-gray-600 mt-1 max-w-xl mx-auto">
+          <p className="text-sm text-muted mt-1 max-w-xl mx-auto">
             The municipal councilors enacting ordinances and serving the people
             of Obando
           </p>
@@ -234,7 +228,7 @@ export default function GovernmentStructureView() {
             return (
               <div
                 key={member.id}
-                className={`bg-white rounded-2xl p-5 border border-gray-200/90 shadow-xs hover:shadow-md transition-all flex flex-col justify-between ${
+                className={`bg-foam rounded-2xl p-5 border border-net shadow-xs hover:shadow-md transition-all flex flex-col justify-between ${
                   isAbc
                     ? 'border-l-4 border-l-emerald-600'
                     : isSk
@@ -243,7 +237,7 @@ export default function GovernmentStructureView() {
                 }`}
               >
                 <div>
-                  <h3 className="font-bold text-gray-900 text-base sm:text-lg leading-snug">
+                  <h3 className="font-bold text-ink text-base sm:text-lg leading-snug">
                     {member.name}
                   </h3>
 
@@ -257,7 +251,7 @@ export default function GovernmentStructureView() {
                         {member.roleBadge}
                       </span>
                     ) : (
-                      <span className="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-primary-50 text-primary-800 border border-primary-200/60">
+                      <span className="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-shore text-link border border-net">
                         {member.roleBadge}
                       </span>
                     )}
@@ -265,7 +259,7 @@ export default function GovernmentStructureView() {
                 </div>
 
                 {member.committee && (
-                  <p className="text-xs text-gray-500 mt-4 pt-3 border-t border-gray-100 leading-relaxed">
+                  <p className="text-xs text-muted mt-4 pt-3 border-t border-net leading-relaxed">
                     {member.committee}
                   </p>
                 )}
@@ -278,14 +272,14 @@ export default function GovernmentStructureView() {
       {/* 4. Municipal Offices / Department Heads Section */}
       <section id="offices" className="scroll-mt-24">
         <div className="text-center mb-8">
-          <div className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider bg-primary-900 text-white border border-primary-800 shadow-xs mb-3">
+          <div className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider bg-bay text-white border border-bay shadow-xs mb-3">
             <Building2 className="h-3.5 w-3.5 text-accent-400" />
             <span>Municipal Offices</span>
           </div>
-          <h2 className="text-2xl sm:text-3xl font-extrabold text-gray-900">
+          <h2 className="text-2xl sm:text-3xl font-display font-semibold text-ink">
             Department Heads & Key Offices
           </h2>
-          <p className="text-sm text-gray-600 mt-1 max-w-xl mx-auto">
+          <p className="text-sm text-muted mt-1 max-w-xl mx-auto">
             Municipal departments and regulatory frontline offices providing
             direct public services
           </p>
@@ -295,38 +289,38 @@ export default function GovernmentStructureView() {
           {MUNICIPAL_OFFICES.map((office: MunicipalOffice) => (
             <div
               key={office.id}
-              className="flex bg-white rounded-2xl border border-gray-200/90 shadow-xs hover:shadow-md transition-all overflow-hidden group"
+              className="flex bg-foam rounded-2xl border border-net shadow-xs hover:shadow-md transition-all overflow-hidden group"
             >
               {/* Left Vertical Icon Strip */}
-              <div className="w-14 sm:w-16 bg-gradient-to-b from-[#082F65] via-[#032759] to-[#011D42] flex items-center justify-center shrink-0">
+              <div className="flex w-14 shrink-0 items-center justify-center bg-bay sm:w-16">
                 {getOfficeIcon(office.iconName)}
               </div>
 
               {/* Right Content Area */}
               <div className="p-4 sm:p-5 flex-1 flex flex-col justify-between">
                 <div>
-                  <h3 className="font-bold text-gray-900 text-base leading-snug group-hover:text-primary-700 transition-colors">
+                  <h3 className="font-bold text-ink text-base leading-snug group-hover:text-link transition-colors">
                     {office.name}
                   </h3>
-                  <p className="text-xs text-gray-500 mt-1 leading-relaxed line-clamp-2">
+                  <p className="text-xs text-muted mt-1 leading-relaxed line-clamp-2">
                     {office.description}
                   </p>
                 </div>
 
-                <div className="mt-3.5 pt-3 border-t border-gray-100 space-y-1.5 text-xs text-gray-600">
+                <div className="mt-3.5 pt-3 border-t border-net space-y-1.5 text-xs text-muted">
                   <div className="flex items-center gap-1.5 truncate">
-                    <Phone className="h-3.5 w-3.5 text-primary-600 shrink-0" />
+                    <Phone className="h-3.5 w-3.5 text-link shrink-0" />
                     <span>{office.phone}</span>
                   </div>
                   <div className="flex items-center gap-1.5 truncate">
-                    <Mail className="h-3.5 w-3.5 text-primary-600 shrink-0" />
+                    <Mail className="h-3.5 w-3.5 text-link shrink-0" />
                     <span className="truncate">{office.email}</span>
                   </div>
 
                   <div className="pt-2">
                     <Link
                       to={office.serviceLink}
-                      className="inline-flex items-center gap-1 text-xs font-bold text-primary-600 hover:text-primary-800 transition-colors"
+                      className="inline-flex items-center gap-1 text-xs font-bold text-link hover:text-link transition-colors"
                     >
                       <span>→ {office.serviceLinkText}</span>
                     </Link>
@@ -339,7 +333,7 @@ export default function GovernmentStructureView() {
       </section>
 
       {/* 5. Civic Accountability & Transparency Notice */}
-      <section className="rounded-2xl p-6 sm:p-8 bg-gradient-to-br from-primary-900 to-[#032759] text-white shadow-md flex flex-col md:flex-row items-center justify-between gap-6">
+      <section className="on-bay flex flex-col items-center justify-between gap-6 rounded-3xl bg-bay p-6 text-on-bay sm:p-8 md:flex-row">
         <div>
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-accent-500/20 text-accent-400 border border-accent-400/30 mb-3">
             <ShieldCheck className="h-4 w-4" />
@@ -348,7 +342,7 @@ export default function GovernmentStructureView() {
           <h3 className="text-xl sm:text-2xl font-bold">
             Obando Citizen's Charter & Full Disclosure
           </h3>
-          <p className="text-xs sm:text-sm text-primary-200 max-w-2xl mt-1.5 leading-relaxed">
+          <p className="mt-1.5 max-w-2xl text-sm leading-relaxed text-on-bay/80 sm:text-base">
             All municipal procedures, statutory turnaround times, and official
             fees comply with RA 11032 (Ease of Doing Business and Efficient
             Government Service Delivery Act) and the DILG Full Disclosure
@@ -359,7 +353,7 @@ export default function GovernmentStructureView() {
         <div className="flex flex-col sm:flex-row gap-3 shrink-0">
           <Link
             to="/government/transparency-documents/citizens-charter"
-            className="px-5 py-2.5 rounded-xl bg-accent-500 hover:bg-accent-600 text-gray-950 font-bold text-xs transition-all shadow-sm text-center inline-flex items-center justify-center gap-1.5"
+            className="btn btn-solid"
           >
             <span>Citizen's Charter</span>
             <ChevronRight className="h-4 w-4" />
@@ -368,7 +362,7 @@ export default function GovernmentStructureView() {
             href="https://obando.gov.ph"
             target="_blank"
             rel="noreferrer"
-            className="px-5 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white font-semibold text-xs border border-white/20 transition-all text-center inline-flex items-center justify-center gap-1.5"
+            className="btn btn-foam"
           >
             <span>Official Portal</span>
             <ExternalLink className="h-3.5 w-3.5" />

@@ -210,8 +210,8 @@ export const TableWithToggle = ({
           onClick={() => setViewMode('table')}
           className={`px-3 py-2 text-sm font-medium rounded-md transition-colors flex items-center gap-2 ${
             viewMode === 'table'
-              ? 'bg-blue-600 text-white'
-              : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
+              ? 'bg-lagoon text-white'
+              : 'bg-shore text-muted hover:bg-foam'
           }`}
         >
           <Table size={16} />
@@ -221,8 +221,8 @@ export const TableWithToggle = ({
           onClick={() => setViewMode('list')}
           className={`px-3 py-2 text-sm font-medium rounded-md transition-colors flex items-center gap-2 ${
             viewMode === 'list'
-              ? 'bg-blue-600 text-white'
-              : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
+              ? 'bg-lagoon text-white'
+              : 'bg-shore text-muted hover:bg-foam'
           }`}
         >
           <List size={16} />
@@ -250,7 +250,7 @@ export const TableWithToggle = ({
             tableData.rows.map((row, index) => (
               <div
                 key={index}
-                className="bg-white border border-gray-200 rounded-lg p-4 shadow-sm mx-2 sm:mx-0"
+                className="bg-foam border border-net rounded-lg p-4 shadow-sm mx-2 sm:mx-0"
               >
                 <div className="grid gap-3">
                   {tableData.headers.map((header, headerIndex) => (
@@ -258,10 +258,10 @@ export const TableWithToggle = ({
                       key={headerIndex}
                       className="flex flex-col sm:flex-row sm:items-center"
                     >
-                      <div className="font-semibold text-gray-800 text-sm mb-1 sm:mb-0 sm:w-1/3 sm:pr-4">
+                      <div className="font-semibold text-ink text-sm mb-1 sm:mb-0 sm:w-1/3 sm:pr-4">
                         {header}:
                       </div>
-                      <div className="text-gray-700 text-sm sm:w-2/3">
+                      <div className="text-muted text-sm sm:w-2/3">
                         {row[header] || ''}
                       </div>
                     </div>

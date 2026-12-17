@@ -52,7 +52,7 @@ const Government: React.FC = () => {
           description="Meet the executive leadership, Sangguniang Bayan councilors, and municipal frontline departments serving the Municipality of Obando, Bulacan."
           keywords="Obando municipal government, mayor Leonardo Ding Valeda, vice mayor Rowell Rillera, sangguniang bayan, municipal council, Obando Bulacan departments"
         />
-        <Section className="py-6 sm:py-8 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <Section className="py-8 sm:py-10">
           <Breadcrumbs className="mb-4" />
           <GovernmentStructureView />
         </Section>
@@ -83,9 +83,9 @@ const Government: React.FC = () => {
       />
       <Section className="p-3 mb-12">
         <Breadcrumbs className="mb-8" />
-        {Icon && <Icon className="h-8 w-8 mb-4 text-primary-600 rounded-md" />}
+        {Icon && <Icon className="h-8 w-8 mb-4 text-link rounded-md" />}
         <Heading>{categoryData.category || category}</Heading>
-        <Text className="text-gray-600 mb-6">{categoryData.description}</Text>
+        <Text className="text-muted mb-6">{categoryData.description}</Text>
 
         {loading ? (
           <div className="flex justify-center items-center p-8">
@@ -97,7 +97,7 @@ const Government: React.FC = () => {
               <Heading level={3}>{categoryIndex.title}</Heading>
             )}
             {categoryIndex.description && (
-              <Text className="text-gray-600 mb-4">
+              <Text className="text-muted mb-4">
                 {categoryIndex.description}
               </Text>
             )}
@@ -108,14 +108,14 @@ const Government: React.FC = () => {
                   <Card key={subcategory.slug} hoverable>
                     <Link
                       to={`/government/${category}/${subcategory.slug}`}
-                      className="block p-6 hover:bg-gray-50 transition-colors"
+                      className="block p-6 hover:bg-shore transition-colors"
                     >
                       <CardContent>
                         <Heading level={4} className="mb-2">
                           {subcategory.name}
                         </Heading>
                         {subcategory.description && (
-                          <Text className="text-gray-600 text-sm">
+                          <Text className="text-muted text-sm">
                             {subcategory.description}
                           </Text>
                         )}
@@ -130,14 +130,14 @@ const Government: React.FC = () => {
                   <Card key={subcategory.slug} hoverable>
                     <Link
                       to={`/government/${category}/${subcategory.slug}`}
-                      className="block p-6 hover:bg-gray-50 transition-colors"
+                      className="block p-6 hover:bg-shore transition-colors"
                     >
                       <CardContent>
                         <Heading level={4} className="mb-2">
                           {subcategory.name}
                         </Heading>
                         {subcategory.description && (
-                          <Text className="text-gray-600 text-sm">
+                          <Text className="text-muted text-sm">
                             {subcategory.description}
                           </Text>
                         )}

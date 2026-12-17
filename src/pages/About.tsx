@@ -28,19 +28,19 @@ export default function About() {
           <img
             src="/images/better-obando-logo.png"
             alt="Better Obando Emblem"
-            className="h-20 w-20 sm:h-24 sm:w-24 rounded-full shadow-md shrink-0 border border-primary-100 bg-[#032759]"
+            className="h-20 w-20 sm:h-24 sm:w-24 rounded-full shadow-md shrink-0 border border-net bg-[#032759]"
           />
           <div className="max-w-2xl">
-            <div className="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-primary-100 text-primary-700 mb-3">
+            <div className="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-shore text-link mb-3">
               Civic Technology Initiative
             </div>
             <Heading
               level={1}
-              className="text-3xl sm:text-4xl font-extrabold text-gray-900 mb-3"
+              className="text-3xl sm:text-4xl font-display font-semibold text-ink mb-3"
             >
               About Better Obando
             </Heading>
-            <Text className="text-lg text-gray-700 leading-relaxed">
+            <Text className="text-lg text-muted leading-relaxed">
               Better Obando is an independent, volunteer-led civic tech project
               designed to make public services, barangay directories, and local
               municipal procedures accessible, clear, and easy to use for all
@@ -50,15 +50,15 @@ export default function About() {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
-          <Card className="border border-gray-200 bg-white">
+          <Card className="border border-net bg-foam">
             <CardContent className="p-6">
-              <div className="p-2.5 rounded-xl bg-primary-50 text-primary-600 w-fit mb-4">
+              <div className="p-2.5 rounded-xl bg-shore text-link w-fit mb-4">
                 <Code2 className="h-6 w-6" />
               </div>
-              <h3 className="font-bold text-gray-900 text-lg mb-2">
+              <h3 className="font-bold text-ink text-lg mb-2">
                 Open Source & Public Domain
               </h3>
-              <p className="text-sm text-gray-600 leading-relaxed">
+              <p className="text-sm text-muted leading-relaxed">
                 All software and structured content on this portal are openly
                 built, free to audit, and created in the public interest to
                 serve current and future generations.
@@ -66,15 +66,15 @@ export default function About() {
             </CardContent>
           </Card>
 
-          <Card className="border border-gray-200 bg-white">
+          <Card className="border border-net bg-foam">
             <CardContent className="p-6">
               <div className="p-2.5 rounded-xl bg-accent-50 text-accent-700 w-fit mb-4">
                 <Users className="h-6 w-6" />
               </div>
-              <h3 className="font-bold text-gray-900 text-lg mb-2">
+              <h3 className="font-bold text-ink text-lg mb-2">
                 Community-Driven
               </h3>
-              <p className="text-sm text-gray-600 leading-relaxed">
+              <p className="text-sm text-muted leading-relaxed">
                 Maintained by passionate local technologists, civic advocates,
                 and students in partnership with the nationwide BetterGov.ph
                 grassroots movement.
@@ -82,15 +82,15 @@ export default function About() {
             </CardContent>
           </Card>
 
-          <Card className="border border-gray-200 bg-white">
+          <Card className="border border-net bg-foam">
             <CardContent className="p-6">
               <div className="p-2.5 rounded-xl bg-emerald-50 text-emerald-600 w-fit mb-4">
                 <ShieldCheck className="h-6 w-6" />
               </div>
-              <h3 className="font-bold text-gray-900 text-lg mb-2">
+              <h3 className="font-bold text-ink text-lg mb-2">
                 Verified & Up-to-Date
               </h3>
-              <p className="text-sm text-gray-600 leading-relaxed">
+              <p className="text-sm text-muted leading-relaxed">
                 We ground requirements, citizen procedures, and hotlines
                 directly on official municipal ordinances, national agency
                 directives, and on-the-ground verifications.
@@ -98,15 +98,15 @@ export default function About() {
             </CardContent>
           </Card>
 
-          <Card className="border border-gray-200 bg-white">
+          <Card className="border border-net bg-foam">
             <CardContent className="p-6">
               <div className="p-2.5 rounded-xl bg-red-50 text-red-600 w-fit mb-4">
                 <Heart className="h-6 w-6" />
               </div>
-              <h3 className="font-bold text-gray-900 text-lg mb-2">
+              <h3 className="font-bold text-ink text-lg mb-2">
                 Tailored for Obando
               </h3>
-              <p className="text-sm text-gray-600 leading-relaxed">
+              <p className="text-sm text-muted leading-relaxed">
                 From high-tide advisories to information on all 11 barangays and
                 the historic Obando Fertility Dance, our tools address the
                 unique geography and culture of Obando.
@@ -116,11 +116,11 @@ export default function About() {
         </div>
 
         {/* Public Disclaimer & Transparency */}
-        <div className="bg-gray-100 rounded-2xl p-6 md:p-8 mb-12 text-gray-800 text-sm leading-relaxed border border-gray-200">
-          <h4 className="font-bold text-base text-gray-900 mb-2">
+        <div className="bg-shore rounded-2xl p-6 md:p-8 mb-12 text-ink text-sm leading-relaxed border border-net">
+          <h4 className="font-bold text-base text-ink mb-2">
             Public Notice & Disclaimer
           </h4>
-          <p className="text-gray-600 mb-3">
+          <p className="text-muted mb-3">
             Better Obando is a community-run civic technology portal affiliated
             with the BetterGov.ph initiative. While we coordinate with public
             officials and strive for absolute accuracy, this platform is not an
@@ -128,13 +128,13 @@ export default function About() {
             filings, official seals, and certified vital statistics, please
             consult the Obando Municipal Hall in Brgy. Paliwas.
           </p>
-          <p className="text-gray-600">
+          <p className="text-muted">
             Official Municipal Website:{' '}
             <a
               href="https://obando.gov.ph"
               target="_blank"
               rel="noreferrer"
-              className="text-primary-600 hover:underline font-medium inline-flex items-center gap-1"
+              className="text-link hover:underline font-medium inline-flex items-center gap-1"
             >
               obando.gov.ph <ExternalLink className="h-3 w-3" />
             </a>
@@ -142,12 +142,12 @@ export default function About() {
         </div>
 
         {/* Call to action */}
-        <div className="bg-primary-900 text-white rounded-2xl p-8 flex flex-col md:flex-row items-center justify-between gap-6">
+        <div className="on-bay flex flex-col items-start justify-between gap-6 rounded-3xl bg-bay p-8 text-on-bay md:flex-row md:items-center">
           <div>
-            <h3 className="text-xl font-bold mb-2">
+            <h3 className="mb-2 font-display text-2xl font-semibold">
               Want to Help Build Better Obando?
             </h3>
-            <p className="text-primary-200 text-sm max-w-xl">
+            <p className="max-w-xl text-base text-on-bay/80">
               Whether you are a developer, designer, researcher, or resident of
               Obando, your contributions make local government information
               clearer and more accessible for everyone.
@@ -157,7 +157,7 @@ export default function About() {
             href="https://bettergov.ph/join-us"
             target="_blank"
             rel="noreferrer"
-            className="inline-flex items-center gap-2 px-6 py-3 bg-accent-500 hover:bg-accent-600 text-gray-950 font-bold rounded-xl text-sm transition-all shrink-0 shadow-md"
+            className="btn btn-solid shrink-0"
           >
             Join the Movement
             <ArrowRight className="h-4 w-4" />

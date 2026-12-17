@@ -35,10 +35,10 @@ export default function CommunityTools() {
           <div className="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-accent-100 text-accent-800 mb-2">
             Civic Tech Utilities
           </div>
-          <Heading level={1} className="text-3xl font-bold text-gray-900">
+          <Heading level={1} className="text-3xl font-bold text-ink">
             Obando Community Tools
           </Heading>
-          <Text className="text-gray-600 max-w-2xl mt-2">
+          <Text className="text-muted max-w-2xl mt-2">
             Practical, citizen-built utilities designed specifically for the
             daily realities, seasonal tides, and cultural life of Obando,
             Bulacan.
@@ -46,13 +46,13 @@ export default function CommunityTools() {
         </div>
 
         {/* Tab Navigation */}
-        <div className="flex border-b border-gray-200 mb-8 overflow-x-auto">
+        <div className="flex border-b border-net mb-8 overflow-x-auto">
           <button
             onClick={() => setActiveTab('tide')}
-            className={`flex items-center gap-2 py-3 px-5 text-sm font-semibold border-b-2 transition-colors whitespace-nowrap ${
+            className={`flex min-h-12 items-center gap-2 whitespace-nowrap border-b-2 px-4 text-sm font-semibold ${
               activeTab === 'tide'
-                ? 'border-primary-600 text-primary-600'
-                : 'border-transparent text-gray-500 hover:text-gray-800'
+                ? 'border-lagoon text-link'
+                : 'border-transparent text-muted hover:text-ink'
             }`}
           >
             <Waves className="h-4 w-4" />
@@ -60,10 +60,10 @@ export default function CommunityTools() {
           </button>
           <button
             onClick={() => setActiveTab('hotlines')}
-            className={`flex items-center gap-2 py-3 px-5 text-sm font-semibold border-b-2 transition-colors whitespace-nowrap ${
+            className={`flex min-h-12 items-center gap-2 whitespace-nowrap border-b-2 px-4 text-sm font-semibold ${
               activeTab === 'hotlines'
-                ? 'border-primary-600 text-primary-600'
-                : 'border-transparent text-gray-500 hover:text-gray-800'
+                ? 'border-lagoon text-link'
+                : 'border-transparent text-muted hover:text-ink'
             }`}
           >
             <Phone className="h-4 w-4" />
@@ -71,10 +71,10 @@ export default function CommunityTools() {
           </button>
           <button
             onClick={() => setActiveTab('heritage')}
-            className={`flex items-center gap-2 py-3 px-5 text-sm font-semibold border-b-2 transition-colors whitespace-nowrap ${
+            className={`flex min-h-12 items-center gap-2 whitespace-nowrap border-b-2 px-4 text-sm font-semibold ${
               activeTab === 'heritage'
-                ? 'border-primary-600 text-primary-600'
-                : 'border-transparent text-gray-500 hover:text-gray-800'
+                ? 'border-lagoon text-link'
+                : 'border-transparent text-muted hover:text-ink'
             }`}
           >
             <BookOpen className="h-4 w-4" />
@@ -89,10 +89,10 @@ export default function CommunityTools() {
               <div className="flex items-start gap-3">
                 <AlertTriangle className="h-6 w-6 text-accent-600 shrink-0 mt-0.5" />
                 <div>
-                  <h3 className="text-base font-bold text-gray-900 mb-1">
+                  <h3 className="text-base font-bold text-ink mb-1">
                     Understanding Coastal High Tides in Obando
                   </h3>
-                  <p className="text-sm text-gray-700 leading-relaxed">
+                  <p className="text-sm text-muted leading-relaxed">
                     Because Obando borders Manila Bay and the Paliwas/Marilao
                     river systems, astronomical high tides frequently affect
                     low-lying roads in barangays such as Binuangan, Tawiran,
@@ -103,15 +103,15 @@ export default function CommunityTools() {
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-              <Card className="border border-gray-200 bg-white">
+              <Card className="border border-net bg-foam">
                 <CardContent className="p-6">
                   <span className="text-xs font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded">
                     Normal Tide (&lt; 1.0m)
                   </span>
-                  <h4 className="font-semibold text-gray-900 mt-3 text-base">
+                  <h4 className="font-semibold text-ink mt-3 text-base">
                     Passable Roads
                   </h4>
-                  <p className="text-xs text-gray-600 mt-2 leading-relaxed">
+                  <p className="text-xs text-muted mt-2 leading-relaxed">
                     Main national and municipal thoroughfares (J.P. Rizal St.,
                     Paliwas corridor) remain dry and accessible to light
                     vehicles.
@@ -119,15 +119,15 @@ export default function CommunityTools() {
                 </CardContent>
               </Card>
 
-              <Card className="border border-gray-200 bg-white">
+              <Card className="border border-net bg-foam">
                 <CardContent className="p-6">
                   <span className="text-xs font-bold uppercase tracking-wider text-amber-700 bg-amber-50 px-2.5 py-1 rounded">
                     Moderate Tide (1.0m - 1.4m)
                   </span>
-                  <h4 className="font-semibold text-gray-900 mt-3 text-base">
+                  <h4 className="font-semibold text-ink mt-3 text-base">
                     Caution for Low Sedans
                   </h4>
-                  <p className="text-xs text-gray-600 mt-2 leading-relaxed">
+                  <p className="text-xs text-muted mt-2 leading-relaxed">
                     Gutter to ankle-deep water in riverside areas of Tawiran,
                     Paco, and Salambao. Motorists are advised to plan alternate
                     routes.
@@ -135,15 +135,15 @@ export default function CommunityTools() {
                 </CardContent>
               </Card>
 
-              <Card className="border border-gray-200 bg-white">
+              <Card className="border border-net bg-foam">
                 <CardContent className="p-6">
                   <span className="text-xs font-bold uppercase tracking-wider text-red-700 bg-red-50 px-2.5 py-1 rounded">
                     Spring / Storm Tide (&gt; 1.5m)
                   </span>
-                  <h4 className="font-semibold text-gray-900 mt-3 text-base">
+                  <h4 className="font-semibold text-ink mt-3 text-base">
                     Flood Advisory Active
                   </h4>
-                  <p className="text-xs text-gray-600 mt-2 leading-relaxed">
+                  <p className="text-xs text-muted mt-2 leading-relaxed">
                     Widespread road flooding. Coastal barangays may require
                     waterborne transport. Monitor MDRRMO Obando bulletins
                     immediately.
@@ -152,28 +152,28 @@ export default function CommunityTools() {
               </Card>
             </div>
 
-            <div className="bg-white border border-gray-200 rounded-xl p-6">
-              <h4 className="text-base font-bold text-gray-900 mb-3 flex items-center gap-2">
-                <Info className="h-4 w-4 text-primary-600" />
+            <div className="bg-foam border border-net rounded-xl p-6">
+              <h4 className="text-base font-bold text-ink mb-3 flex items-center gap-2">
+                <Info className="h-4 w-4 text-link" />
                 Where to get Live Tide & Weather Bulletins:
               </h4>
-              <ul className="space-y-2 text-sm text-gray-700">
+              <ul className="space-y-2 text-sm text-muted">
                 <li className="flex items-center gap-2">
-                  <span className="w-1.5 h-1.5 rounded-full bg-primary-600" />
+                  <span className="w-1.5 h-1.5 rounded-full bg-lagoon" />
                   <span>
                     <strong>MDRRMO Obando:</strong> Official Facebook updates &
                     hotline (02) 8281-5816
                   </span>
                 </li>
                 <li className="flex items-center gap-2">
-                  <span className="w-1.5 h-1.5 rounded-full bg-primary-600" />
+                  <span className="w-1.5 h-1.5 rounded-full bg-lagoon" />
                   <span>
                     <strong>NAMRIA Manila Bay Tide Station:</strong>{' '}
                     Astronomical tide forecast tables
                   </span>
                 </li>
                 <li className="flex items-center gap-2">
-                  <span className="w-1.5 h-1.5 rounded-full bg-primary-600" />
+                  <span className="w-1.5 h-1.5 rounded-full bg-lagoon" />
                   <span>
                     <strong>PAGASA Weather Bulletins:</strong> Heavy rainfall
                     warnings and monsoon advisories
@@ -188,8 +188,8 @@ export default function CommunityTools() {
         {activeTab === 'hotlines' && (
           <div className="space-y-6">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-              <div className="bg-white border border-gray-200 rounded-xl p-6 shadow-sm">
-                <h3 className="font-bold text-gray-900 text-lg mb-4 flex items-center gap-2 text-primary-700">
+              <div className="bg-foam border border-net rounded-xl p-6 shadow-sm">
+                <h3 className="font-bold text-ink text-lg mb-4 flex items-center gap-2 text-link">
                   <Phone className="h-5 w-5" /> Municipal Emergency Services
                 </h3>
                 <div className="space-y-4">
@@ -222,27 +222,27 @@ export default function CommunityTools() {
                   ].map(item => (
                     <div
                       key={item.title}
-                      className="p-3 bg-gray-50 rounded-lg border border-gray-100"
+                      className="p-3 bg-shore rounded-lg border border-net"
                     >
                       <div className="flex justify-between items-center mb-1">
-                        <span className="font-semibold text-gray-900 text-sm">
+                        <span className="font-semibold text-ink text-sm">
                           {item.title}
                         </span>
                         <a
                           href={`tel:${item.tel.replace(/[^0-9]/g, '')}`}
-                          className="font-mono text-sm text-primary-600 font-bold hover:underline"
+                          className="font-mono text-sm text-link font-bold hover:underline"
                         >
                           {item.tel}
                         </a>
                       </div>
-                      <p className="text-xs text-gray-600">{item.desc}</p>
+                      <p className="text-xs text-muted">{item.desc}</p>
                     </div>
                   ))}
                 </div>
               </div>
 
-              <div className="bg-white border border-gray-200 rounded-xl p-6 shadow-sm">
-                <h3 className="font-bold text-gray-900 text-lg mb-4 flex items-center gap-2 text-primary-700">
+              <div className="bg-foam border border-net rounded-xl p-6 shadow-sm">
+                <h3 className="font-bold text-ink text-lg mb-4 flex items-center gap-2 text-link">
                   <ExternalLink className="h-5 w-5" /> Utility & National
                   Hotlines
                 </h3>
@@ -276,20 +276,20 @@ export default function CommunityTools() {
                   ].map(item => (
                     <div
                       key={item.title}
-                      className="p-3 bg-gray-50 rounded-lg border border-gray-100"
+                      className="p-3 bg-shore rounded-lg border border-net"
                     >
                       <div className="flex justify-between items-center mb-1">
-                        <span className="font-semibold text-gray-900 text-sm">
+                        <span className="font-semibold text-ink text-sm">
                           {item.title}
                         </span>
                         <a
                           href={`tel:${item.tel.replace(/[^0-9]/g, '')}`}
-                          className="font-mono text-sm text-primary-600 font-bold hover:underline"
+                          className="font-mono text-sm text-link font-bold hover:underline"
                         >
                           {item.tel}
                         </a>
                       </div>
-                      <p className="text-xs text-gray-600">{item.desc}</p>
+                      <p className="text-xs text-muted">{item.desc}</p>
                     </div>
                   ))}
                 </div>
@@ -301,58 +301,58 @@ export default function CommunityTools() {
         {/* Tab Content: Fertility Dance & Heritage */}
         {activeTab === 'heritage' && (
           <div className="space-y-6">
-            <div className="bg-white border border-gray-200 rounded-2xl p-6 sm:p-8">
+            <div className="bg-foam border border-net rounded-2xl p-6 sm:p-8">
               <div className="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-accent-100 text-accent-800 mb-3">
                 Cultural Heritage & Devotion
               </div>
-              <h2 className="text-2xl font-bold text-gray-900 mb-3">
+              <h2 className="text-2xl font-bold text-ink mb-3">
                 The Obando Fertility Dance (Sayaw sa Obando)
               </h2>
-              <p className="text-gray-700 text-sm leading-relaxed mb-6">
+              <p className="text-muted text-sm leading-relaxed mb-6">
                 Celebrated annually every <strong>May 17, 18, and 19</strong> at
                 the San Pascual Baylon Parish in Brgy. Pag-asa (Poblacion), the
                 Obando Fertility Rites are one of the most culturally revered
                 Catholic folk traditions in the Philippines.
               </p>
 
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-6 pt-4 border-t border-gray-100">
-                <div className="p-4 bg-gray-50 rounded-xl">
-                  <div className="flex items-center gap-2 font-semibold text-primary-700 text-sm mb-1">
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-6 pt-4 border-t border-net">
+                <div className="p-4 bg-shore rounded-xl">
+                  <div className="flex items-center gap-2 font-semibold text-link text-sm mb-1">
                     <Calendar className="h-4 w-4" /> May 17: San Pascual Baylon
                   </div>
-                  <p className="text-xs text-gray-600">
+                  <p className="text-xs text-muted">
                     Patron of couples praying for a male child and believers
                     seeking good fortune and prosperity in life.
                   </p>
                 </div>
 
-                <div className="p-4 bg-gray-50 rounded-xl">
-                  <div className="flex items-center gap-2 font-semibold text-primary-700 text-sm mb-1">
+                <div className="p-4 bg-shore rounded-xl">
+                  <div className="flex items-center gap-2 font-semibold text-link text-sm mb-1">
                     <Calendar className="h-4 w-4" /> May 18: Santa Clara de Asis
                   </div>
-                  <p className="text-xs text-gray-600">
+                  <p className="text-xs text-muted">
                     Devotees dance and offer eggs to petition for a female
                     child, good weather, or a loving spouse.
                   </p>
                 </div>
 
-                <div className="p-4 bg-gray-50 rounded-xl">
-                  <div className="flex items-center gap-2 font-semibold text-primary-700 text-sm mb-1">
+                <div className="p-4 bg-shore rounded-xl">
+                  <div className="flex items-center gap-2 font-semibold text-link text-sm mb-1">
                     <Calendar className="h-4 w-4" /> May 19: Nuestra Señora de
                     Salambao
                   </div>
-                  <p className="text-xs text-gray-600">
+                  <p className="text-xs text-muted">
                     Honors the miraculous Virgin of Salambao discovered in a
                     fishing net, patroness of fishermen and bountiful harvest.
                   </p>
                 </div>
               </div>
 
-              <div className="mt-8 p-4 bg-accent-50 rounded-xl border border-accent-200">
-                <h4 className="font-semibold text-accent-900 text-sm mb-2">
+              <div className="mt-8 rounded-2xl border border-net bg-shore p-4">
+                <h4 className="mb-2 text-sm font-semibold text-ink">
                   Tips for Devotees and Visitors:
                 </h4>
-                <ul className="text-xs text-accent-800 space-y-1.5 list-disc list-inside">
+                <ul className="list-disc list-inside space-y-1.5 text-sm text-muted">
                   <li>
                     Wear comfortable white or festive attire suitable for
                     walking and traditional street dancing.
@@ -372,12 +372,12 @@ export default function CommunityTools() {
         )}
 
         {/* Suggest / Get Involved Callout */}
-        <div className="mt-12 bg-slate-900 text-white rounded-2xl p-6 sm:p-8 flex flex-col md:flex-row items-center justify-between gap-6">
+        <div className="on-bay mt-12 flex flex-col items-start justify-between gap-6 rounded-3xl bg-bay p-6 text-on-bay sm:p-8 md:flex-row md:items-center">
           <div>
-            <h3 className="text-lg font-bold mb-1">
+            <h3 className="mb-1 font-display text-xl font-semibold">
               Have an Idea for a New Obando Civic Tool?
             </h3>
-            <p className="text-xs sm:text-sm text-slate-300 max-w-xl">
+            <p className="max-w-xl text-sm text-on-bay/80 sm:text-base">
               BetterObando is community-maintained. If you have public data,
               suggest an emergency hotline correction, or want to contribute a
               feature, we welcome your help!
@@ -387,7 +387,7 @@ export default function CommunityTools() {
             href="https://bettergov.ph/join-us"
             target="_blank"
             rel="noreferrer"
-            className="inline-flex items-center gap-2 px-5 py-2.5 bg-accent-500 hover:bg-accent-600 text-slate-950 font-bold rounded-lg text-sm transition-colors shrink-0"
+            className="btn btn-solid shrink-0"
           >
             <MessageSquare className="h-4 w-4" />
             Join / Suggest an Idea
