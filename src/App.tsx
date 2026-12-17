@@ -12,18 +12,24 @@ import Barangays from './pages/Barangays';
 import CommunityTools from './pages/CommunityTools';
 import About from './pages/About';
 import Forms from './pages/Forms';
-import { isMeilisearchEnabled } from './lib/meilisearch';
 import { BrowserRouter as Router, Routes, Route } from 'react-router';
+import { useTranslation } from 'react-i18next';
 
 function App() {
+  const { i18n } = useTranslation('common');
+  const isFilipino = i18n.language?.startsWith('fil');
+
   return (
     <HelmetProvider>
       <Router>
         <NuqsAdapter>
-          <div className="min-h-screen flex flex-col bg-gray-50/50">
+          <div className="min-h-screen flex flex-col bg-sand text-ink">
+            <a href="#main" className="skip-link">
+              {isFilipino ? 'Lumaktaw sa nilalaman' : 'Skip to content'}
+            </a>
             <Navbar />
             <ScrollToTop />
-            <main className="flex-grow">
+            <main id="main" className="flex-grow">
               <Routes>
                 <Route path="/" element={<Home />} />
                 <Route path="/about" element={<About />} />
@@ -44,9 +50,7 @@ function App() {
                   path="/government/:category/:documentSlug"
                   element={<Document categoryType="government" />}
                 />
-                {isMeilisearchEnabled && (
-                  <Route path="/search" element={<Search />} />
-                )}
+                <Route path="/search" element={<Search />} />
                 <Route path="/:lang/:documentSlug" element={<Document />} />
                 <Route path="/:documentSlug" element={<Document />} />
               </Routes>
