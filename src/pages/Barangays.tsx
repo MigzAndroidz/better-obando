@@ -1,6 +1,16 @@
 import { useState } from 'react';
 import { useParams, Link } from 'react-router';
+import { useTranslation } from 'react-i18next';
 import { OBANDO_BARANGAYS } from '../data/barangays';
+import CensusBreakdown from '../components/barangays/CensusBreakdown';
+import DataNotice from '../components/data/DataNotice';
+import {
+  censusFallback,
+  censusForBarangay,
+  loadCensus,
+  placeCheckUrl,
+} from '../lib/censusApi';
+import { retryLive, useLiveResource } from '../lib/useLiveResource';
 import Section from '../components/ui/Section';
 import { Heading } from '../components/ui/Heading';
 import { Text } from '../components/ui/Text';
@@ -18,9 +28,17 @@ import {
 } from 'lucide-react';
 
 export default function Barangays() {
+  const { t, i18n } = useTranslation('common');
+  const census = useLiveResource({
+    cacheKey: 'census-obando',
+    fallback: censusFallback,
+    fallbackUpdatedAt: censusFallback.snapshotAt,
+    load: loadCensus,
+  });
   const { slug } = useParams();
   const [filter, setFilter] = useState<string>('all');
   const [search, setSearch] = useState<string>('');
+  const hazardUrl = placeCheckUrl(i18n.language);
 
   // Single barangay detail view
   if (slug) {
@@ -81,6 +99,44 @@ export default function Barangays() {
               {barangay.description}
             </Text>
 
+            <div className="mb-6 rounded-2xl border border-net bg-shore/60 p-4 sm:p-5">
+              <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+                <h2 className="font-display text-xl font-semibold text-ink">
+                  {t('census.heading', { year: census.data.year })}
+                </h2>
+                <DataNotice
+                  status={census.status}
+                  refreshing={census.refreshing}
+                  updatedAt={census.updatedAt}
+                  failed={census.failed}
+                  onRetry={() => retryLive('census-obando')}
+                />
+              </div>
+              {(() => {
+                const breakdown = censusForBarangay(census.data, barangay.name);
+                return breakdown ? (
+                  <CensusBreakdown
+                    row={breakdown.row}
+                    year={census.data.year}
+                  />
+                ) : (
+                  <p className="text-sm text-muted">{t('census.missing')}</p>
+                );
+              })()}
+              <p className="mt-4 text-sm text-muted">
+                {t('census.source')}{' '}
+                <a
+                  href={hazardUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="font-semibold text-link underline-offset-2 hover:underline"
+                >
+                  {t('census.hazardLink')}
+                  <span className="sr-only"> {t('a11y.newTab')}</span>
+                </a>
+              </p>
+            </div>
+
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 pt-6 border-t border-net">
               <div className="flex items-start gap-3">
                 <MapPin className="h-5 w-5 text-link mt-0.5 shrink-0" />
@@ -124,6 +180,12 @@ export default function Barangays() {
                   <p className="text-xs text-muted mt-1">
                     {barangay.evacuationCenter}
                   </p>
+                  <Link
+                    to="/community-tools?tool=map"
+                    className="mt-1 inline-flex text-xs font-semibold text-link underline-offset-2 hover:underline"
+                  >
+                    {t('census.mapLink')}
+                  </Link>
                 </div>
               </div>
             </div>
@@ -206,6 +268,32 @@ export default function Barangays() {
             fishpond communities along Manila Bay to the historic town proper
             and commercial gateways.
           </Text>
+          <div className="mt-4 flex flex-wrap items-end justify-between gap-3 rounded-2xl border border-net bg-foam p-4">
+            <p className="text-sm text-ink">
+              {t('census.townTotal', {
+                total: census.data.totals.total.toLocaleString(),
+                male: census.data.totals.male.toLocaleString(),
+                female: census.data.totals.female.toLocaleString(),
+                year: census.data.year,
+              })}
+            </p>
+            <a
+              href={hazardUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="text-sm font-semibold text-link underline-offset-2 hover:underline"
+            >
+              {t('census.hazardLink')}
+              <span className="sr-only"> {t('a11y.newTab')}</span>
+            </a>
+          </div>
+          <DataNotice
+            status={census.status}
+            refreshing={census.refreshing}
+            updatedAt={census.updatedAt}
+            failed={census.failed}
+            onRetry={() => retryLive('census-obando')}
+          />
         </div>
 
         {/* Filter and Search Bar */}
@@ -246,65 +334,76 @@ export default function Barangays() {
 
         {/* Barangays Cards Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {filteredBarangays.map(barangay => (
-            <Card
-              key={barangay.slug}
-              hoverable
-              className="border border-net hover:border-lagoon transition-all shadow-sm flex flex-col h-full bg-foam"
-            >
-              <CardContent className="p-6 flex flex-col h-full">
-                <div className="flex justify-between items-start mb-3">
-                  <span className="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-shore text-link border border-net">
-                    {barangay.classification}
-                  </span>
-                  <span className="text-[11px] font-mono text-muted">
-                    PSGC {barangay.psgcCode}
-                  </span>
-                </div>
-
-                <h3 className="text-xl font-bold text-ink mb-2">
-                  Brgy. {barangay.name}
-                </h3>
-                <p className="text-xs text-muted line-clamp-3 mb-4 flex-grow leading-relaxed">
-                  {barangay.description}
-                </p>
-
-                <div className="space-y-2 pt-4 border-t border-net text-xs text-muted mb-5">
-                  <div className="flex items-center gap-2 text-link font-medium">
-                    <Users className="h-3.5 w-3.5 text-link shrink-0" />
-                    <span>
-                      Pop:{' '}
-                      <strong>{barangay.population.toLocaleString()}</strong>{' '}
-                      (2020 Census)
+          {filteredBarangays.map(barangay => {
+            const breakdown = censusForBarangay(census.data, barangay.name);
+            return (
+              <Card
+                key={barangay.slug}
+                hoverable
+                className="border border-net hover:border-lagoon transition-all shadow-sm flex flex-col h-full bg-foam"
+              >
+                <CardContent className="p-6 flex flex-col h-full">
+                  <div className="flex justify-between items-start mb-3">
+                    <span className="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-shore text-link border border-net">
+                      {barangay.classification}
+                    </span>
+                    <span className="text-[11px] font-mono text-muted">
+                      PSGC {barangay.psgcCode}
                     </span>
                   </div>
-                  <div className="flex items-start gap-2">
-                    <MapPin className="h-3.5 w-3.5 text-link shrink-0 mt-0.5" />
-                    <span className="truncate">{barangay.hallAddress}</span>
-                  </div>
-                  <div className="flex items-center gap-2">
-                    <Phone className="h-3.5 w-3.5 text-link shrink-0" />
-                    <span className="font-mono">
-                      {barangay.hotline || '(02) 8292-2043'}
-                    </span>
-                  </div>
-                  <div className="flex items-start gap-2">
-                    <Shield className="h-3.5 w-3.5 text-emerald-600 shrink-0 mt-0.5" />
-                    <span className="truncate">
-                      Evac: {barangay.evacuationCenter}
-                    </span>
-                  </div>
-                </div>
 
-                <Link
-                  to={`/barangays/${barangay.slug}`}
-                  className="mt-auto inline-flex items-center justify-center w-full py-2 px-3 bg-shore hover:bg-shore text-link font-semibold text-xs rounded-lg transition-colors border border-net hover:border-lagoon"
-                >
-                  View Barangay Information →
-                </Link>
-              </CardContent>
-            </Card>
-          ))}
+                  <h3 className="text-xl font-bold text-ink mb-2">
+                    Brgy. {barangay.name}
+                  </h3>
+                  <p className="text-xs text-muted line-clamp-3 mb-4 flex-grow leading-relaxed">
+                    {barangay.description}
+                  </p>
+
+                  <div className="space-y-2 pt-4 border-t border-net text-xs text-muted mb-5">
+                    <div className="flex items-center gap-2 text-link font-medium">
+                      <Users className="h-3.5 w-3.5 text-link shrink-0" />
+                      <span>
+                        Pop:{' '}
+                        <strong>{barangay.population.toLocaleString()}</strong>{' '}
+                        (2020 Census)
+                      </span>
+                    </div>
+                    {breakdown && (
+                      <p>
+                        {t('census.cardSex', {
+                          male: breakdown.row.male.toLocaleString(),
+                          female: breakdown.row.female.toLocaleString(),
+                        })}
+                      </p>
+                    )}
+                    <div className="flex items-start gap-2">
+                      <MapPin className="h-3.5 w-3.5 text-link shrink-0 mt-0.5" />
+                      <span className="truncate">{barangay.hallAddress}</span>
+                    </div>
+                    <div className="flex items-center gap-2">
+                      <Phone className="h-3.5 w-3.5 text-link shrink-0" />
+                      <span className="font-mono">
+                        {barangay.hotline || '(02) 8292-2043'}
+                      </span>
+                    </div>
+                    <div className="flex items-start gap-2">
+                      <Shield className="h-3.5 w-3.5 text-emerald-600 shrink-0 mt-0.5" />
+                      <span className="truncate">
+                        Evac: {barangay.evacuationCenter}
+                      </span>
+                    </div>
+                  </div>
+
+                  <Link
+                    to={`/barangays/${barangay.slug}`}
+                    className="mt-auto inline-flex items-center justify-center w-full py-2 px-3 bg-shore hover:bg-shore text-link font-semibold text-xs rounded-lg transition-colors border border-net hover:border-lagoon"
+                  >
+                    View Barangay Information →
+                  </Link>
+                </CardContent>
+              </Card>
+            );
+          })}
         </div>
 
         {/* Authoritative Demographic Data Source Footnote */}

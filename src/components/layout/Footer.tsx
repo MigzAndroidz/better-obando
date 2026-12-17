@@ -75,27 +75,33 @@ const Footer: React.FC = () => {
                 {section.title}
               </h2>
               <ul className="space-y-2">
-                {section.links.map(link => (
-                  <li key={link.label}>
-                    {isExternal(link.href) ? (
-                      <a
-                        href={link.href}
-                        target="_blank"
-                        rel="noreferrer"
-                        className="text-sm text-on-bay/80 hover:text-on-bay hover:underline"
-                      >
-                        {link.label}
-                      </a>
-                    ) : (
-                      <Link
-                        to={link.href}
-                        className="text-sm text-on-bay/80 hover:text-on-bay hover:underline"
-                      >
-                        {link.label}
-                      </Link>
-                    )}
-                  </li>
-                ))}
+                {section.links.map(link => {
+                  const label =
+                    link.href === '/transparency'
+                      ? t('navbar.transparency', link.label)
+                      : link.label;
+                  return (
+                    <li key={link.label}>
+                      {isExternal(link.href) ? (
+                        <a
+                          href={link.href}
+                          target="_blank"
+                          rel="noreferrer"
+                          className="text-sm text-on-bay/80 hover:text-on-bay hover:underline"
+                        >
+                          {label}
+                        </a>
+                      ) : (
+                        <Link
+                          to={link.href}
+                          className="text-sm text-on-bay/80 hover:text-on-bay hover:underline"
+                        >
+                          {label}
+                        </Link>
+                      )}
+                    </li>
+                  );
+                })}
               </ul>
             </div>
           ))}

@@ -1,0 +1,428 @@
+{
+  "snapshotAt": "2026-12-17T16:05:32+00:00",
+  "slug": "mun-obando-bulacan",
+  "url": "https://audits.bettergov.ph/lgu/mun-obando-bulacan",
+  "sourceFile": "2025_Volume_I.pdf",
+  "sourcePage": 223,
+  "inspectedYear": 2025,
+  "yearsAvailable": [
+    2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013,
+    2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025
+  ],
+  "name": "Obando",
+  "province": "Bulacan",
+  "type": "municipality",
+  "psgc": "0301414000",
+  "incomeClass": "2nd",
+  "population2024": 61073,
+  "population2020": 59978,
+  "assetsCagrPct": 10.25,
+  "timeline": [
+    {
+      "fy": 2002,
+      "revenue": 45645800,
+      "expenses": 42066800,
+      "assets": 32654100,
+      "liabilities": 14027700,
+      "equity": 18626400,
+      "surplus": 3579100,
+      "standard": "NGAS"
+    },
+    {
+      "fy": 2003,
+      "revenue": null,
+      "expenses": null,
+      "assets": 35741500,
+      "liabilities": 12862800,
+      "equity": 22878700,
+      "surplus": null,
+      "standard": "NGAS"
+    },
+    {
+      "fy": 2004,
+      "revenue": 49387900,
+      "expenses": 48953800,
+      "assets": 36465500,
+      "liabilities": 14590200,
+      "equity": 21875400,
+      "surplus": -2708800,
+      "standard": "NGAS"
+    },
+    {
+      "fy": 2005,
+      "revenue": 52780500,
+      "expenses": 51127800,
+      "assets": 34485000,
+      "liabilities": 13371500,
+      "equity": 21113500,
+      "surplus": 327700,
+      "standard": "NGAS"
+    },
+    {
+      "fy": 2006,
+      "revenue": 58915990,
+      "expenses": 54288820,
+      "assets": 37886540,
+      "liabilities": 15906420,
+      "equity": 21980110,
+      "surplus": 3515170,
+      "standard": "NGAS"
+    },
+    {
+      "fy": 2007,
+      "revenue": 61891980,
+      "expenses": 56640420,
+      "assets": 41709910,
+      "liabilities": 14869060,
+      "equity": 26840840,
+      "surplus": 4488720,
+      "standard": "NGAS"
+    },
+    {
+      "fy": 2008,
+      "revenue": 71658091.29,
+      "expenses": 72039914.04,
+      "assets": 45198785.52,
+      "liabilities": 19269329.83,
+      "equity": 25929455.69,
+      "surplus": -381822.75,
+      "standard": "NGAS"
+    },
+    {
+      "fy": 2009,
+      "revenue": 78133540.73,
+      "expenses": 78979499.59,
+      "assets": 46447978.15,
+      "liabilities": 20642939.96,
+      "equity": 25805038.19,
+      "surplus": -845958.86,
+      "standard": "NGAS"
+    },
+    {
+      "fy": 2010,
+      "revenue": 83823056.39,
+      "expenses": 76471032.14,
+      "assets": 40133881.87,
+      "liabilities": 7025842.91,
+      "equity": 33108038.96,
+      "surplus": 7352024.25,
+      "standard": "NGAS"
+    },
+    {
+      "fy": 2011,
+      "revenue": 87462000,
+      "expenses": 91913000,
+      "assets": 44077000,
+      "liabilities": 22692000,
+      "equity": 21386000,
+      "surplus": -4451000,
+      "standard": "NGAS"
+    },
+    {
+      "fy": 2012,
+      "revenue": 87133993.41,
+      "expenses": 84732628.22,
+      "assets": 39043600.06,
+      "liabilities": 14567696.11,
+      "equity": 24475903.95,
+      "surplus": 2401365.19,
+      "standard": "NGAS"
+    },
+    {
+      "fy": 2013,
+      "revenue": 94342000,
+      "expenses": 93452000,
+      "assets": 42921000,
+      "liabilities": 17556000,
+      "equity": 25365000,
+      "surplus": 889000,
+      "standard": "NGAS"
+    },
+    {
+      "fy": 2014,
+      "revenue": 107674000,
+      "expenses": 96899000,
+      "assets": 63204000,
+      "liabilities": 26713000,
+      "equity": 36491000,
+      "surplus": 10776000,
+      "standard": "NGAS"
+    },
+    {
+      "fy": 2015,
+      "revenue": 119196000,
+      "expenses": 97277000,
+      "assets": 103927000,
+      "liabilities": 45545000,
+      "equity": 58382000,
+      "surplus": 21919000,
+      "standard": "PPSAS"
+    },
+    {
+      "fy": 2016,
+      "revenue": 131182000,
+      "expenses": 127081000,
+      "assets": 110859000,
+      "liabilities": 48177000,
+      "equity": 62682000,
+      "surplus": 4102000,
+      "standard": "PPSAS"
+    },
+    {
+      "fy": 2017,
+      "revenue": 145157000,
+      "expenses": 129422000,
+      "assets": 152191000,
+      "liabilities": 60285000,
+      "equity": 91906000,
+      "surplus": 15735000,
+      "standard": "PPSAS"
+    },
+    {
+      "fy": 2018,
+      "revenue": 154827000,
+      "expenses": 146476000,
+      "assets": 177573000,
+      "liabilities": 77136000,
+      "equity": 100436000,
+      "surplus": 8350000,
+      "standard": "PPSAS"
+    },
+    {
+      "fy": 2019,
+      "revenue": 170776000,
+      "expenses": 153413000,
+      "assets": 198604000,
+      "liabilities": 80804000,
+      "equity": 117799000,
+      "surplus": 17363000,
+      "standard": "PPSAS"
+    },
+    {
+      "fy": 2020,
+      "revenue": 188520000,
+      "expenses": 187922000,
+      "assets": 233295000,
+      "liabilities": 81858000,
+      "equity": 151437000,
+      "surplus": 13976000,
+      "standard": "IPSAS"
+    },
+    {
+      "fy": 2021,
+      "revenue": 203130000,
+      "expenses": 209169000,
+      "assets": 212120000,
+      "liabilities": 64914000,
+      "equity": 147206000,
+      "surplus": -6040000,
+      "standard": "IPSAS"
+    },
+    {
+      "fy": 2022,
+      "revenue": 259367000,
+      "expenses": 220786000,
+      "assets": 260780000,
+      "liabilities": 74928000,
+      "equity": 185852000,
+      "surplus": 38581000,
+      "standard": "IPSAS"
+    },
+    {
+      "fy": 2023,
+      "revenue": 233541000,
+      "expenses": 221275000,
+      "assets": 282291000,
+      "liabilities": 81096000,
+      "equity": 201195000,
+      "surplus": 12266000,
+      "standard": "IPSAS"
+    },
+    {
+      "fy": 2024,
+      "revenue": 256912000,
+      "expenses": 264218000,
+      "assets": 271459000,
+      "liabilities": 77541000,
+      "equity": 193918000,
+      "surplus": -7306000,
+      "standard": "IPSAS"
+    },
+    {
+      "fy": 2025,
+      "revenue": 282321000,
+      "expenses": 283256000,
+      "assets": 308327000,
+      "liabilities": 91572000,
+      "equity": 216755000,
+      "surplus": -433000,
+      "standard": "IPSAS"
+    }
+  ],
+  "opinions": [
+    {
+      "fy": 2017,
+      "opinion": "Qualified",
+      "findings": [
+        {
+          "category": "PPE & Land",
+          "amount": 20585853.87,
+          "text": "The balances of the Cash, Other Receivable and Property, Plant and Equipment (PPE) accounts as of year-end were unreliable due to a) unadjusted and unreconciled bank and book reconciling items amounting to P271,339.79pertaining to prior and current years\u2019 transactions that rem\u2026",
+          "page": 94
+        }
+      ]
+    },
+    {
+      "fy": 2018,
+      "opinion": "Qualified",
+      "findings": [
+        {
+          "category": "Payables & Inter-Fund",
+          "amount": null,
+          "text": "Cash donation of P.100 million from Land Bank of the Philippines intended for disaster victims were recorded under the Due to LGU account of the General Fund instead of Trust Liabilities-Disaster Risk Reduction and Management Fund account.",
+          "page": 90
+        },
+        {
+          "category": "Receivables & Taxes",
+          "amount": 3320000,
+          "text": "Unrecorded receivables from stallholders at the Obando Public Market representing market stall fees which remained uncollected for several years amounting to P3.320 million were not recognized in the books.",
+          "page": 90
+        },
+        {
+          "category": "Financial Reporting & Other",
+          "amount": 691000000,
+          "text": "Various unserviceable vehicles, furniture and equipment with net book value of P691 million disposed during the year were not derecognized in the books.",
+          "page": 90
+        },
+        {
+          "category": "Financial Reporting & Other",
+          "amount": 2390000,
+          "text": "Purchase of slightly used Backhoe Crawler type amounting to P2.390 million using the Disaster Risk Reduction and Management Fund was erroneously recorded as Disaster Response and Rescue Equipment instead of Construction and Heavy Equipment; and,",
+          "page": 90
+        },
+        {
+          "category": "Financial Reporting & Other",
+          "amount": 300000000,
+          "text": "Transferred motorized banca from the Department of Environment and Natural Resources to the Municipality thru the Municipal Environment and Natural Resources Office in CY 2018 costing P300 million was not recognized in the books as asset.",
+          "page": 90
+        }
+      ]
+    },
+    {
+      "fy": 2019,
+      "opinion": "Qualified",
+      "findings": [
+        {
+          "category": "Advances & Liquidations",
+          "amount": 1997000,
+          "text": "Error and deficiency noted on the Cash Advance for Confidential Fund amounting to \u20b11.997 million granted to the Municipal Administrator, which was recorded in the books as liquidated already even without the duly stamped \u201creceived\u201d Transmittal Letter to the Intelligence and Co\u2026",
+          "page": 93
+        }
+      ]
+    },
+    {
+      "fy": 2020,
+      "opinion": "Qualified",
+      "findings": [
+        {
+          "category": "Advances & Liquidations",
+          "amount": 6292000,
+          "text": "Cash Advance (CA) of \u20b16.292 million for the payment of Emergency Subsidy Program \u2013 Social Amelioration Program (ESP-SAP) under the Bayanihan to Recover as One Act had an unliquidated balance of \u20b1130,000.00 at year-end due to time constraints",
+          "page": 114
+        },
+        {
+          "category": "PPE & Land",
+          "amount": 172462000,
+          "text": "The reliability of the Property, Plant and Equipment (PPE) accounts totaling \u20b1172.462 million as of December 31, 2020 could not be ascertained due to: (a) discrepancy of \u20b182.939 million between the physical inventory report on PPE prepared by the GSO/Treasury Office and the PP\u2026",
+          "page": 114
+        }
+      ]
+    },
+    { "fy": 2021, "opinion": "Unmodified", "findings": [] },
+    {
+      "fy": 2022,
+      "opinion": "Qualified",
+      "findings": [
+        {
+          "category": "Receivables & Taxes",
+          "amount": 40605844.52,
+          "text": "Uncertained accuracy and validity of Real Property Tax (RPT) and Special Education Tax (SET) Receivable accounts amounting to \u20b120,302,922.26 each or a total of \u20b140,605,844.52 as at year-end because the amounts set up at the beginning of the year were based on the Assessment Ro\u2026",
+          "page": 105
+        },
+        {
+          "category": "PPE & Land",
+          "amount": 122855240.72,
+          "text": "Uncertained accuracy and reliability of the reported Property, Plant and Equipment (PPE) accounts\u2019 total carrying value of \u20b1122,855,240.72 as at year-end due to the following deficiencies: a) Non-conduct of complete physical inventory of PPE as of December 31, 2022. b) Unresol\u2026",
+          "page": 105
+        }
+      ]
+    },
+    {
+      "fy": 2023,
+      "opinion": "Qualified",
+      "findings": [
+        {
+          "category": "Inventories & Supplies",
+          "amount": 33864.47,
+          "text": "Unascertained existence, ownership, and valuation of the reported year-end balances of the Inventory Held for Consumption account of \u20b133,864.47, and other Inventory accounts with nil balances owing to: a) non-application of the Perpetual Inventory Method (PIM) in the recording\u2026",
+          "page": 101
+        },
+        {
+          "category": "PPE & Land",
+          "amount": 132591168.41,
+          "text": "(b) unestablished existence and reliability of the total carrying value of the PPE accounts amounting to \u20b1132,591,168.41 as of December 31, 2023 due to the (i) non-preparation of PPE Ledger Cards (PPELC) and Property Cards (PC) by the MAO and MTO, respectively; (ii) non-creati\u2026",
+          "page": 101
+        },
+        {
+          "category": "Trust & Special Funds",
+          "amount": 15947216.76,
+          "text": "(c) failure to transfer the unexpended balance of the Local Disaster Risk Reduction and Management Fund (LDRRMF), amounting to \u20b115,947,216.76 to the Trust Liability (TL) \u2013 Disaster Risk Reduction Management Fund (DRRMF) account at year-end.",
+          "page": 101
+        }
+      ]
+    },
+    {
+      "fy": 2024,
+      "opinion": "Qualified",
+      "findings": [
+        {
+          "category": "PPE & Land",
+          "amount": 149769393.58,
+          "text": "The accuracy and existence of the PPE accounts\u2019 total carrying value of \u20b1149,769,393.58 as of December 31, 2024, could not be reliably established due to several deficiencies noted during audit, including: a. Misclassification of infrastructure-related expenditures totaling \u20b13\u2026",
+          "page": 125
+        },
+        {
+          "category": "Inventories & Supplies",
+          "amount": 49168206.28,
+          "text": "The accuracy, completeness, and existence of the reported year-end Inventory account balance of \u20b188,340.22 could not be established due to internal control lapses, including: a. Non-conduct of physical count of inventories; b. Non-maintenance of inventory records such as Stock\u2026",
+          "page": 125
+        },
+        {
+          "category": "Payables & Inter-Fund",
+          "amount": 3181076.16,
+          "text": "Dormant liabilities totaling \u20b13,181,076.16, comprising Accounts Payable, Due to NGAs, Bail Bonds Payable, Guaranty/Security Deposit Payables, and Other Payables, remained outstanding as of December 31, 2024 without proper documentation, reconciliation, or validation, contrary\u2026",
+          "page": 125
+        }
+      ]
+    },
+    {
+      "fy": 2025,
+      "opinion": "Qualified",
+      "findings": [
+        {
+          "category": "PPE & Land",
+          "amount": 26628573.88,
+          "text": "The reported Cash and Cash Equivalents and Accounts Payable balances as of December 31, 2025 were understated by \u20b1123,392.84 and \u20b151,830.75, respectively, due to in the reconciliation and recording of cash transactions, including errors in the liation Statements, inclusion of\u2026",
+          "page": 95
+        },
+        {
+          "category": "Financial Reporting & Other",
+          "amount": 3996000,
+          "text": "The procured solid waste collection trucks amounting to \u20b13,996,000.00 were erroneously recorded under Motor Vehicles instead of Construction and Heavy Equipment. As a result, Motor Vehicles was overstated and Construction and Heavy Equipment was understated by \u20b13,996,000.00 as\u2026",
+          "page": 97
+        }
+      ]
+    }
+  ],
+  "findingsTotal": 19
+}
