@@ -1,0 +1,306 @@
+{
+  "snapshotAt": "2026-12-17T16:05:32+00:00",
+  "source": "https://budget.bettergov.ph/api/v1/gaa/search?q=obando",
+  "docs": "https://budget.bettergov.ph/docs",
+  "years": [2020, 2021, 2022, 2023, 2024, 2025, 2026],
+  "currency": "PHP",
+  "items": [
+    {
+      "name": "Construction of Flood Control Structure, Sta. 00 + 208 - Sta. 00 + 312  ( Tawiran - Paliwas Section ) , Obando, Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2024, "amount": 150000000 }]
+    },
+    {
+      "name": "Construction of Flood Control Structure, Sta. 00 + 312 - Sta. 00 + 416  ( Tawiran - Paliwas Section ) , Obando, Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2024, "amount": 150000000 }]
+    },
+    {
+      "name": "Construction of Road Dike, Sta. 00 + 000 - Sta. 00 + 134, Obando Section, Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2024, "amount": 150000000 }]
+    },
+    {
+      "name": "Construction of Flood Control Structure along Meycauayan River  ( Tawiran - Wawang Pulo Section ) , Sta. 02 + 200 - Sta. 02 + 300, Obando, Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2024, "amount": 100000000 }]
+    },
+    {
+      "name": "Construction of Flood Control Structure (Ring Dike) along Pinagkabalihan River, Sta. 01+741.00 - Sta. 02+140.20, Obando, Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2022, "amount": 100000000 }]
+    },
+    {
+      "name": "Construction of Obando Dike, Sta 002+580 - Sta 003+280, Obando, Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2021, "amount": 100000000 }]
+    },
+    {
+      "name": "Construction of Valenzuela-Obando-Meycauayan (VOM) Flood Control Structure along Meycauayan River, Sta. 5 + 750 - Sta. 6 + 100, Barangay Saluysoy, Meycauayan City, Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2025, "amount": 100000000 }]
+    },
+    {
+      "name": "Rehabilitation of Flood Control Structure along Meycauayan River, Barangay Tawiran to Wawang Pulo, Sta. 02 + 106 - Sta. 02 + 231, Obando, Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2024, "amount": 100000000 }]
+    },
+    {
+      "name": "Rehabilitation of Flood Control Structure along Meycauayan River, Barangay Tawiran to Wawang Pulo, Sta. 02 + 231 - Sta. 02 + 356, Obando, Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2024, "amount": 100000000 }]
+    },
+    {
+      "name": "Rehabilitation of Flood Control Structure along Meycauayan River, Barangay Tawiran to Wawang Pulo, Sta. 02 + 356 - Sta. 02 + 496, Obando, Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2024, "amount": 100000000 }]
+    },
+    {
+      "name": "Rehabilitation of Flood Control Structure along Meycauayan River, Barangay Tawiran to Wawang Pulo, Sta. 02 + 496 - Sta. 02 + 636, Obando, Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2024, "amount": 100000000 }]
+    },
+    {
+      "name": "Rehabilitation of Flood Control Structure along Meycauayan River, Barangay Tawiran to Wawang Pulo, Sta. 02 + 636 - Sta. 02 + 756, Obando, Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2024, "amount": 100000000 }]
+    },
+    {
+      "name": "Construction of Flood Control Structures along Obando River, Phase III, Obando, Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2020, "amount": 87809000 }]
+    },
+    {
+      "name": "Valenzuela-Obando-Meycauayan-Construction of Flood Control Wall along Meycauayan River, Brgy. Liputan, Meycauayan, Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [
+        { "year": 2020, "amount": 85000000 },
+        { "year": 2021, "amount": 35700000 }
+      ]
+    },
+    {
+      "name": "Valenzuela-Obando-Meycauayan-Construction of Flood Control Wall along Meycauayan River, Brgy. Saluysoy, Meycauayan, Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [
+        { "year": 2020, "amount": 85000000 },
+        { "year": 2021, "amount": 35700000 }
+      ]
+    },
+    {
+      "name": "Rehabilitation of Municipal Building (Phase II), Obando, Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2023, "amount": 80000000 }]
+    },
+    {
+      "name": "Valenzuela-Obando-Meycauayan-Construction of Flood Control Wall along Meycauayan River, Brgy. Nagbalon, Marilao, Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [
+        { "year": 2020, "amount": 80000000 },
+        { "year": 2021, "amount": 33600000 }
+      ]
+    },
+    {
+      "name": "Construction of Flood Control Structure at Obando Tributaries, Sta. 00 + 231 - Sta. 00 + 462, Barangay Catanghalan - Pag - asa, Obando, Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2024, "amount": 70000000 }]
+    },
+    {
+      "name": "Construction of Flood Control Structure at Obando Tributaries, Sta. 00 + 462 - Sta. 00 + 625, Barangay Catanghalan - Pag - asa, Obando, Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2024, "amount": 50000000 }]
+    },
+    {
+      "name": "Construction of Flood Controll Wall along Meycauayan River, Barangay Tawiran-Wawang Pulo (Sta. 2 + 494 - Sta. 2 + 608), Obando Section, Obando, Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2023, "amount": 50000000 }]
+    },
+    {
+      "name": "Construction of Multi-Purpose Building (Old Municipal Building) at Barangay Pag-asa, Obando, Bulacan (Phase 4)",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2025, "amount": 50000000 }]
+    },
+    {
+      "name": "Construction of Multi-Purpose Facility (Obando Stadium), Barangay Tawiran, Obando, Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2023, "amount": 50000000 }]
+    },
+    {
+      "name": "Construction of Multi-Purpose Facility (Obando Stadium), Barangay Tawiran, Obando, Bulacan (Phase 2)",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2025, "amount": 50000000 }]
+    },
+    {
+      "name": "Construction of Road, Flamenco Street, Brgy. Panghulo, Obando, Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2024, "amount": 50000000 }]
+    },
+    {
+      "name": "Rehabilitation of Flood Control Wall along Meycauayan River, Barangay Tawiran to Wawang Pulo (Section I), Obando Section, Obando, Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2023, "amount": 50000000 }]
+    },
+    {
+      "name": "Rehabilitation of Flood Control Wall along Meycauayan River, Barangay Tawiran to Wawang Pulo (Section II), Obando Section, Obando, Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2023, "amount": 47000000 }]
+    },
+    {
+      "name": "Construction of Flood Control - Protection Dike along Muzon River, Malabon- Navotas-Obando Section, Phase II",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [
+        { "year": 2020, "amount": 35000000 },
+        { "year": 2021, "amount": 7700000 }
+      ]
+    },
+    {
+      "name": "Rehabilitation of Municipal Building, Obando, Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2022, "amount": 30000000 }]
+    },
+    {
+      "name": "Rehabilitation of Paco Floodgate, Obando, Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2024, "amount": 30000000 }]
+    },
+    {
+      "name": "Construction of Flood Control Structure along Meycauayan River, Sta. 2 + 337 - Sta. 2 + 387, Obando, Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2023, "amount": 29000000 }]
+    },
+    {
+      "name": "Construction of Multi-Purpose Building, Brgy. Hulo, Obando, Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2025, "amount": 20000000 }]
+    },
+    {
+      "name": "Rehabilitation and Construction of Old Municipal Hall (Phase II) Pagasa, Obando, Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2023, "amount": 20000000 }]
+    },
+    {
+      "name": "Rehabilitation and Improvement of Polo - Obando - Bulacan Interjurisdictional Roads, Bulakan, Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2024, "amount": 20000000 }]
+    },
+    {
+      "name": "Rehabilitation of Multi - Purpose Building  ( Barangay Hall ) , Brgy. San Pascual, Obando, Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2024, "amount": 15000000 }]
+    },
+    {
+      "name": "Rehabilitation of Pumping Stations at Obando, Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2023, "amount": 15000000 }]
+    },
+    {
+      "name": "Construction of Multi-Purpose Building, Brgy. Salambao, Obando, Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2022, "amount": 10000000 }]
+    },
+    {
+      "name": "Construction of Road, Navarette St., Barangay Panghulo, Obando, Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2022, "amount": 10000000 }]
+    },
+    {
+      "name": "Construction of Solar Water System, Barangay Binuangan, Obando, Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2023, "amount": 10000000 }]
+    },
+    {
+      "name": "Upgrading of Road with Drainage Canal, Plamenco Street, Barangay Panghulo, Obando, Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2024, "amount": 10000000 }]
+    },
+    {
+      "name": "Construction of Road including Drainage Canal, Panghulo, Obando, Bulacan, Sta. 00+000 - Sta. 00+300",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2026, "amount": 9800000 }]
+    },
+    {
+      "name": "Construction of Multi-Purpose Building, Brgy. Catanghalan, Obando, Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2023, "amount": 5000000 }]
+    },
+    {
+      "name": "Construction of Multi-Purpose Building (Day Care Center & Senior Citizens Office), Panghulo, Obando, Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2021, "amount": 5000000 }]
+    },
+    {
+      "name": "Construction of Roads, Champaca St. Brgy. Paliwas, Obando Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2022, "amount": 5000000 }]
+    },
+    {
+      "name": "Rehabilitation of Multi-Purpose Building, Barangay Hulo, Obando, Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2025, "amount": 5000000 }]
+    },
+    {
+      "name": "Rehabilitation of Multi-Purpose Building, Barangay Panghulo, Obando, Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2025, "amount": 5000000 }]
+    },
+    {
+      "name": "Upgrading of Roads with Drainage Canal, Champaca St., Brgy. Paliwas, Obando, Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2023, "amount": 5000000 }]
+    },
+    {
+      "name": "Upgrading of Roads with Drainage Canal, Mercado St., Brgy. Panghulo, Obando, Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2023, "amount": 5000000 }]
+    },
+    {
+      "name": "Upgrading of Roads with Drainage Canal, Purok II, Brgy. Salambao, Obando, Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2023, "amount": 5000000 }]
+    },
+    {
+      "name": "Construction and/or Repair/Rehabilitation of Multi-Purpose Building, Brgy. Hulo, Obando, Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2020, "amount": 3000000 }]
+    },
+    {
+      "name": "Construction of Bridge, Pag-asa, Obando, Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2020, "amount": 3000000 }]
+    },
+    {
+      "name": "Construction of Multi-Purpose Building (Barangay Hall), San Pascual, Obando, Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2021, "amount": 3000000 }]
+    },
+    {
+      "name": "Construction of Road, Pad-Asa, Obando, Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2021, "amount": 3000000 }]
+    },
+    {
+      "name": "Construction of Roads, Paliwas, Obando, Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2021, "amount": 3000000 }]
+    },
+    {
+      "name": "Construction of Multi-Purpose Building (Covered Court), Binuangan Elementary School, Binuangan, Obando, Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2021, "amount": 2500000 }]
+    },
+    {
+      "name": "Construction of Multi-Purpose Building (Covered Court) Brgy. Salambao, Obando, Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2020, "amount": 2500000 }]
+    },
+    {
+      "name": "Upgrading and Concreting of Road, Sitio Daungan Pare, Pag-asa, Obando, Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2020, "amount": 1500000 }]
+    },
+    {
+      "name": "Rehabilitation of Multi-Purpose Building, Catanghalan Elementary School, Catanghalan, Obando, Bulacan",
+      "department": "Department of Public Works and Highways (DPWH)",
+      "appropriations": [{ "year": 2020, "amount": 1000000 }]
+    }
+  ]
+}

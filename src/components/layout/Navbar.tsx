@@ -110,6 +110,13 @@ const Navbar: React.FC = () => {
     }
   };
 
+  const getChildLabel = (label: string) => {
+    if (label === 'Audits, Budget & Projects') {
+      return t('navbar.transparency', 'Audits, Budget & Projects');
+    }
+    return label;
+  };
+
   const isActive = (href: string) =>
     location.pathname === href || location.pathname.startsWith(`${href}/`);
 
@@ -237,7 +244,7 @@ const Navbar: React.FC = () => {
                           to={child.href}
                           className="block px-4 py-2.5 text-sm text-ink hover:bg-shore hover:text-link"
                         >
-                          {child.label}
+                          {getChildLabel(child.label)}
                         </Link>
                       ))}
                     </div>
@@ -379,7 +386,7 @@ const Navbar: React.FC = () => {
                             onClick={closeMenu}
                             className="block rounded-xl px-3 py-3 text-sm font-medium text-ink hover:bg-shore"
                           >
-                            {child.label}
+                            {getChildLabel(child.label)}
                           </Link>
                         </li>
                       ))}

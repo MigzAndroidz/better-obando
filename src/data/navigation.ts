@@ -114,6 +114,10 @@ export const mainNavigation: NavigationItem[] = [
         label: "Citizen's Charter & Transparency",
         href: '/government/transparency-documents/citizens-charter',
       },
+      {
+        label: 'Audits, Budget & Projects',
+        href: '/transparency',
+      },
     ],
   },
 ];
@@ -158,6 +162,10 @@ export const footerNavigation = {
         {
           label: 'Freedom of Information (FOI)',
           href: 'https://www.foi.gov.ph',
+        },
+        {
+          label: 'Audits, Budget & Projects',
+          href: '/transparency',
         },
         {
           label: 'Official Gazette PH',

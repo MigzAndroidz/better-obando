@@ -9,9 +9,13 @@ export interface Barangay {
   landmarks: string[];
   evacuationCenter: string;
   // Verified PSA & Administrative Data (Phase A)
-  psgcCode: string; // Official 10-digit Philippine Standard Geographic Code
+  psgcCode: string; // PSA PSGC, aligned with the 2020 census file
   population: number; // Official PSA 2020 Census of Population count
   censusYear: number; // Reference Year: 2020
+  latitude: number;
+  longitude: number;
+  /** hall: OpenStreetMap barangay hall. area: boundary center. */
+  locationKind: 'hall' | 'area';
 }
 
 export const OBANDO_BARANGAYS: Barangay[] = [
@@ -28,6 +32,9 @@ export const OBANDO_BARANGAYS: Barangay[] = [
     psgcCode: '0301414001',
     population: 5045,
     censusYear: 2020,
+    latitude: 14.7158828,
+    longitude: 120.9065632,
+    locationKind: 'area',
   },
   {
     name: 'Catanghalan',
@@ -42,6 +49,9 @@ export const OBANDO_BARANGAYS: Barangay[] = [
     psgcCode: '0301414002',
     population: 3238,
     censusYear: 2020,
+    latitude: 14.7051092,
+    longitude: 120.9409508,
+    locationKind: 'area',
   },
   {
     name: 'Hulo',
@@ -56,6 +66,9 @@ export const OBANDO_BARANGAYS: Barangay[] = [
     psgcCode: '0301414003',
     population: 2465,
     censusYear: 2020,
+    latitude: 14.7214356,
+    longitude: 120.9272546,
+    locationKind: 'area',
   },
   {
     name: 'Lawa',
@@ -70,6 +83,9 @@ export const OBANDO_BARANGAYS: Barangay[] = [
     psgcCode: '0301414004',
     population: 8885,
     censusYear: 2020,
+    latitude: 14.7258317,
+    longitude: 120.9257654,
+    locationKind: 'hall',
   },
   {
     name: 'Paco',
@@ -81,9 +97,12 @@ export const OBANDO_BARANGAYS: Barangay[] = [
     hallAddress: 'Barangay Hall, Brgy. Paco, Obando, Bulacan',
     landmarks: ['Paco Covered Court', 'Paco Day Care Center'],
     evacuationCenter: 'Paco Elementary School',
-    psgcCode: '0301414005',
+    psgcCode: '0301414006',
     population: 7078,
     censusYear: 2020,
+    latitude: 14.730998,
+    longitude: 120.9218445,
+    locationKind: 'area',
   },
   {
     name: 'Pag-asa (Poblacion)',
@@ -99,9 +118,12 @@ export const OBANDO_BARANGAYS: Barangay[] = [
       'Museo de Obando',
     ],
     evacuationCenter: 'Obando Central School Covered Gym',
-    psgcCode: '0301414006',
+    psgcCode: '0301414007',
     population: 3448,
     censusYear: 2020,
+    latitude: 14.7097305,
+    longitude: 120.9366426,
+    locationKind: 'hall',
   },
   {
     name: 'Paliwas',
@@ -117,9 +139,12 @@ export const OBANDO_BARANGAYS: Barangay[] = [
       'Paliwas Multi-Purpose Complex',
     ],
     evacuationCenter: 'Obando Municipal Gymnasium',
-    psgcCode: '0301414007',
+    psgcCode: '0301414008',
     population: 5500,
     censusYear: 2020,
+    latitude: 14.7127487,
+    longitude: 120.9351635,
+    locationKind: 'hall',
   },
   {
     name: 'Panghulo',
@@ -131,9 +156,12 @@ export const OBANDO_BARANGAYS: Barangay[] = [
     hallAddress: 'Barangay Hall, Brgy. Panghulo, Obando, Bulacan',
     landmarks: ['Obando-Valenzuela Boundary Arch', 'Panghulo Market'],
     evacuationCenter: 'Panghulo Elementary School',
-    psgcCode: '0301414008',
+    psgcCode: '0301414009',
     population: 13122,
     censusYear: 2020,
+    latitude: 14.6982263,
+    longitude: 120.9468066,
+    locationKind: 'hall',
   },
   {
     name: 'Salambao',
@@ -145,9 +173,12 @@ export const OBANDO_BARANGAYS: Barangay[] = [
     hallAddress: 'Barangay Hall, Brgy. Salambao, Obando, Bulacan',
     landmarks: ['Our Lady of Salambao Shrine', 'Salambao Waterways'],
     evacuationCenter: 'Salambao Community Center',
-    psgcCode: '0301414009',
+    psgcCode: '0301414005',
     population: 1575,
     censusYear: 2020,
+    latitude: 14.7139581,
+    longitude: 120.9067183,
+    locationKind: 'hall',
   },
   {
     name: 'San Pascual',
@@ -162,6 +193,9 @@ export const OBANDO_BARANGAYS: Barangay[] = [
     psgcCode: '0301414010',
     population: 7769,
     censusYear: 2020,
+    latitude: 14.7206474,
+    longitude: 120.929354,
+    locationKind: 'hall',
   },
   {
     name: 'Tawiran',
@@ -176,5 +210,8 @@ export const OBANDO_BARANGAYS: Barangay[] = [
     psgcCode: '0301414011',
     population: 1853,
     censusYear: 2020,
+    latitude: 14.7442346,
+    longitude: 120.9112008,
+    locationKind: 'hall',
   },
 ];

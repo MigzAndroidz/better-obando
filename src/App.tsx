@@ -12,6 +12,7 @@ import Barangays from './pages/Barangays';
 import CommunityTools from './pages/CommunityTools';
 import About from './pages/About';
 import Forms from './pages/Forms';
+import Transparency from './pages/Transparency';
 import { BrowserRouter as Router, Routes, Route } from 'react-router';
 import { useTranslation } from 'react-i18next';
 
@@ -46,6 +47,7 @@ function App() {
                 <Route path="/tools/:toolId" element={<CommunityTools />} />
                 <Route path="/government/:category" element={<Government />} />
                 <Route path="/government" element={<Government />} />
+                <Route path="/transparency" element={<Transparency />} />
                 <Route
                   path="/government/:category/:documentSlug"
                   element={<Document categoryType="government" />}

@@ -1,4 +1,5 @@
 import { Link } from 'react-router';
+import { useTranslation } from 'react-i18next';
 import {
   Landmark,
   Building2,
@@ -30,6 +31,7 @@ import {
 } from '../../data/officials';
 
 export default function GovernmentStructureView() {
+  const { t } = useTranslation('common');
   const getOfficeIcon = (iconName: string) => {
     switch (iconName) {
       case 'FileText':
@@ -108,6 +110,13 @@ export default function GovernmentStructureView() {
           >
             <FileText className="h-3.5 w-3.5 text-link" />
             Citizen's Charter
+          </Link>
+          <Link
+            to="/transparency"
+            className="inline-flex min-h-11 items-center gap-1.5 rounded-full border border-lagoon bg-shore px-4 text-sm font-semibold text-link"
+          >
+            <ShieldCheck className="h-3.5 w-3.5 text-link" />
+            {t('navbar.transparency', 'Audits, Budget & Projects')}
           </Link>
         </div>
       </section>

@@ -1,4 +1,7 @@
-import { useState } from 'react';
+import { useSearchParams } from 'react-router';
+import { useTranslation } from 'react-i18next';
+import TideWeatherWidget from '../components/tools/TideWeatherWidget';
+import EvacuationMap from '../components/tools/EvacuationMap';
 import Section from '../components/ui/Section';
 import { Heading } from '../components/ui/Heading';
 import { Text } from '../components/ui/Text';
@@ -9,6 +12,7 @@ import {
   Waves,
   Phone,
   BookOpen,
+  Map,
   AlertTriangle,
   MessageSquare,
   ExternalLink,
@@ -16,10 +20,22 @@ import {
   Info,
 } from 'lucide-react';
 
+type ToolTab = 'tide' | 'hotlines' | 'heritage' | 'map';
+
 export default function CommunityTools() {
-  const [activeTab, setActiveTab] = useState<'tide' | 'hotlines' | 'heritage'>(
-    'tide'
-  );
+  const { t } = useTranslation('common');
+  const [params, setParams] = useSearchParams();
+  const requested = params.get('tool');
+  const activeTab: ToolTab =
+    requested === 'hotlines' ||
+    requested === 'heritage' ||
+    requested === 'map' ||
+    requested === 'tide'
+      ? requested
+      : 'tide';
+  const selectTab = (tab: ToolTab) => {
+    setParams(tab === 'tide' ? {} : { tool: tab }, { replace: true });
+  };
 
   return (
     <>
@@ -46,45 +62,48 @@ export default function CommunityTools() {
         </div>
 
         {/* Tab Navigation */}
-        <div className="flex border-b border-net mb-8 overflow-x-auto">
-          <button
-            onClick={() => setActiveTab('tide')}
-            className={`flex min-h-12 items-center gap-2 whitespace-nowrap border-b-2 px-4 text-sm font-semibold ${
-              activeTab === 'tide'
-                ? 'border-lagoon text-link'
-                : 'border-transparent text-muted hover:text-ink'
-            }`}
-          >
-            <Waves className="h-4 w-4" />
-            High Tide & Flood Advisory
-          </button>
-          <button
-            onClick={() => setActiveTab('hotlines')}
-            className={`flex min-h-12 items-center gap-2 whitespace-nowrap border-b-2 px-4 text-sm font-semibold ${
-              activeTab === 'hotlines'
-                ? 'border-lagoon text-link'
-                : 'border-transparent text-muted hover:text-ink'
-            }`}
-          >
-            <Phone className="h-4 w-4" />
-            Complete Hotlines Phonebook
-          </button>
-          <button
-            onClick={() => setActiveTab('heritage')}
-            className={`flex min-h-12 items-center gap-2 whitespace-nowrap border-b-2 px-4 text-sm font-semibold ${
-              activeTab === 'heritage'
-                ? 'border-lagoon text-link'
-                : 'border-transparent text-muted hover:text-ink'
-            }`}
-          >
-            <BookOpen className="h-4 w-4" />
-            Fertility Dance & Heritage Guide
-          </button>
+        <div
+          className="flex border-b border-net mb-8 overflow-x-auto"
+          role="tablist"
+          aria-label={t('tools.tabs')}
+        >
+          {(
+            [
+              ['tide', t('tools.tide'), Waves],
+              ['map', t('tools.map'), Map],
+              ['hotlines', t('tools.hotlines'), Phone],
+              ['heritage', t('tools.heritage'), BookOpen],
+            ] as const
+          ).map(([id, label, Icon]) => (
+            <button
+              key={id}
+              type="button"
+              role="tab"
+              id={`tool-tab-${id}`}
+              aria-selected={activeTab === id}
+              aria-controls={`tool-panel-${id}`}
+              onClick={() => selectTab(id)}
+              className={`flex min-h-12 items-center gap-2 whitespace-nowrap border-b-2 px-4 text-sm font-semibold ${
+                activeTab === id
+                  ? 'border-lagoon text-link'
+                  : 'border-transparent text-muted hover:text-ink'
+              }`}
+            >
+              <Icon className="h-4 w-4" />
+              {label}
+            </button>
+          ))}
         </div>
 
         {/* Tab Content: High Tide & Flood Advisory */}
         {activeTab === 'tide' && (
-          <div className="space-y-6">
+          <div
+            className="space-y-6"
+            role="tabpanel"
+            id="tool-panel-tide"
+            aria-labelledby="tool-tab-tide"
+          >
+            <TideWeatherWidget />
             <div className="bg-blue-50 border border-blue-200 rounded-xl p-5 sm:p-6 text-blue-900">
               <div className="flex items-start gap-3">
                 <AlertTriangle className="h-6 w-6 text-accent-600 shrink-0 mt-0.5" />
@@ -185,8 +204,23 @@ export default function CommunityTools() {
         )}
 
         {/* Tab Content: Complete Hotlines Phonebook */}
+        {activeTab === 'map' && (
+          <div
+            role="tabpanel"
+            id="tool-panel-map"
+            aria-labelledby="tool-tab-map"
+          >
+            <EvacuationMap />
+          </div>
+        )}
+
         {activeTab === 'hotlines' && (
-          <div className="space-y-6">
+          <div
+            className="space-y-6"
+            role="tabpanel"
+            id="tool-panel-hotlines"
+            aria-labelledby="tool-tab-hotlines"
+          >
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <div className="bg-foam border border-net rounded-xl p-6 shadow-sm">
                 <h3 className="font-bold text-ink text-lg mb-4 flex items-center gap-2 text-link">
@@ -300,7 +334,12 @@ export default function CommunityTools() {
 
         {/* Tab Content: Fertility Dance & Heritage */}
         {activeTab === 'heritage' && (
-          <div className="space-y-6">
+          <div
+            className="space-y-6"
+            role="tabpanel"
+            id="tool-panel-heritage"
+            aria-labelledby="tool-tab-heritage"
+          >
             <div className="bg-foam border border-net rounded-2xl p-6 sm:p-8">
               <div className="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-accent-100 text-accent-800 mb-3">
                 Cultural Heritage & Devotion
