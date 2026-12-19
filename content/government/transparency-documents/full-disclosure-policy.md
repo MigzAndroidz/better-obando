@@ -14,7 +14,7 @@ The Full Disclosure Policy aims to promote good financial housekeeping, combat c
 
 ## Mandatory Disclosure Documents
 
-The following official financial documents are posted quarterly and annually on the **Full Disclosure Policy Physical Board** at the Obando Municipal Hall and the national **DILG FDP Portal** (fdpp.dilg.gov.ph):
+The following official financial documents are posted quarterly and annually on the **Full Disclosure Policy Physical Board** at the Obando Municipal Hall and submitted to the DILG for online posting (see **Where to Find FDP Reports Online** below):
 
 ### 1. Annual Financial Documents:
 
@@ -34,6 +34,14 @@ The following official financial documents are posted quarterly and annually on 
 
 - **Bid Results of Civil Works, Goods, and Services:** Winning contractors, bid prices, and awarded contracts.
 - **Abstract of Bids as Calculated:** Complete comparative evaluation of supplier bids processed by the Obando Bids and Awards Committee (BAC).
+
+---
+
+## Where to Find FDP Reports Online
+
+- **[DILG Region III – Transparency Work](https://centralluzon.region3.dilg.gov.ph/transparency-work/):** The DILG Central Luzon regional office's transparency page, which covers Bulacan LGUs.
+- **DILG Full Disclosure Policy Portal (fdpp.dilg.gov.ph):** The national FDP portal where LGUs upload their reports. It does not support secure HTTPS and is often unreachable, so it is not linked here. If it fails to load, use the regional page above or ask the Municipal Hall for a copy.
+- **[Better Obando Open Data](/transparency):** COA audit figures, national budget lines, DPWH projects, and PhilGEPS contract awards for Obando, drawn live from BetterGov's public APIs.
 
 ---
 
