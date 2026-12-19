@@ -1,427 +1,649 @@
-import { useState } from 'react';
+import { useState, type ReactNode } from 'react';
 import { useParams, Link } from 'react-router';
 import { useTranslation } from 'react-i18next';
-import { OBANDO_BARANGAYS } from '../data/barangays';
+import {
+  ArrowLeft,
+  ArrowRight,
+  BarChart3,
+  Home as HomeIcon,
+  Landmark,
+  MapPin,
+  Phone,
+  Search,
+  Shield,
+  Users,
+  Waves,
+} from 'lucide-react';
+import { OBANDO_BARANGAYS, type Barangay } from '../data/barangays';
+import {
+  BARANGAY_PROFILES,
+  CLASSIFICATION_LABELS,
+} from '../data/barangayProfiles';
+import { LANDMARKS } from '../data/discover';
+import { PHOTOS } from '../data/photos';
 import CensusBreakdown from '../components/barangays/CensusBreakdown';
 import DataNotice from '../components/data/DataNotice';
+import PhotoFigure from '../components/ui/PhotoFigure';
+import Section from '../components/ui/Section';
+import PageHeader from '../components/ui/PageHeader';
+import Breadcrumbs from '../components/ui/Breadcrumbs';
+import SEO from '../components/SEO';
 import {
   censusFallback,
   censusForBarangay,
   loadCensus,
   placeCheckUrl,
 } from '../lib/censusApi';
+import { loadPsaStatistics, psaFallback } from '../lib/statisticsApi';
+import { LIVE_KEYS } from '../lib/liveKeys';
 import { retryLive, useLiveResource } from '../lib/useLiveResource';
-import Section from '../components/ui/Section';
-import { Heading } from '../components/ui/Heading';
-import { Text } from '../components/ui/Text';
-import Breadcrumbs from '../components/ui/Breadcrumbs';
-import SEO from '../components/SEO';
-import { Card, CardContent } from '@bettergov/kapwa/card';
-import {
-  MapPin,
-  Phone,
-  Shield,
-  Landmark,
-  Search,
-  ArrowLeft,
-  Users,
-} from 'lucide-react';
+import { useBilingual } from '../lib/bilingual';
+import { cn } from '../lib/utils';
+
+const FILTERS = [
+  { id: 'all', label: { en: 'All 11', fil: 'Lahat ng 11' } },
+  { id: 'Town Center', label: CLASSIFICATION_LABELS['Town Center'] },
+  {
+    id: 'Coastal / Waterfront',
+    label: CLASSIFICATION_LABELS['Coastal / Waterfront'],
+  },
+  {
+    id: 'Mainland Residential',
+    label: CLASSIFICATION_LABELS['Mainland Residential'],
+  },
+];
 
 export default function Barangays() {
   const { t, i18n } = useTranslation('common');
+  const { pick, locale } = useBilingual();
   const census = useLiveResource({
-    cacheKey: 'census-obando',
+    cacheKey: LIVE_KEYS.census,
     fallback: censusFallback,
     fallbackUpdatedAt: censusFallback.snapshotAt,
     load: loadCensus,
   });
+  const psa = useLiveResource({
+    cacheKey: LIVE_KEYS.psa,
+    fallback: psaFallback,
+    fallbackUpdatedAt: psaFallback.snapshotAt,
+    load: loadPsaStatistics,
+  });
   const { slug } = useParams();
-  const [filter, setFilter] = useState<string>('all');
-  const [search, setSearch] = useState<string>('');
+  const [filter, setFilter] = useState('all');
+  const [search, setSearch] = useState('');
   const hazardUrl = placeCheckUrl(i18n.language);
+  const fmt = (value: number) => value.toLocaleString(locale);
+  const count2024 = (barangay: Barangay) =>
+    psa.data.barangays[barangay.psgcCode] ?? null;
 
-  // Single barangay detail view
   if (slug) {
     const barangay = OBANDO_BARANGAYS.find(b => b.slug === slug);
     if (!barangay) {
       return (
         <Section className="py-12">
           <Breadcrumbs className="mb-6" />
-          <Heading level={2}>Barangay Not Found</Heading>
-          <Text className="mb-4">
-            The barangay you are looking for does not exist.
-          </Text>
-          <Link
-            to="/barangays"
-            className="inline-flex items-center gap-2 text-link font-semibold"
+          <PageHeader
+            title={pick({
+              en: 'Barangay not found',
+              fil: 'Hindi makita ang barangay',
+            })}
           >
-            <ArrowLeft className="h-4 w-4" /> Back to all Barangays
+            {pick({
+              en: 'There is no barangay at this address.',
+              fil: 'Walang barangay sa address na ito.',
+            })}
+          </PageHeader>
+          <Link to="/barangays" className="btn btn-foam">
+            <ArrowLeft className="h-4 w-4" aria-hidden />
+            {pick({ en: 'All 11 barangays', fil: 'Lahat ng 11 barangay' })}
           </Link>
         </Section>
       );
     }
 
+    const profile = BARANGAY_PROFILES[barangay.slug];
+    const now = count2024(barangay);
+    const breakdown = censusForBarangay(census.data, barangay.name);
+    const photos = (profile?.photos ?? []).map(id => PHOTOS[id]);
+    const places = LANDMARKS.filter(
+      item => item.barangaySlug === barangay.slug
+    );
+    const change =
+      now?.total != null
+        ? ((now.total - barangay.population) / barangay.population) * 100
+        : null;
+
     return (
       <>
         <SEO
-          title={`Brgy. ${barangay.name} - Municipality of Obando`}
-          description={barangay.description}
+          title={`Brgy. ${barangay.name} - Obando, Bulacan`}
+          description={profile?.blurb.en ?? barangay.description}
           keywords={`Obando Bulacan, Barangay ${barangay.name}, barangay hall, evacuation center, hotlines`}
+          image={photos[0]?.src}
         />
-        <Section className="py-10">
+        <Section className="py-10 sm:py-12">
           <Breadcrumbs
             className="mb-6"
             items={[
-              { label: 'Home', href: '/' },
+              { label: pick({ en: 'Home', fil: 'Home' }), href: '/' },
               { label: 'Barangays', href: '/barangays' },
               { label: barangay.name },
             ]}
           />
 
-          <div className="bg-foam border border-net rounded-2xl p-6 md:p-8 shadow-sm mb-8">
-            <div className="flex flex-wrap items-center gap-2 mb-3">
-              <span className="px-3 py-1 rounded-full text-xs font-semibold bg-shore text-link">
-                {barangay.classification}
-              </span>
-              <span className="px-3 py-1 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-100 flex items-center gap-1.5">
-                <Users className="h-3.5 w-3.5" />
-                Pop: {barangay.population.toLocaleString()} (PSA{' '}
-                {barangay.censusYear} Census)
-              </span>
-              <span className="px-3 py-1 rounded-full text-xs font-semibold bg-shore text-ink border border-net font-mono text-[11px]">
-                PSGC: {barangay.psgcCode}
-              </span>
-            </div>
-            <Heading level={1} className="text-3xl font-bold text-ink mb-3">
-              Barangay {barangay.name}
-            </Heading>
-            <Text className="text-muted text-base leading-relaxed max-w-3xl mb-6">
-              {barangay.description}
-            </Text>
+          <div className="grid gap-8 lg:grid-cols-12">
+            <div className="lg:col-span-7">
+              <p className="kicker mb-2">
+                {pick(
+                  CLASSIFICATION_LABELS[barangay.classification] ?? {
+                    en: barangay.classification,
+                    fil: barangay.classification,
+                  }
+                )}{' '}
+                · PSGC {barangay.psgcCode}
+              </p>
+              <h1 className="font-display text-[2rem] font-semibold leading-tight tracking-tight text-ink sm:text-4xl">
+                Barangay {barangay.name}
+              </h1>
+              <span
+                className="mt-3 block h-1 w-14 rounded-full bg-sun"
+                aria-hidden
+              />
+              <p className="mt-4 text-base leading-relaxed text-muted sm:text-lg">
+                {profile ? pick(profile.blurb) : barangay.description}
+              </p>
 
-            <div className="mb-6 rounded-2xl border border-net bg-shore/60 p-4 sm:p-5">
-              <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
-                <h2 className="font-display text-xl font-semibold text-ink">
-                  {t('census.heading', { year: census.data.year })}
-                </h2>
-                <DataNotice
-                  status={census.status}
-                  refreshing={census.refreshing}
-                  updatedAt={census.updatedAt}
-                  failed={census.failed}
-                  onRetry={() => retryLive('census-obando')}
-                />
-              </div>
-              {(() => {
-                const breakdown = censusForBarangay(census.data, barangay.name);
-                return breakdown ? (
-                  <CensusBreakdown
-                    row={breakdown.row}
-                    year={census.data.year}
-                  />
-                ) : (
-                  <p className="text-sm text-muted">{t('census.missing')}</p>
-                );
-              })()}
-              <p className="mt-4 text-sm text-muted">
-                {t('census.source')}{' '}
-                <a
-                  href={hazardUrl}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="font-semibold text-link underline-offset-2 hover:underline"
-                >
-                  {t('census.hazardLink')}
-                  <span className="sr-only"> {t('a11y.newTab')}</span>
-                </a>
+              <dl className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3">
+                <div className="card p-4">
+                  <dt className="text-xs font-semibold text-muted">
+                    {pick({ en: 'Population, 2024', fil: 'Populasyon, 2024' })}
+                  </dt>
+                  <dd className="mt-1 font-display text-2xl font-semibold tabular-nums text-ink">
+                    {now?.total != null ? fmt(now.total) : '—'}
+                  </dd>
+                </div>
+                <div className="card p-4">
+                  <dt className="text-xs font-semibold text-muted">
+                    {pick({ en: 'Households, 2024', fil: 'Sambahayan, 2024' })}
+                  </dt>
+                  <dd className="mt-1 font-display text-2xl font-semibold tabular-nums text-ink">
+                    {now?.households != null ? fmt(now.households) : '—'}
+                  </dd>
+                </div>
+                <div className="card col-span-2 p-4 sm:col-span-1">
+                  <dt className="text-xs font-semibold text-muted">
+                    {pick({ en: 'Since 2020', fil: 'Mula 2020' })}
+                  </dt>
+                  <dd className="mt-1 font-display text-2xl font-semibold tabular-nums text-ink">
+                    {change != null
+                      ? `${change >= 0 ? '+' : ''}${change.toFixed(1)}%`
+                      : '—'}
+                  </dd>
+                  <dd className="text-xs text-muted">
+                    {fmt(barangay.population)}{' '}
+                    {pick({ en: 'in 2020', fil: 'noong 2020' })}
+                  </dd>
+                </div>
+              </dl>
+              <DataNotice
+                className="mt-4"
+                status={psa.status}
+                refreshing={psa.refreshing}
+                updatedAt={psa.updatedAt}
+                failed={psa.failed}
+                onRetry={() => retryLive(LIVE_KEYS.psa)}
+              />
+              <p className="mt-2 text-xs text-muted">
+                {pick({
+                  en: 'Source: PSA 2024 Census of Population (via BetterGov Statistics) and PSA 2020 Census.',
+                  fil: 'Pinagmulan: PSA 2024 Census of Population (sa BetterGov Statistics) at PSA 2020 Census.',
+                })}{' '}
+                <Link to="/statistics" className="font-semibold text-link">
+                  {pick({ en: 'All statistics', fil: 'Lahat ng estadistika' })}
+                </Link>
               </p>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 pt-6 border-t border-net">
-              <div className="flex items-start gap-3">
-                <MapPin className="h-5 w-5 text-link mt-0.5 shrink-0" />
-                <div>
-                  <h4 className="font-semibold text-ink text-sm">
-                    Barangay Hall
-                  </h4>
-                  <p className="text-xs text-muted mt-1">
-                    {barangay.hallAddress}
-                  </p>
-                </div>
-              </div>
-
-              <div className="flex items-start gap-3">
-                <Phone className="h-5 w-5 text-link mt-0.5 shrink-0" />
-                <div>
-                  <h4 className="font-semibold text-ink text-sm">
-                    Contact Hotline
-                  </h4>
-                  {barangay.hotline ? (
-                    <a
-                      href={`tel:${barangay.hotline.replace(/[^0-9]/g, '')}`}
-                      className="text-xs text-link hover:underline font-mono font-medium block mt-1"
-                    >
-                      {barangay.hotline}
-                    </a>
-                  ) : (
-                    <p className="text-xs text-muted mt-1">
-                      Obando Central Desk: (02) 8292-2043
-                    </p>
-                  )}
-                </div>
-              </div>
-
-              <div className="flex items-start gap-3">
-                <Shield className="h-5 w-5 text-emerald-600 mt-0.5 shrink-0" />
-                <div>
-                  <h4 className="font-semibold text-ink text-sm">
-                    Evacuation Center
-                  </h4>
-                  <p className="text-xs text-muted mt-1">
-                    {barangay.evacuationCenter}
-                  </p>
-                  <Link
-                    to="/community-tools?tool=map"
-                    className="mt-1 inline-flex text-xs font-semibold text-link underline-offset-2 hover:underline"
-                  >
-                    {t('census.mapLink')}
-                  </Link>
-                </div>
-              </div>
-            </div>
-
-            {barangay.landmarks.length > 0 && (
-              <div className="mt-8 pt-6 border-t border-net">
-                <h4 className="font-semibold text-ink text-sm mb-3 flex items-center gap-2">
-                  <Landmark className="h-4 w-4 text-accent-600" />
-                  Key Landmarks & Cultural Sites:
-                </h4>
-                <div className="flex flex-wrap gap-2">
-                  {barangay.landmarks.map(landmark => (
-                    <span
-                      key={landmark}
-                      className="text-xs font-medium px-3 py-1 bg-shore text-ink rounded-lg"
-                    >
-                      {landmark}
-                    </span>
+            <div className="lg:col-span-5">
+              {photos.length > 0 ? (
+                <div className="grid grid-cols-2 gap-3">
+                  {photos.map((photo, index) => (
+                    <PhotoFigure
+                      key={photo.id}
+                      photo={photo}
+                      className={cn(index === 0 && 'col-span-2')}
+                      aspect={index === 0 ? 'aspect-[4/3]' : 'aspect-square'}
+                      priority={index === 0}
+                      sizes={
+                        index === 0
+                          ? '(min-width: 1024px) 460px, 92vw'
+                          : '(min-width: 1024px) 225px, 45vw'
+                      }
+                    />
                   ))}
                 </div>
-              </div>
-            )}
-
-            <div className="mt-6 pt-4 border-t border-net text-[11px] text-muted flex flex-wrap justify-between items-center gap-2">
-              <span>
-                Demographic source:{' '}
-                <strong>
-                  Philippine Statistics Authority (PSA) 2020 Census of
-                  Population
-                </strong>
-                .
-              </span>
-              <span>
-                Barangay PSGC:{' '}
-                <strong className="font-mono">{barangay.psgcCode}</strong>
-              </span>
+              ) : (
+                <div className="on-bay relative flex aspect-[4/3] flex-col justify-end overflow-hidden rounded-2xl bg-bay p-6 text-on-bay">
+                  <div className="salambao pointer-events-none absolute inset-0" />
+                  <Waves
+                    className="relative mb-3 h-8 w-8 text-sun"
+                    aria-hidden
+                  />
+                  <p className="relative font-display text-2xl font-semibold">
+                    {barangay.name}
+                  </p>
+                  <p className="relative mt-1 text-sm text-on-bay/80">
+                    {pick({
+                      en: 'No openly licensed photo of this barangay yet. Have one? Upload it to Wikimedia Commons.',
+                      fil: 'Wala pang larawang may bukas na lisensiya ng barangay na ito. Mayroon ka? I-upload sa Wikimedia Commons.',
+                    })}
+                  </p>
+                </div>
+              )}
             </div>
           </div>
 
-          <Link
-            to="/barangays"
-            className="inline-flex items-center gap-2 text-link hover:text-link font-semibold text-sm"
-          >
-            <ArrowLeft className="h-4 w-4" /> View All 11 Barangays of Obando
+          <div className="mt-10 grid gap-4 md:grid-cols-3">
+            <InfoCard
+              icon={MapPin}
+              title={pick({ en: 'Barangay hall', fil: 'Barangay hall' })}
+            >
+              {barangay.hallAddress}
+            </InfoCard>
+            <InfoCard
+              icon={Phone}
+              title={pick({ en: 'Contact number', fil: 'Numero ng telepono' })}
+            >
+              {barangay.hotline ? (
+                <a
+                  href={`tel:${barangay.hotline.replace(/[^0-9]/g, '')}`}
+                  className="font-mono font-semibold text-link hover:underline"
+                >
+                  {barangay.hotline}
+                </a>
+              ) : (
+                <>
+                  {pick({ en: 'Municipal desk:', fil: 'Desk ng munisipyo:' })}{' '}
+                  <span className="font-mono">(02) 8292-2043</span>
+                </>
+              )}
+            </InfoCard>
+            <InfoCard
+              icon={Shield}
+              title={pick({
+                en: 'Evacuation center',
+                fil: 'Evacuation center',
+              })}
+            >
+              {barangay.evacuationCenter}
+              <Link
+                to="/community-tools?tool=map"
+                className="mt-1 block font-semibold text-link hover:underline"
+              >
+                {t('census.mapLink')}
+              </Link>
+            </InfoCard>
+          </div>
+
+          {(places.length > 0 || barangay.landmarks.length > 0) && (
+            <div className="card mt-6 p-5 sm:p-6">
+              <h2 className="flex items-center gap-2 font-semibold text-ink">
+                <Landmark className="h-4 w-4 text-link" aria-hidden />
+                {pick({
+                  en: 'Landmarks & places',
+                  fil: 'Mga pook at palatandaan',
+                })}
+              </h2>
+              {places.length > 0 && (
+                <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+                  {places.map(place => (
+                    <li key={place.id}>
+                      <Link
+                        to="/discover#landmarks"
+                        className="card-lift flex items-center gap-3 rounded-xl border border-net bg-shore/50 p-3"
+                      >
+                        <img
+                          src={PHOTOS[place.photo].srcSmall}
+                          alt=""
+                          width={64}
+                          height={64}
+                          loading="lazy"
+                          className="h-16 w-16 shrink-0 rounded-lg object-cover"
+                        />
+                        <span className="min-w-0">
+                          <span className="block font-semibold text-ink">
+                            {pick(place.name)}
+                          </span>
+                          <span className="block text-sm text-muted">
+                            {pick({
+                              en: 'See on Discover',
+                              fil: 'Tingnan sa Tuklasin',
+                            })}{' '}
+                            →
+                          </span>
+                        </span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              )}
+              {barangay.landmarks.length > 0 && (
+                <ul className="mt-4 flex flex-wrap gap-2">
+                  {barangay.landmarks.map(landmark => (
+                    <li key={landmark} className="pill bg-shore text-ink">
+                      {landmark}
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </div>
+          )}
+
+          <div className="card mt-6 p-5 sm:p-6">
+            <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+              <h2 className="font-display text-xl font-semibold text-ink">
+                {t('census.heading', { year: census.data.year })}
+              </h2>
+              <DataNotice
+                status={census.status}
+                refreshing={census.refreshing}
+                updatedAt={census.updatedAt}
+                failed={census.failed}
+                onRetry={() => retryLive(LIVE_KEYS.census)}
+              />
+            </div>
+            {breakdown ? (
+              <CensusBreakdown row={breakdown.row} year={census.data.year} />
+            ) : (
+              <p className="text-sm text-muted">{t('census.missing')}</p>
+            )}
+            <p className="mt-4 text-sm text-muted">
+              {t('census.source')}{' '}
+              <a
+                href={hazardUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="font-semibold text-link underline-offset-2 hover:underline"
+              >
+                {t('census.hazardLink')}
+                <span className="sr-only"> {t('a11y.newTab')}</span>
+              </a>
+            </p>
+          </div>
+
+          <Link to="/barangays" className="btn btn-foam mt-8">
+            <ArrowLeft className="h-4 w-4" aria-hidden />
+            {pick({ en: 'All 11 barangays', fil: 'Lahat ng 11 barangay' })}
           </Link>
         </Section>
       </>
     );
   }
 
-  // All 11 Barangays directory view
+  const query = search.trim().toLowerCase();
   const filteredBarangays = OBANDO_BARANGAYS.filter(b => {
+    const profile = BARANGAY_PROFILES[b.slug];
     const matchesFilter = filter === 'all' || b.classification === filter;
-    const matchesSearch =
-      b.name.toLowerCase().includes(search.toLowerCase()) ||
-      b.landmarks.some(l => l.toLowerCase().includes(search.toLowerCase())) ||
-      b.description.toLowerCase().includes(search.toLowerCase());
-    return matchesFilter && matchesSearch;
+    const haystack = [
+      b.name,
+      ...b.landmarks,
+      profile ? pick(profile.blurb) : b.description,
+    ]
+      .join(' ')
+      .toLowerCase();
+    return matchesFilter && (!query || haystack.includes(query));
   });
+  const town = psa.data.municipality;
 
   return (
     <>
       <SEO
-        title="Barangays of Obando - Municipality of Obando, Bulacan"
-        description="Directory of the 11 Barangays of Obando, Bulacan. Find barangay hall locations, emergency hotlines, evacuation centers, and community information."
+        title="Barangays of Obando - Obando, Bulacan"
+        description="Directory of the 11 barangays of Obando, Bulacan: 2024 population, barangay halls, contact numbers, evacuation centers, and photos."
         keywords="Obando barangays, Binuangan, Catanghalan, Hulo, Lawa, Paco, Pag-asa, Paliwas, Panghulo, Salambao, San Pascual, Tawiran"
       />
-      <Section className="py-10">
+      <Section className="py-10 sm:py-12">
         <Breadcrumbs className="mb-6" />
+        <PageHeader
+          kicker={pick({ en: 'Local communities', fil: 'Mga pamayanan' })}
+          title={pick({
+            en: 'The 11 barangays of Obando',
+            fil: 'Ang 11 barangay ng Obando',
+          })}
+        >
+          {pick({
+            en: 'From island fishing communities on the Paliwas River to the historic town proper and the busy road to Valenzuela.',
+            fil: 'Mula sa mga islang pangisda sa Ilog Paliwas hanggang sa makasaysayang kabayanan at abalang daan papuntang Valenzuela.',
+          })}
+        </PageHeader>
 
-        <div className="mb-8">
-          <div className="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-shore text-link mb-2">
-            Local Communities
-          </div>
-          <Heading level={1} className="text-3xl font-bold text-ink">
-            The 11 Barangays of Obando
-          </Heading>
-          <Text className="text-muted max-w-2xl mt-2">
-            Obando is divided into 11 distinct barangays, from the coastal
-            fishpond communities along Manila Bay to the historic town proper
-            and commercial gateways.
-          </Text>
-          <div className="mt-4 flex flex-wrap items-end justify-between gap-3 rounded-2xl border border-net bg-foam p-4">
-            <p className="text-sm text-ink">
-              {t('census.townTotal', {
-                total: census.data.totals.total.toLocaleString(),
-                male: census.data.totals.male.toLocaleString(),
-                female: census.data.totals.female.toLocaleString(),
-                year: census.data.year,
-              })}
+        <div className="card mb-8 p-4 sm:p-5">
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <p className="flex items-center gap-2 text-sm text-ink">
+              <Users className="h-4 w-4 shrink-0 text-link" aria-hidden />
+              {town.total != null && town.households != null
+                ? pick({
+                    en: `PSA 2024 census: ${fmt(town.total)} people in ${fmt(town.households)} households across 11 barangays.`,
+                    fil: `PSA 2024 census: ${fmt(town.total)} katao sa ${fmt(town.households)} sambahayan sa 11 barangay.`,
+                  })
+                : null}
             </p>
-            <a
-              href={hazardUrl}
-              target="_blank"
-              rel="noreferrer"
-              className="text-sm font-semibold text-link underline-offset-2 hover:underline"
-            >
-              {t('census.hazardLink')}
-              <span className="sr-only"> {t('a11y.newTab')}</span>
-            </a>
+            <div className="flex flex-wrap gap-x-4 gap-y-1 text-sm">
+              <Link
+                to="/statistics"
+                className="inline-flex items-center gap-1 font-semibold text-link"
+              >
+                <BarChart3 className="h-4 w-4" aria-hidden />
+                {pick({
+                  en: 'Compare barangays',
+                  fil: 'Ihambing ang mga barangay',
+                })}
+              </Link>
+              <a
+                href={hazardUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="font-semibold text-link underline-offset-2 hover:underline"
+              >
+                {t('census.hazardLink')}
+                <span className="sr-only"> {t('a11y.newTab')}</span>
+              </a>
+            </div>
           </div>
           <DataNotice
-            status={census.status}
-            refreshing={census.refreshing}
-            updatedAt={census.updatedAt}
-            failed={census.failed}
-            onRetry={() => retryLive('census-obando')}
+            className="mt-3"
+            status={psa.status}
+            refreshing={psa.refreshing}
+            updatedAt={psa.updatedAt}
+            failed={psa.failed}
+            onRetry={() => retryLive(LIVE_KEYS.psa)}
           />
         </div>
 
-        {/* Filter and Search Bar */}
-        <div className="flex flex-col sm:flex-row gap-4 justify-between items-center mb-8">
+        <div className="mb-8 flex flex-col items-stretch justify-between gap-4 sm:flex-row sm:items-center">
           <div className="relative w-full sm:w-80">
-            <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-muted" />
+            <Search
+              className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-muted"
+              aria-hidden
+            />
             <input
-              type="text"
+              type="search"
               value={search}
               onChange={e => setSearch(e.target.value)}
-              placeholder="Search barangay or landmark..."
+              placeholder={pick({
+                en: 'Search barangay or landmark…',
+                fil: 'Hanapin ang barangay o pook…',
+              })}
               className="field pl-11"
-              aria-label="Search barangay or landmark"
+              aria-label={pick({
+                en: 'Search barangay or landmark',
+                fil: 'Hanapin ang barangay o pook',
+              })}
             />
           </div>
-
-          <div className="flex flex-wrap gap-1.5 w-full sm:w-auto">
-            {[
-              { id: 'all', label: 'All 11 Barangays' },
-              { id: 'Town Center', label: 'Town Center' },
-              { id: 'Coastal / Waterfront', label: 'Coastal / Waterfront' },
-              { id: 'Mainland Residential', label: 'Mainland' },
-            ].map(tab => (
+          <div
+            className="flex flex-wrap gap-1.5"
+            role="group"
+            aria-label={pick({
+              en: 'Filter by type',
+              fil: 'Salain ayon sa uri',
+            })}
+          >
+            {FILTERS.map(tab => (
               <button
                 key={tab.id}
+                type="button"
                 onClick={() => setFilter(tab.id)}
-                className={`min-h-11 rounded-full px-3 text-sm font-semibold ${
-                  filter === tab.id
-                    ? 'bg-lagoon text-white'
-                    : 'bg-shore text-ink hover:bg-foam'
-                }`}
+                aria-pressed={filter === tab.id}
+                className="seg"
               >
-                {tab.label}
+                {pick(tab.label)}
               </button>
             ))}
           </div>
         </div>
 
-        {/* Barangays Cards Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        {filteredBarangays.length === 0 && (
+          <p className="card p-6 text-center text-muted">
+            {pick({
+              en: 'No barangay matches that search.',
+              fil: 'Walang barangay na tugma sa paghahanap.',
+            })}
+          </p>
+        )}
+
+        <ul className="grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
           {filteredBarangays.map(barangay => {
-            const breakdown = censusForBarangay(census.data, barangay.name);
+            const profile = BARANGAY_PROFILES[barangay.slug];
+            const photo = profile?.photos[0] ? PHOTOS[profile.photos[0]] : null;
+            const now = count2024(barangay);
             return (
-              <Card
-                key={barangay.slug}
-                hoverable
-                className="border border-net hover:border-lagoon transition-all shadow-sm flex flex-col h-full bg-foam"
-              >
-                <CardContent className="p-6 flex flex-col h-full">
-                  <div className="flex justify-between items-start mb-3">
-                    <span className="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-shore text-link border border-net">
-                      {barangay.classification}
-                    </span>
-                    <span className="text-[11px] font-mono text-muted">
-                      PSGC {barangay.psgcCode}
-                    </span>
-                  </div>
-
-                  <h3 className="text-xl font-bold text-ink mb-2">
-                    Brgy. {barangay.name}
-                  </h3>
-                  <p className="text-xs text-muted line-clamp-3 mb-4 flex-grow leading-relaxed">
-                    {barangay.description}
-                  </p>
-
-                  <div className="space-y-2 pt-4 border-t border-net text-xs text-muted mb-5">
-                    <div className="flex items-center gap-2 text-link font-medium">
-                      <Users className="h-3.5 w-3.5 text-link shrink-0" />
-                      <span>
-                        Pop:{' '}
-                        <strong>{barangay.population.toLocaleString()}</strong>{' '}
-                        (2020 Census)
-                      </span>
-                    </div>
-                    {breakdown && (
-                      <p>
-                        {t('census.cardSex', {
-                          male: breakdown.row.male.toLocaleString(),
-                          female: breakdown.row.female.toLocaleString(),
-                        })}
-                      </p>
+              <li key={barangay.slug}>
+                <article className="card card-lift relative flex h-full flex-col overflow-hidden">
+                  <div className="relative aspect-[16/9] overflow-hidden bg-bay">
+                    {photo ? (
+                      <img
+                        src={photo.srcSmall}
+                        alt={pick(photo.alt)}
+                        width={640}
+                        height={Math.round((640 * photo.height) / photo.width)}
+                        loading="lazy"
+                        decoding="async"
+                        className="h-full w-full object-cover"
+                      />
+                    ) : (
+                      <div className="on-bay flex h-full items-end p-4 text-on-bay">
+                        <div className="salambao pointer-events-none absolute inset-0" />
+                        <Waves
+                          className="relative h-6 w-6 text-sun"
+                          aria-hidden
+                        />
+                      </div>
                     )}
-                    <div className="flex items-start gap-2">
-                      <MapPin className="h-3.5 w-3.5 text-link shrink-0 mt-0.5" />
-                      <span className="truncate">{barangay.hallAddress}</span>
-                    </div>
-                    <div className="flex items-center gap-2">
-                      <Phone className="h-3.5 w-3.5 text-link shrink-0" />
-                      <span className="font-mono">
-                        {barangay.hotline || '(02) 8292-2043'}
-                      </span>
-                    </div>
-                    <div className="flex items-start gap-2">
-                      <Shield className="h-3.5 w-3.5 text-emerald-600 shrink-0 mt-0.5" />
-                      <span className="truncate">
-                        Evac: {barangay.evacuationCenter}
-                      </span>
-                    </div>
+                    <span className="pill absolute left-3 top-3 bg-foam/95 text-link shadow-sm">
+                      {pick(
+                        CLASSIFICATION_LABELS[barangay.classification] ?? {
+                          en: barangay.classification,
+                          fil: barangay.classification,
+                        }
+                      )}
+                    </span>
                   </div>
-
-                  <Link
-                    to={`/barangays/${barangay.slug}`}
-                    className="mt-auto inline-flex items-center justify-center w-full py-2 px-3 bg-shore hover:bg-shore text-link font-semibold text-xs rounded-lg transition-colors border border-net hover:border-lagoon"
-                  >
-                    View Barangay Information →
-                  </Link>
-                </CardContent>
-              </Card>
+                  <div className="flex flex-1 flex-col p-5">
+                    <h2 className="font-display text-xl font-semibold text-ink">
+                      <Link
+                        to={`/barangays/${barangay.slug}`}
+                        className="after:absolute after:inset-0 hover:text-link"
+                      >
+                        {barangay.name}
+                      </Link>
+                    </h2>
+                    <p className="mt-2 line-clamp-3 flex-1 text-sm leading-relaxed text-muted">
+                      {profile ? pick(profile.blurb) : barangay.description}
+                    </p>
+                    <dl className="mt-4 grid grid-cols-2 gap-2 border-t border-net pt-4 text-sm">
+                      <div>
+                        <dt className="text-xs text-muted">
+                          {pick({
+                            en: 'Population, 2024',
+                            fil: 'Populasyon, 2024',
+                          })}
+                        </dt>
+                        <dd className="font-semibold tabular-nums text-ink">
+                          {now?.total != null ? fmt(now.total) : '—'}
+                        </dd>
+                      </div>
+                      <div>
+                        <dt className="text-xs text-muted">
+                          {pick({ en: 'Households', fil: 'Sambahayan' })}
+                        </dt>
+                        <dd className="font-semibold tabular-nums text-ink">
+                          {now?.households != null ? fmt(now.households) : '—'}
+                        </dd>
+                      </div>
+                    </dl>
+                    <ul className="mt-3 space-y-1.5 text-xs text-muted">
+                      <li className="flex items-start gap-2">
+                        <HomeIcon
+                          className="mt-0.5 h-3.5 w-3.5 shrink-0 text-link"
+                          aria-hidden
+                        />
+                        <span className="truncate">{barangay.hallAddress}</span>
+                      </li>
+                      <li className="flex items-start gap-2">
+                        <Shield
+                          className="mt-0.5 h-3.5 w-3.5 shrink-0 text-link"
+                          aria-hidden
+                        />
+                        <span className="truncate">
+                          {pick({ en: 'Evacuation:', fil: 'Evacuation:' })}{' '}
+                          {barangay.evacuationCenter}
+                        </span>
+                      </li>
+                    </ul>
+                    <span className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-link">
+                      {pick({
+                        en: 'Barangay details',
+                        fil: 'Detalye ng barangay',
+                      })}
+                      <ArrowRight className="h-4 w-4" aria-hidden />
+                    </span>
+                  </div>
+                </article>
+              </li>
             );
           })}
-        </div>
+        </ul>
 
-        {/* Authoritative Demographic Data Source Footnote */}
-        <div className="mt-8 pt-4 border-t border-net text-xs text-muted flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2">
-          <span>
-            Demographic figures verified from the{' '}
-            <strong>
-              Philippine Statistics Authority (PSA) 2020 Census of Population
-              (POPCEN)
-            </strong>
-            .
-          </span>
-          <span>
-            Municipality of Obando PSGC:{' '}
-            <strong className="font-mono">0301414000</strong>
-          </span>
-        </div>
+        <p className="mt-8 border-t border-net pt-4 text-xs text-muted">
+          {pick({
+            en: 'Population: PSA 2024 Census of Population (POPCEN), via BetterGov Statistics. Municipality of Obando PSGC 0301414000.',
+            fil: 'Populasyon: PSA 2024 Census of Population (POPCEN), sa BetterGov Statistics. PSGC ng Bayan ng Obando: 0301414000.',
+          })}
+        </p>
       </Section>
     </>
+  );
+}
+
+function InfoCard({
+  icon: Icon,
+  title,
+  children,
+}: {
+  icon: typeof MapPin;
+  title: string;
+  children: ReactNode;
+}) {
+  return (
+    <div className="card flex items-start gap-3 p-5">
+      <span className="icon-tile shrink-0" aria-hidden>
+        <Icon className="h-5 w-5" />
+      </span>
+      <div className="min-w-0 text-sm text-muted">
+        <h2 className="font-semibold text-ink">{title}</h2>
+        <div className="mt-1">{children}</div>
+      </div>
+    </div>
   );
 }
