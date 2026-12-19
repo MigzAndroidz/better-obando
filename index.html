@@ -9,6 +9,7 @@
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
     <meta name="theme-color" content="#12324A" />
+    <meta name="color-scheme" content="light" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>BetterObando | Community portal for Obando</title>
     <meta
@@ -22,21 +23,10 @@
       rel="stylesheet"
     />
     <script>
-      (function () {
-        try {
-          var root = document.documentElement;
-          var palette = localStorage.getItem('obando-palette');
-          if (palette === 'heritage')
-            root.setAttribute('data-palette', 'heritage');
-          var theme = localStorage.getItem('obando-theme');
-          var dark =
-            theme === 'dark' ||
-            (!theme &&
-              window.matchMedia('(prefers-color-scheme: dark)').matches);
-          if (dark) root.setAttribute('data-theme', 'dark');
-          root.style.colorScheme = dark ? 'dark' : 'light';
-        } catch (e) {}
-      })();
+      try {
+        localStorage.removeItem('obando-palette');
+        localStorage.removeItem('obando-theme');
+      } catch (e) {}
     </script>
   </head>
 

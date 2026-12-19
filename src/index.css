@@ -5,13 +5,9 @@
 @source '../node_modules/@bettergov/kapwa/dist';
 @import '@bettergov/kapwa/styles';
 
-@custom-variant dark (&:where([data-theme='dark'], [data-theme='dark'] *));
-
 /*
-  Obando visual identity
-  Shore sand, lagoon water, and the May fiesta sun.
-  River & Mangrove is the everyday bay. Fiesta & Heritage
-  shifts the same shapes to the festival wine of Sayaw sa Obando.
+  Obando visual identity, light mode only.
+  Shore sand, lagoon water, carmine hotlines, and the May fiesta sun.
 */
 
 :root {
@@ -61,74 +57,6 @@
   --color-kapwa-text-link: var(--link);
   --color-kapwa-text-link-hover: var(--lagoon-deep);
   color-scheme: light;
-}
-
-[data-palette='heritage'] {
-  --sand: #fbf3ee;
-  --foam: #fffaf7;
-  --shore: #f3e4dc;
-  --ink: #2a1618;
-  --muted: #5c3d42;
-  --net: #ead9d0;
-  --bay: #4a1822;
-  --lagoon: #8e2f3a;
-  --lagoon-deep: #6e222b;
-  --link: #7a2430;
-  --sun: #c8890a;
-  --fiesta: #8e2f3a;
-  --alert: #8e2f3a;
-  --cream: #fbf3ee;
-  --on-bay: #fbf3ee;
-
-  --theme-primary-50: #fbeeee;
-  --theme-primary-100: #f6d5d8;
-  --theme-primary-200: #e8a8af;
-  --theme-primary-300: #d47480;
-  --theme-primary-400: #b44b58;
-  --theme-primary-500: #8e2f3a;
-  --theme-primary-600: #7a2430;
-  --theme-primary-700: #641c26;
-  --theme-primary-800: #4c1820;
-  --theme-primary-900: #3a1018;
-}
-
-[data-theme='dark'] {
-  --sand: #10181c;
-  --foam: #172226;
-  --shore: #1e2c31;
-  --ink: #f6f0e4;
-  --muted: #c9d4ce;
-  --net: #2d4148;
-  --bay: #0c2433;
-  --link: #8ee0d8;
-  --sun: #f0c14a;
-  --fiesta: #f3b4bc;
-  --cream: #f6f0e4;
-  --on-bay: #f6f0e4;
-  color-scheme: dark;
-
-  --color-kapwa-bg-surface: var(--foam);
-  --color-kapwa-bg-surface-raised: var(--shore);
-  --color-kapwa-border-weak: var(--net);
-  --color-kapwa-text-strong: var(--ink);
-  --color-kapwa-text-support: var(--muted);
-  --color-kapwa-text-link: var(--link);
-  --color-kapwa-text-link-hover: var(--cream);
-}
-
-[data-theme='dark'][data-palette='heritage'] {
-  --sand: #1a1214;
-  --foam: #26181c;
-  --shore: #311f24;
-  --ink: #fbf3ee;
-  --muted: #e4cdc8;
-  --net: #433036;
-  --bay: #2a1016;
-  --link: #f3b4bc;
-  --sun: #f0c14a;
-  --fiesta: #f3b4bc;
-  --cream: #fbf3ee;
-  --on-bay: #fbf3ee;
 }
 
 @theme {
@@ -235,10 +163,6 @@ h3,
 :focus-visible {
   outline: 2px solid var(--bay);
   outline-offset: 2px;
-}
-
-[data-theme='dark'] :focus-visible {
-  outline-color: var(--sun);
 }
 
 .on-bay :focus-visible {
@@ -354,19 +278,92 @@ h3,
     color: #0b5a32;
   }
 
-  [data-theme='dark'] .chip-ok {
-    background: #123528;
-    color: #b6f0cf;
-  }
-
   .chip-wait {
     background: #fbf3dc;
     color: #6b4e0a;
   }
 
-  [data-theme='dark'] .chip-wait {
-    background: #3a2e12;
-    color: #f6e2a8;
+  .kicker {
+    display: inline-block;
+    font-family: var(--font-kapwa-sans);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    line-height: 1.3;
+    text-transform: uppercase;
+    color: var(--link);
+  }
+
+  .card {
+    border-radius: 1rem;
+    border: 1px solid var(--net);
+    background: var(--foam);
+    box-shadow: 0 1px 2px rgb(28 36 48 / 0.04);
+  }
+
+  .card-lift {
+    transition:
+      transform 160ms ease,
+      box-shadow 160ms ease,
+      border-color 160ms ease;
+  }
+
+  .card-lift:hover {
+    transform: translateY(-2px);
+    border-color: color-mix(in srgb, var(--lagoon) 55%, var(--net));
+    box-shadow: 0 10px 24px -14px rgb(18 50 74 / 0.35);
+  }
+
+  .icon-tile {
+    display: inline-flex;
+    height: 2.75rem;
+    width: 2.75rem;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.9rem;
+    background: var(--shore);
+    color: var(--lagoon);
+  }
+
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    border-radius: 9999px;
+    padding: 0.15rem 0.65rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    line-height: 1.5;
+  }
+
+  .seg {
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: 0.25rem;
+    border-radius: 9999px;
+    border: 1px solid var(--net);
+    background: var(--foam);
+    padding: 0.25rem;
+  }
+
+  .seg > button {
+    min-height: 2.25rem;
+    border-radius: 9999px;
+    padding: 0 0.85rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--muted);
+  }
+
+  .seg > button:hover {
+    color: var(--ink);
+  }
+
+  .seg > button[aria-pressed='true'],
+  .seg > button[aria-selected='true'] {
+    background: var(--lagoon);
+    color: #fff;
   }
 }
 
