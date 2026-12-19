@@ -49,9 +49,10 @@ const Footer: React.FC = () => {
               </div>
             </div>
             <p className="mb-4 text-sm leading-relaxed text-on-bay/80">
-              An independent, community-driven civic platform providing
-              residents, businesses, and pilgrims of Obando with accessible
-              information, hotlines, and public services.
+              {t(
+                'footer.tagline',
+                'An independent, volunteer-built guide to services, hotlines, open data, and heritage for the people and pilgrims of Obando.'
+              )}
             </p>
             <div className="flex gap-2">
               {footerNavigation.socialLinks.map(link => (
@@ -71,30 +72,28 @@ const Footer: React.FC = () => {
 
           {footerNavigation.mainSections.map(section => (
             <div key={section.title}>
-              <h2 className="mb-3 font-display text-base font-semibold">
-                {section.title}
+              <h2 className="mb-3 font-display text-base font-semibold text-sun">
+                {t(section.i18nKey, section.title)}
               </h2>
-              <ul className="space-y-2">
+              <ul className="space-y-1">
                 {section.links.map(link => {
-                  const label =
-                    link.href === '/transparency'
-                      ? t('navbar.transparency', link.label)
-                      : link.label;
+                  const label = t(link.i18nKey, link.label);
                   return (
-                    <li key={link.label}>
+                    <li key={link.href}>
                       {isExternal(link.href) ? (
                         <a
                           href={link.href}
                           target="_blank"
                           rel="noreferrer"
-                          className="text-sm text-on-bay/80 hover:text-on-bay hover:underline"
+                          className="inline-flex min-h-8 items-center text-sm text-on-bay/80 hover:text-on-bay hover:underline"
                         >
                           {label}
+                          <span className="sr-only"> {t('a11y.newTab')}</span>
                         </a>
                       ) : (
                         <Link
                           to={link.href}
-                          className="text-sm text-on-bay/80 hover:text-on-bay hover:underline"
+                          className="inline-flex min-h-8 items-center text-sm text-on-bay/80 hover:text-on-bay hover:underline"
                         >
                           {label}
                         </Link>
@@ -111,14 +110,16 @@ const Footer: React.FC = () => {
           <p>{t('footer.copyright')}</p>
           <div className="flex flex-wrap gap-x-4 gap-y-2">
             <Link to="/about" className="hover:text-on-bay">
-              About
+              {t('footer.links.about', 'About Better Obando')}
             </Link>
-            <Link to="/barangays" className="hover:text-on-bay">
-              Barangays
-            </Link>
-            <Link to="/community-tools" className="hover:text-on-bay">
-              Hotlines & Tools
-            </Link>
+            <a
+              href="https://bettergov.ph/join-us"
+              target="_blank"
+              rel="noreferrer"
+              className="hover:text-on-bay"
+            >
+              {t('footer.links.volunteer', 'Volunteer')}
+            </a>
             <a
               href="https://bettergov.ph"
               target="_blank"

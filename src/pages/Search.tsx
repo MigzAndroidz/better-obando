@@ -20,12 +20,14 @@ const QUICK_LINKS = [
   { labelKey: 'searchPage.tide', href: '/community-tools' },
   { labelKey: 'searchPage.barangays', href: '/barangays' },
   { labelKey: 'searchPage.transparency', href: '/transparency' },
+  { labelKey: 'searchPage.discover', href: '/discover' },
+  { labelKey: 'searchPage.statistics', href: '/statistics' },
 ];
 
 interface PagefindHit {
   url: string;
   excerpt: string;
-  meta?: { title?: string; section?: string };
+  meta?: { title?: string; section?: string; route?: string };
 }
 
 interface PagefindApi {
@@ -199,7 +201,7 @@ export default function Search() {
             </p>
             <ul className="space-y-3">
               {results.map(hit => {
-                const href = toRoute(hit.url);
+                const href = hit.meta?.route || toRoute(hit.url);
                 const title = hit.meta?.title || href;
                 return (
                   <li key={`${href}-${title}`}>
