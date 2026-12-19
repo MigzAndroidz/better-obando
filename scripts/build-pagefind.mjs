@@ -38,8 +38,8 @@ function writePage({ url, title, section, body }) {
 <head>
 <meta charset="utf-8">
 <title>${esc(title)}</title>
-<meta data-pagefind-meta="section" content="${esc(section)}">
-<meta data-pagefind-meta="route" content="${esc(url)}">
+<meta data-pagefind-meta="section[content]" content="${esc(section)}">
+<meta data-pagefind-meta="route[content]" content="${esc(url)}">
 </head>
 <body>
 <main data-pagefind-body>
