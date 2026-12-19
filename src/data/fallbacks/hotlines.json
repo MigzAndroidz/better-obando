@@ -1,0 +1,55 @@
+{
+  "snapshotAt": "2026-12-19T11:39:03.603Z",
+  "source": "https://hotlines.bettergov.ph/data/hotlines.json",
+  "totalListed": 451,
+  "hotlines": [
+    {
+      "name": "City Disaster Risk Valenzuela Reduction & Management Office",
+      "number": "83525000",
+      "alternates": ["82921405", "09190094045"],
+      "category": "government_hotlines",
+      "city": "Valenzuela",
+      "group": "neighbor"
+    },
+    {
+      "name": "Valenzuela City Fire Station",
+      "number": "82923519",
+      "alternates": [],
+      "category": "fire_hotlines",
+      "city": "Valenzuela",
+      "group": "neighbor"
+    },
+    {
+      "name": "Police Station - Main Station",
+      "number": "83524000",
+      "alternates": ["09064197676", "09985987868"],
+      "category": "police_hotlines",
+      "city": "Valenzuela",
+      "group": "neighbor"
+    },
+    {
+      "name": "Valenzuela City Emergency Hospital",
+      "number": "83526000",
+      "alternates": [],
+      "category": "medical_hotlines",
+      "city": "Valenzuela",
+      "group": "neighbor"
+    },
+    {
+      "name": "Valenzuela Medical Center",
+      "number": "82946711",
+      "alternates": [],
+      "category": "medical_hotlines",
+      "city": "Valenzuela",
+      "group": "neighbor"
+    },
+    {
+      "name": "PDRRMO Bulacan Rescue 911",
+      "number": "09053333319",
+      "alternates": ["09423671455"],
+      "category": "government_hotlines",
+      "city": "Bocaue",
+      "group": "province"
+    }
+  ]
+}

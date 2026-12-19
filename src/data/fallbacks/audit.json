@@ -1,14 +1,10 @@
 {
-  "snapshotAt": "2026-12-17T16:05:32+00:00",
+  "snapshotAt": "2026-12-19T11:38:57.484Z",
   "slug": "mun-obando-bulacan",
   "url": "https://audits.bettergov.ph/lgu/mun-obando-bulacan",
   "sourceFile": "2025_Volume_I.pdf",
   "sourcePage": 223,
   "inspectedYear": 2025,
-  "yearsAvailable": [
-    2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013,
-    2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025
-  ],
   "name": "Obando",
   "province": "Bulacan",
   "type": "municipality",
@@ -16,7 +12,143 @@
   "incomeClass": "2nd",
   "population2024": 61073,
   "population2020": 59978,
+  "population2015": 59197,
   "assetsCagrPct": 10.25,
+  "revenueYoyPct": 9.89,
+  "perCapita": {
+    "referencePopulation": 61073,
+    "assets": 5048.5,
+    "revenue": 4622.68,
+    "expenses": 4637.99,
+    "debtToAssetsPct": 29.7,
+    "peerGroup": "municipality:2nd",
+    "peerCount": 184,
+    "peerMedianAssets": 15783.66,
+    "peerMedianRevenue": 6158.42,
+    "peerMedianDebtRatio": 24.91
+  },
+  "barangayAggregates": [
+    {
+      "fy": 2011,
+      "totalBarangays": 11,
+      "withStatements": 11,
+      "revenue": 28754000,
+      "expenses": 30305000,
+      "assets": 7087000
+    },
+    {
+      "fy": 2012,
+      "totalBarangays": 11,
+      "withStatements": 11,
+      "revenue": 27829812.64,
+      "expenses": 28761265.57,
+      "assets": 6323196.53
+    },
+    {
+      "fy": 2013,
+      "totalBarangays": 11,
+      "withStatements": 11,
+      "revenue": 30251000,
+      "expenses": 30570000,
+      "assets": 5901000
+    },
+    {
+      "fy": 2014,
+      "totalBarangays": 11,
+      "withStatements": 11,
+      "revenue": 34502000,
+      "expenses": 33720000,
+      "assets": 6654000
+    },
+    {
+      "fy": 2015,
+      "totalBarangays": 11,
+      "withStatements": 11,
+      "revenue": 38902000,
+      "expenses": 36971000,
+      "assets": 10402000
+    },
+    {
+      "fy": 2016,
+      "totalBarangays": 11,
+      "withStatements": 11,
+      "revenue": 44372000,
+      "expenses": 39179000,
+      "assets": 15469000
+    },
+    {
+      "fy": 2017,
+      "totalBarangays": 11,
+      "withStatements": 11,
+      "revenue": 46633000,
+      "expenses": 42976000,
+      "assets": 19141000
+    },
+    {
+      "fy": 2018,
+      "totalBarangays": 11,
+      "withStatements": 11,
+      "revenue": 50621000,
+      "expenses": 48351000,
+      "assets": 21097000
+    },
+    {
+      "fy": 2019,
+      "totalBarangays": 11,
+      "withStatements": 6,
+      "revenue": 28685000,
+      "expenses": 28093000,
+      "assets": 4311000
+    },
+    {
+      "fy": 2020,
+      "totalBarangays": 11,
+      "withStatements": 5,
+      "revenue": 20903000,
+      "expenses": 21950000,
+      "assets": 7131000
+    },
+    {
+      "fy": 2021,
+      "totalBarangays": 11,
+      "withStatements": 11,
+      "revenue": 67611000,
+      "expenses": 64574000,
+      "assets": 27757000
+    },
+    {
+      "fy": 2022,
+      "totalBarangays": 11,
+      "withStatements": 11,
+      "revenue": 88223000,
+      "expenses": 83183000,
+      "assets": 32402000
+    },
+    {
+      "fy": 2023,
+      "totalBarangays": 11,
+      "withStatements": 6,
+      "revenue": 65841000,
+      "expenses": 66042000,
+      "assets": 28622000
+    },
+    {
+      "fy": 2024,
+      "totalBarangays": 11,
+      "withStatements": 4,
+      "revenue": 25580000,
+      "expenses": 22074000,
+      "assets": 10728000
+    },
+    {
+      "fy": 2025,
+      "totalBarangays": 11,
+      "withStatements": 11,
+      "revenue": 99525000,
+      "expenses": 95217000,
+      "assets": 43916000
+    }
+  ],
   "timeline": [
     {
       "fy": 2002,
@@ -267,7 +399,7 @@
         {
           "category": "PPE & Land",
           "amount": 20585853.87,
-          "text": "The balances of the Cash, Other Receivable and Property, Plant and Equipment (PPE) accounts as of year-end were unreliable due to a) unadjusted and unreconciled bank and book reconciling items amounting to P271,339.79pertaining to prior and current years\u2019 transactions that rem\u2026",
+          "text": "The balances of the Cash, Other Receivable and Property, Plant and Equipment (PPE) accounts as of year-end were unreliable due to a) unadjusted and unreconciled bank and book reconciling items amounting to P271,339.79pertaining to prior and current years’ transactions that rem…",
           "page": 94
         }
       ]
@@ -315,7 +447,7 @@
         {
           "category": "Advances & Liquidations",
           "amount": 1997000,
-          "text": "Error and deficiency noted on the Cash Advance for Confidential Fund amounting to \u20b11.997 million granted to the Municipal Administrator, which was recorded in the books as liquidated already even without the duly stamped \u201creceived\u201d Transmittal Letter to the Intelligence and Co\u2026",
+          "text": "Error and deficiency noted on the Cash Advance for Confidential Fund amounting to ₱1.997 million granted to the Municipal Administrator, which was recorded in the books as liquidated already even without the duly stamped “received” Transmittal Letter to the Intelligence and Co…",
           "page": 93
         }
       ]
@@ -327,18 +459,22 @@
         {
           "category": "Advances & Liquidations",
           "amount": 6292000,
-          "text": "Cash Advance (CA) of \u20b16.292 million for the payment of Emergency Subsidy Program \u2013 Social Amelioration Program (ESP-SAP) under the Bayanihan to Recover as One Act had an unliquidated balance of \u20b1130,000.00 at year-end due to time constraints",
+          "text": "Cash Advance (CA) of ₱6.292 million for the payment of Emergency Subsidy Program – Social Amelioration Program (ESP-SAP) under the Bayanihan to Recover as One Act had an unliquidated balance of ₱130,000.00 at year-end due to time constraints",
           "page": 114
         },
         {
           "category": "PPE & Land",
           "amount": 172462000,
-          "text": "The reliability of the Property, Plant and Equipment (PPE) accounts totaling \u20b1172.462 million as of December 31, 2020 could not be ascertained due to: (a) discrepancy of \u20b182.939 million between the physical inventory report on PPE prepared by the GSO/Treasury Office and the PP\u2026",
+          "text": "The reliability of the Property, Plant and Equipment (PPE) accounts totaling ₱172.462 million as of December 31, 2020 could not be ascertained due to: (a) discrepancy of ₱82.939 million between the physical inventory report on PPE prepared by the GSO/Treasury Office and the PP…",
           "page": 114
         }
       ]
     },
-    { "fy": 2021, "opinion": "Unmodified", "findings": [] },
+    {
+      "fy": 2021,
+      "opinion": "Unmodified",
+      "findings": []
+    },
     {
       "fy": 2022,
       "opinion": "Qualified",
@@ -346,13 +482,13 @@
         {
           "category": "Receivables & Taxes",
           "amount": 40605844.52,
-          "text": "Uncertained accuracy and validity of Real Property Tax (RPT) and Special Education Tax (SET) Receivable accounts amounting to \u20b120,302,922.26 each or a total of \u20b140,605,844.52 as at year-end because the amounts set up at the beginning of the year were based on the Assessment Ro\u2026",
+          "text": "Uncertained accuracy and validity of Real Property Tax (RPT) and Special Education Tax (SET) Receivable accounts amounting to ₱20,302,922.26 each or a total of ₱40,605,844.52 as at year-end because the amounts set up at the beginning of the year were based on the Assessment Ro…",
           "page": 105
         },
         {
           "category": "PPE & Land",
           "amount": 122855240.72,
-          "text": "Uncertained accuracy and reliability of the reported Property, Plant and Equipment (PPE) accounts\u2019 total carrying value of \u20b1122,855,240.72 as at year-end due to the following deficiencies: a) Non-conduct of complete physical inventory of PPE as of December 31, 2022. b) Unresol\u2026",
+          "text": "Uncertained accuracy and reliability of the reported Property, Plant and Equipment (PPE) accounts’ total carrying value of ₱122,855,240.72 as at year-end due to the following deficiencies: a) Non-conduct of complete physical inventory of PPE as of December 31, 2022. b) Unresol…",
           "page": 105
         }
       ]
@@ -364,19 +500,19 @@
         {
           "category": "Inventories & Supplies",
           "amount": 33864.47,
-          "text": "Unascertained existence, ownership, and valuation of the reported year-end balances of the Inventory Held for Consumption account of \u20b133,864.47, and other Inventory accounts with nil balances owing to: a) non-application of the Perpetual Inventory Method (PIM) in the recording\u2026",
+          "text": "Unascertained existence, ownership, and valuation of the reported year-end balances of the Inventory Held for Consumption account of ₱33,864.47, and other Inventory accounts with nil balances owing to: a) non-application of the Perpetual Inventory Method (PIM) in the recording…",
           "page": 101
         },
         {
           "category": "PPE & Land",
           "amount": 132591168.41,
-          "text": "(b) unestablished existence and reliability of the total carrying value of the PPE accounts amounting to \u20b1132,591,168.41 as of December 31, 2023 due to the (i) non-preparation of PPE Ledger Cards (PPELC) and Property Cards (PC) by the MAO and MTO, respectively; (ii) non-creati\u2026",
+          "text": "(b) unestablished existence and reliability of the total carrying value of the PPE accounts amounting to ₱132,591,168.41 as of December 31, 2023 due to the (i) non-preparation of PPE Ledger Cards (PPELC) and Property Cards (PC) by the MAO and MTO, respectively; (ii) non-creati…",
           "page": 101
         },
         {
           "category": "Trust & Special Funds",
           "amount": 15947216.76,
-          "text": "(c) failure to transfer the unexpended balance of the Local Disaster Risk Reduction and Management Fund (LDRRMF), amounting to \u20b115,947,216.76 to the Trust Liability (TL) \u2013 Disaster Risk Reduction Management Fund (DRRMF) account at year-end.",
+          "text": "(c) failure to transfer the unexpended balance of the Local Disaster Risk Reduction and Management Fund (LDRRMF), amounting to ₱15,947,216.76 to the Trust Liability (TL) – Disaster Risk Reduction Management Fund (DRRMF) account at year-end.",
           "page": 101
         }
       ]
@@ -388,19 +524,19 @@
         {
           "category": "PPE & Land",
           "amount": 149769393.58,
-          "text": "The accuracy and existence of the PPE accounts\u2019 total carrying value of \u20b1149,769,393.58 as of December 31, 2024, could not be reliably established due to several deficiencies noted during audit, including: a. Misclassification of infrastructure-related expenditures totaling \u20b13\u2026",
+          "text": "The accuracy and existence of the PPE accounts’ total carrying value of ₱149,769,393.58 as of December 31, 2024, could not be reliably established due to several deficiencies noted during audit, including: a. Misclassification of infrastructure-related expenditures totaling ₱3…",
           "page": 125
         },
         {
           "category": "Inventories & Supplies",
           "amount": 49168206.28,
-          "text": "The accuracy, completeness, and existence of the reported year-end Inventory account balance of \u20b188,340.22 could not be established due to internal control lapses, including: a. Non-conduct of physical count of inventories; b. Non-maintenance of inventory records such as Stock\u2026",
+          "text": "The accuracy, completeness, and existence of the reported year-end Inventory account balance of ₱88,340.22 could not be established due to internal control lapses, including: a. Non-conduct of physical count of inventories; b. Non-maintenance of inventory records such as Stock…",
           "page": 125
         },
         {
           "category": "Payables & Inter-Fund",
           "amount": 3181076.16,
-          "text": "Dormant liabilities totaling \u20b13,181,076.16, comprising Accounts Payable, Due to NGAs, Bail Bonds Payable, Guaranty/Security Deposit Payables, and Other Payables, remained outstanding as of December 31, 2024 without proper documentation, reconciliation, or validation, contrary\u2026",
+          "text": "Dormant liabilities totaling ₱3,181,076.16, comprising Accounts Payable, Due to NGAs, Bail Bonds Payable, Guaranty/Security Deposit Payables, and Other Payables, remained outstanding as of December 31, 2024 without proper documentation, reconciliation, or validation, contrary…",
           "page": 125
         }
       ]
@@ -412,13 +548,13 @@
         {
           "category": "PPE & Land",
           "amount": 26628573.88,
-          "text": "The reported Cash and Cash Equivalents and Accounts Payable balances as of December 31, 2025 were understated by \u20b1123,392.84 and \u20b151,830.75, respectively, due to in the reconciliation and recording of cash transactions, including errors in the liation Statements, inclusion of\u2026",
+          "text": "The reported Cash and Cash Equivalents and Accounts Payable balances as of December 31, 2025 were understated by ₱123,392.84 and ₱51,830.75, respectively, due to in the reconciliation and recording of cash transactions, including errors in the liation Statements, inclusion of…",
           "page": 95
         },
         {
           "category": "Financial Reporting & Other",
           "amount": 3996000,
-          "text": "The procured solid waste collection trucks amounting to \u20b13,996,000.00 were erroneously recorded under Motor Vehicles instead of Construction and Heavy Equipment. As a result, Motor Vehicles was overstated and Construction and Heavy Equipment was understated by \u20b13,996,000.00 as\u2026",
+          "text": "The procured solid waste collection trucks amounting to ₱3,996,000.00 were erroneously recorded under Motor Vehicles instead of Construction and Heavy Equipment. As a result, Motor Vehicles was overstated and Construction and Heavy Equipment was understated by ₱3,996,000.00 as…",
           "page": 97
         }
       ]

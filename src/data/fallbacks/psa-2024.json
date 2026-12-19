@@ -1,0 +1,137 @@
+{
+  "snapshotAt": "2026-12-19T11:39:27.505Z",
+  "tables": {
+    "popcen": {
+      "id": "bff31e8903b87f8119c1",
+      "title": "Total Population, Household Population, and Number of Households by Province, City, Municipality, and Barangay as of 01 July 2024: Central Luzon",
+      "release": "2026-08-12T09-17-53-a49f99b90cb1",
+      "source": "https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__1A__PO_2024/0031A6DTPH2.px",
+      "page": "https://statistics.bettergov.ph/datasets/bff31e8903b87f8119c1"
+    },
+    "density": {
+      "id": "05c931eaecec498f9756",
+      "title": "Population, Land Area, Population Density, and Percent Change in Population Density by Region, Province/Highly Urbanized City, and City/Municipality: 2015, 2020, and 2024",
+      "release": "2026-08-12T09-17-54-9f184c8f2d6c",
+      "source": "https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__1A__PO_2024/0221A6DLPD0.px",
+      "page": "https://statistics.bettergov.ph/datasets/05c931eaecec498f9756"
+    },
+    "urban": {
+      "id": "4879ea33985e005d7fa3",
+      "title": "Total Population, Urban Population, and Percent Urban by Region, Province, Highly Urbanized City, and City/Municipality: Philippines, 2024",
+      "release": "2026-08-12T09-17-54-864dc290ff00",
+      "source": "https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__1A__PO_2024/0241A6DPUP1.px",
+      "page": "https://statistics.bettergov.ph/datasets/4879ea33985e005d7fa3"
+    }
+  },
+  "municipality": {
+    "name": "Obando",
+    "total": 61073,
+    "householdPopulation": 61072,
+    "households": 22270
+  },
+  "province": {
+    "name": "Bulacan",
+    "total": 3876806,
+    "householdPopulation": 3870674,
+    "households": 1100041
+  },
+  "barangays": {
+    "0301414001": {
+      "name": "Binuangan",
+      "total": 5049,
+      "householdPopulation": 5049,
+      "households": 2045
+    },
+    "0301414002": {
+      "name": "Catanghalan",
+      "total": 3085,
+      "householdPopulation": 3085,
+      "households": 918
+    },
+    "0301414003": {
+      "name": "Hulo",
+      "total": 2460,
+      "householdPopulation": 2460,
+      "households": 1118
+    },
+    "0301414004": {
+      "name": "Lawa",
+      "total": 9174,
+      "householdPopulation": 9174,
+      "households": 3375
+    },
+    "0301414005": {
+      "name": "Salambao",
+      "total": 1841,
+      "householdPopulation": 1841,
+      "households": 668
+    },
+    "0301414006": {
+      "name": "Paco",
+      "total": 7253,
+      "householdPopulation": 7253,
+      "households": 2323
+    },
+    "0301414007": {
+      "name": "Pag-asa",
+      "total": 3510,
+      "householdPopulation": 3510,
+      "households": 1072
+    },
+    "0301414008": {
+      "name": "Paliwas",
+      "total": 5523,
+      "householdPopulation": 5522,
+      "households": 1915
+    },
+    "0301414009": {
+      "name": "Panghulo",
+      "total": 13426,
+      "householdPopulation": 13426,
+      "households": 5257
+    },
+    "0301414010": {
+      "name": "San Pascual",
+      "total": 7903,
+      "householdPopulation": 7903,
+      "households": 2759
+    },
+    "0301414011": {
+      "name": "Tawiran",
+      "total": 1849,
+      "householdPopulation": 1849,
+      "households": 820
+    }
+  },
+  "density": {
+    "municipality": {
+      "population2015": 59197,
+      "population2020": 59978,
+      "population2024": 61073,
+      "landAreaKm2": 15.42,
+      "density2015": 3838.975356679637,
+      "density2020": 3889.623865110246,
+      "density2024": 3960.635538261997,
+      "densityChange2015to2020Pct": 1.31932361437235,
+      "densityChange2015to2024Pct": 3.169079514164569,
+      "densityChange2020to2024Pct": 1.825669412117777
+    },
+    "province": {
+      "population2015": 3292071,
+      "population2020": 3708890,
+      "population2024": 3876806,
+      "landAreaKm2": 2942.54,
+      "density2015": 1118.785471055619,
+      "density2020": 1260.438260822283,
+      "density2024": 1317.503245495388,
+      "densityChange2015to2020Pct": 12.66130043975358,
+      "densityChange2015to2024Pct": 17.76191947257517,
+      "densityChange2020to2024Pct": 4.527392292572709
+    }
+  },
+  "urban": {
+    "urbanPopulation": 51838,
+    "percentUrban": 84.87875165785208,
+    "provincePercentUrban": 82.77182299036888
+  }
+}
