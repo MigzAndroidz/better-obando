@@ -23,38 +23,14 @@ export const mainNavigation: NavigationItem[] = [
         href: `/services/${category.slug}`,
       })),
       {
+        label: 'Forms & Permits Hub',
+        href: '/forms',
+        i18nKey: 'navbar.formsHub',
+      },
+      {
         label: 'View All Services →',
         href: '/services',
-      },
-    ],
-  },
-  {
-    label: 'Forms & Permits',
-    href: '/forms',
-    children: [
-      {
-        label: 'BPLO Business Permits & BOSS',
-        href: '/forms',
-      },
-      {
-        label: 'Civil Registry (Birth, Marriage, Death)',
-        href: '/forms',
-      },
-      {
-        label: 'Building & Occupancy Permits (OBO)',
-        href: '/forms',
-      },
-      {
-        label: 'Senior & PWD Assistance (MSWDO)',
-        href: '/forms',
-      },
-      {
-        label: 'Cedula & Property Tax (Treasury)',
-        href: '/forms',
-      },
-      {
-        label: 'All Forms & Requirements Hub →',
-        href: '/forms',
+        i18nKey: 'navbar.allServices',
       },
     ],
   },
@@ -73,20 +49,80 @@ export const mainNavigation: NavigationItem[] = [
     ],
   },
   {
+    label: 'Discover',
+    href: '/discover',
+    children: [
+      {
+        label: 'Landmarks & Places',
+        href: '/discover#landmarks',
+        i18nKey: 'navbar.landmarks',
+      },
+      {
+        label: '3-Day Fiesta Guide',
+        href: '/discover#fiesta',
+        i18nKey: 'navbar.fiestaGuide',
+      },
+      {
+        label: 'History & Coastal Heritage',
+        href: '/discover#history',
+        i18nKey: 'navbar.history',
+      },
+      {
+        label: 'Photo Credits',
+        href: '/discover#photo-credits',
+        i18nKey: 'navbar.photoCredits',
+      },
+    ],
+  },
+  {
     label: 'Community Tools',
     href: '/community-tools',
     children: [
       {
         label: 'High Tide & Flood Advisory',
-        href: '/community-tools',
+        href: '/community-tools?tool=tide',
+        i18nKey: 'navbar.tideTool',
       },
       {
         label: 'Obando Hotlines Directory',
-        href: '/community-tools',
+        href: '/community-tools?tool=hotlines',
+        i18nKey: 'navbar.hotlinesTool',
       },
       {
         label: 'Fertility Dance & Heritage Guide',
-        href: '/community-tools',
+        href: '/community-tools?tool=heritage',
+        i18nKey: 'navbar.heritageTool',
+      },
+    ],
+  },
+  {
+    label: 'Open Data',
+    href: '/transparency',
+    children: [
+      {
+        label: 'DPWH Infrastructure Dashboard',
+        href: '/transparency',
+        i18nKey: 'navbar.infraDashboard',
+      },
+      {
+        label: 'COA Audits & Finances',
+        href: '/transparency?tab=audits',
+        i18nKey: 'navbar.audits',
+      },
+      {
+        label: 'National Budget (GAA)',
+        href: '/transparency?tab=budget',
+        i18nKey: 'navbar.budget',
+      },
+      {
+        label: 'Procurement (PhilGEPS)',
+        href: '/transparency?tab=procurement',
+        i18nKey: 'navbar.procurement',
+      },
+      {
+        label: 'Population & Statistics',
+        href: '/statistics',
+        i18nKey: 'navbar.statistics',
       },
     ],
   },
@@ -114,10 +150,6 @@ export const mainNavigation: NavigationItem[] = [
         label: "Citizen's Charter & Transparency",
         href: '/government/transparency-documents/citizens-charter',
       },
-      {
-        label: 'Audits, Budget & Projects',
-        href: '/transparency',
-      },
     ],
   },
 ];
@@ -125,51 +157,110 @@ export const mainNavigation: NavigationItem[] = [
 export const footerNavigation = {
   mainSections: [
     {
-      title: 'About',
+      title: 'Discover',
+      i18nKey: 'footer.sections.discover',
       links: [
-        { label: 'About Better Obando', href: '/about' },
-        { label: 'The 11 Barangays', href: '/barangays' },
-        { label: 'Forms & Permits Hub', href: '/forms' },
-        { label: 'Community Tools & Tide Watch', href: '/community-tools' },
-        { label: 'Volunteer / Join Us', href: 'https://bettergov.ph/join-us' },
+        {
+          label: 'Discover Obando',
+          href: '/discover',
+          i18nKey: 'footer.links.discover',
+        },
+        {
+          label: '3-Day Fiesta Guide',
+          href: '/discover#fiesta',
+          i18nKey: 'navbar.fiestaGuide',
+        },
+        {
+          label: 'History & Coastal Heritage',
+          href: '/discover#history',
+          i18nKey: 'navbar.history',
+        },
+        {
+          label: 'The 11 Barangays',
+          href: '/barangays',
+          i18nKey: 'footer.links.barangays',
+        },
+        {
+          label: 'Photo Credits',
+          href: '/discover#photo-credits',
+          i18nKey: 'navbar.photoCredits',
+        },
+        {
+          label: 'About Better Obando',
+          href: '/about',
+          i18nKey: 'footer.links.about',
+        },
       ],
     },
     {
       title: 'Services',
+      i18nKey: 'footer.sections.services',
       links: [
-        { label: 'All Services Catalog', href: '/services' },
-        ...(servicesData.categories as Category[])
-          .slice(0, 4)
-          .map(category => ({
-            label: category.category,
-            href: `/services/${category.slug}`,
-          })),
-        { label: 'Obando Hotlines', href: '/community-tools' },
+        {
+          label: 'All Services',
+          href: '/services',
+          i18nKey: 'footer.links.services',
+        },
+        {
+          label: 'Forms & Permits Hub',
+          href: '/forms',
+          i18nKey: 'navbar.formsHub',
+        },
+        {
+          label: 'High Tide & Flood Advisory',
+          href: '/community-tools?tool=tide',
+          i18nKey: 'navbar.tideTool',
+        },
+        {
+          label: 'Obando Hotlines',
+          href: '/community-tools?tool=hotlines',
+          i18nKey: 'navbar.hotlinesTool',
+        },
+        {
+          label: 'BetterGov Hotlines Directory',
+          href: 'https://hotlines.bettergov.ph/',
+          i18nKey: 'footer.links.betterGovHotlines',
+        },
       ],
     },
     {
-      title: 'Government',
+      title: 'Open Government',
+      i18nKey: 'footer.sections.openGov',
       links: [
         {
-          label: 'Mayor Leonardo "Ding" Valeda',
-          href: '/government/departments/executive',
+          label: 'DPWH Infrastructure Dashboard',
+          href: '/transparency',
+          i18nKey: 'navbar.infraDashboard',
         },
         {
-          label: 'Sangguniang Bayan',
-          href: '/government/departments/legislative',
+          label: 'Population & Statistics',
+          href: '/statistics',
+          i18nKey: 'navbar.statistics',
         },
-        { label: 'Open Data Philippines', href: 'https://data.gov.ph' },
+        {
+          label: 'COA Audits & Finances',
+          href: '/transparency?tab=audits',
+          i18nKey: 'navbar.audits',
+        },
+        {
+          label: 'Procurement (PhilGEPS)',
+          href: '/transparency?tab=procurement',
+          i18nKey: 'navbar.procurement',
+        },
+        {
+          label: 'Municipal Officials',
+          href: '/government/departments/executive',
+          i18nKey: 'footer.links.officials',
+        },
+        {
+          label: 'PhilGEPS (official)',
+          href: 'https://www.philgeps.gov.ph/',
+          i18nKey: 'footer.links.philgeps',
+        },
         {
           label: 'Freedom of Information (FOI)',
           href: 'https://www.foi.gov.ph',
-        },
-        {
-          label: 'Audits, Budget & Projects',
-          href: '/transparency',
-        },
-        {
-          label: 'Official Gazette PH',
-          href: 'https://www.officialgazette.gov.ph',
+          i18nKey: 'footer.links.foi',
         },
       ],
     },

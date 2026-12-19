@@ -11,9 +11,7 @@ export default function PageHeader({
 }) {
   return (
     <header className="mb-8 max-w-3xl">
-      {kicker && (
-        <p className="text-sm font-semibold text-link mb-1">{kicker}</p>
-      )}
+      {kicker && <p className="kicker mb-2">{kicker}</p>}
       <h1 className="font-display text-[2rem] leading-tight sm:text-4xl font-semibold tracking-tight text-ink">
         {title}
       </h1>

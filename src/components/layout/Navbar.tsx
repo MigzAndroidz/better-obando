@@ -1,10 +1,9 @@
 import React, { useEffect, useId, useRef, useState } from 'react';
-import { X, Menu, ChevronDown, Search, Moon, Sun, Palette } from 'lucide-react';
+import { X, Menu, ChevronDown, Search } from 'lucide-react';
 import { mainNavigation } from '../../data/navigation';
 import { Link, useLocation } from 'react-router';
 import { useTranslation } from 'react-i18next';
 import EmergencyBar from './EmergencyBar';
-import { useAppearance } from '../../hooks/useAppearance';
 
 function LanguageSwitch({
   isFilipino,
@@ -48,7 +47,6 @@ function LanguageSwitch({
 const Navbar: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [activeMenu, setActiveMenu] = useState<string | null>(null);
-  const { palette, scheme, togglePalette, toggleScheme } = useAppearance();
   const { t, i18n } = useTranslation('common');
   const location = useLocation();
   const menuButtonRef = useRef<HTMLButtonElement>(null);
@@ -97,6 +95,10 @@ const Navbar: React.FC = () => {
         return t('navbar.services', 'Services');
       case 'Forms & Permits':
         return t('navbar.forms', 'Forms & Permits');
+      case 'Discover':
+        return t('navbar.discover', 'Discover');
+      case 'Open Data':
+        return t('navbar.openData', 'Open Data');
       case 'Barangays':
         return t('navbar.barangays', 'Barangays');
       case 'Community Tools':
@@ -110,28 +112,17 @@ const Navbar: React.FC = () => {
     }
   };
 
-  const getChildLabel = (label: string) => {
-    if (label === 'Audits, Budget & Projects') {
-      return t('navbar.transparency', 'Audits, Budget & Projects');
-    }
-    return label;
+  const getChildLabel = (child: { label: string; i18nKey?: string }) =>
+    child.i18nKey ? t(child.i18nKey, child.label) : child.label;
+
+  const isActive = (href: string, children?: { href: string }[]) => {
+    const path = location.pathname;
+    const matches = (target: string) => {
+      const base = target.split(/[?#]/)[0];
+      return path === base || path.startsWith(`${base}/`);
+    };
+    return matches(href) || !!children?.some(child => matches(child.href));
   };
-
-  const isActive = (href: string) =>
-    location.pathname === href || location.pathname.startsWith(`${href}/`);
-
-  const paletteLabel =
-    palette === 'river'
-      ? t('navbar.riverPalette', 'River & Mangrove')
-      : t('navbar.heritagePalette', 'Fiesta & Heritage');
-
-  const schemeLabel = isFilipino
-    ? scheme === 'dark'
-      ? 'Gabi'
-      : 'Araw'
-    : scheme === 'dark'
-      ? 'Dark'
-      : 'Light';
 
   return (
     <header className="sticky top-0 z-50 border-b border-net bg-foam">
@@ -153,36 +144,6 @@ const Navbar: React.FC = () => {
               </a>
             </p>
             <div className="flex items-center gap-2">
-              <button
-                type="button"
-                onClick={togglePalette}
-                className="inline-flex min-h-9 items-center gap-1.5 rounded-full border border-net bg-foam px-3 text-sm font-medium text-ink"
-              >
-                <Palette className="h-3.5 w-3.5 text-sun" aria-hidden />
-                <span>{t('navbar.switchTheme', 'Theme')}:</span>
-                <span className="font-semibold">{paletteLabel}</span>
-              </button>
-              <button
-                type="button"
-                onClick={toggleScheme}
-                className="inline-flex min-h-9 items-center gap-1.5 rounded-full border border-net bg-foam px-3 text-sm font-semibold text-ink"
-                aria-label={
-                  isFilipino
-                    ? scheme === 'dark'
-                      ? 'Gawing maliwanag'
-                      : 'Gawing madilim'
-                    : scheme === 'dark'
-                      ? 'Switch to light mode'
-                      : 'Switch to dark mode'
-                }
-              >
-                {scheme === 'dark' ? (
-                  <Sun className="h-4 w-4" aria-hidden />
-                ) : (
-                  <Moon className="h-4 w-4" aria-hidden />
-                )}
-                {schemeLabel}
-              </button>
               <LanguageSwitch
                 isFilipino={!!isFilipino}
                 onChange={language => i18n.changeLanguage(language)}
@@ -197,7 +158,7 @@ const Navbar: React.FC = () => {
         >
           <Link
             to="/"
-            className="flex min-w-0 items-center gap-2.5 rounded-xl"
+            className="flex min-w-0 items-center gap-2.5 rounded-xl lg:shrink-0"
             aria-label="Better Obando Home"
             onClick={closeMenu}
           >
@@ -212,23 +173,25 @@ const Navbar: React.FC = () => {
               <span className="block whitespace-nowrap font-display text-base font-semibold leading-tight text-ink sm:text-lg">
                 Better Obando
               </span>
-              <span className="hidden sm:block text-sm leading-tight text-muted">
+              <span className="hidden whitespace-nowrap text-sm leading-tight text-muted sm:block lg:hidden xl:block">
                 Municipality of Obando, Bulacan
               </span>
             </span>
           </Link>
 
           <div className="hidden lg:flex items-center gap-1">
-            {mainNavigation.map(item => (
+            {mainNavigation.map((item, index) => (
               <div key={item.label} className="relative group">
                 <Link
                   to={item.href}
-                  className={`inline-flex items-center rounded-full px-3 py-2 text-sm font-semibold ${
-                    isActive(item.href)
+                  className={`inline-flex items-center whitespace-nowrap rounded-full px-2.5 py-2 text-sm font-semibold xl:px-3 ${
+                    isActive(item.href, item.children)
                       ? 'bg-shore text-link'
                       : 'text-ink hover:bg-shore'
                   }`}
-                  aria-current={isActive(item.href) ? 'page' : undefined}
+                  aria-current={
+                    isActive(item.href, item.children) ? 'page' : undefined
+                  }
                 >
                   {getNavLabel(item.label)}
                   {item.children && (
@@ -236,7 +199,11 @@ const Navbar: React.FC = () => {
                   )}
                 </Link>
                 {item.children && (
-                  <div className="invisible absolute left-0 top-full z-50 w-72 pt-2 opacity-0 transition group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
+                  <div
+                    className={`invisible absolute top-full z-50 w-72 pt-2 opacity-0 transition ${
+                      index >= mainNavigation.length - 2 ? 'right-0' : 'left-0'
+                    } group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100`}
+                  >
                     <div className="max-h-96 overflow-y-auto rounded-2xl border border-net bg-foam py-2 shadow-lg">
                       {item.children.map(child => (
                         <Link
@@ -244,7 +211,7 @@ const Navbar: React.FC = () => {
                           to={child.href}
                           className="block px-4 py-2.5 text-sm text-ink hover:bg-shore hover:text-link"
                         >
-                          {getChildLabel(child.label)}
+                          {getChildLabel(child)}
                         </Link>
                       ))}
                     </div>
@@ -254,16 +221,20 @@ const Navbar: React.FC = () => {
             ))}
             <Link
               to="/search"
-              className={`inline-flex items-center gap-1.5 rounded-full px-3 py-2 text-sm font-semibold ${
+              aria-label={isFilipino ? 'Maghanap' : 'Search'}
+              title={isFilipino ? 'Maghanap' : 'Search'}
+              className={`inline-flex h-10 w-10 items-center justify-center rounded-full ${
                 isActive('/search')
                   ? 'bg-shore text-link'
                   : 'text-ink hover:bg-shore'
               }`}
             >
-              <Search className="h-4 w-4" aria-hidden />
-              {isFilipino ? 'Maghanap' : 'Search'}
+              <Search className="h-[1.125rem] w-[1.125rem]" aria-hidden />
             </Link>
-            <Link to="/about" className="btn btn-solid ml-2 px-4 text-sm">
+            <Link
+              to="/about"
+              className="btn btn-solid ml-2 whitespace-nowrap px-4 text-sm"
+            >
               {t('navbar.about', 'About')}
             </Link>
           </div>
@@ -273,26 +244,6 @@ const Navbar: React.FC = () => {
               isFilipino={!!isFilipino}
               onChange={language => i18n.changeLanguage(language)}
             />
-            <button
-              type="button"
-              onClick={toggleScheme}
-              className="inline-flex h-10 w-10 items-center justify-center rounded-full text-ink hover:bg-shore sm:h-11 sm:w-11"
-              aria-label={
-                isFilipino
-                  ? scheme === 'dark'
-                    ? 'Gawing maliwanag'
-                    : 'Gawing madilim'
-                  : scheme === 'dark'
-                    ? 'Switch to light mode'
-                    : 'Switch to dark mode'
-              }
-            >
-              {scheme === 'dark' ? (
-                <Sun className="h-5 w-5" />
-              ) : (
-                <Moon className="h-5 w-5" />
-              )}
-            </button>
             <button
               ref={menuButtonRef}
               type="button"
@@ -347,9 +298,13 @@ const Navbar: React.FC = () => {
                       to={item.href}
                       onClick={closeMenu}
                       className={`flex min-h-12 flex-1 items-center text-base font-semibold ${
-                        isActive(item.href) ? 'text-link' : 'text-ink'
+                        isActive(item.href, item.children)
+                          ? 'text-link'
+                          : 'text-ink'
                       }`}
-                      aria-current={isActive(item.href) ? 'page' : undefined}
+                      aria-current={
+                        isActive(item.href, item.children) ? 'page' : undefined
+                      }
                     >
                       {getNavLabel(item.label)}
                     </Link>
@@ -386,7 +341,7 @@ const Navbar: React.FC = () => {
                             onClick={closeMenu}
                             className="block rounded-xl px-3 py-3 text-sm font-medium text-ink hover:bg-shore"
                           >
-                            {getChildLabel(child.label)}
+                            {getChildLabel(child)}
                           </Link>
                         </li>
                       ))}
@@ -403,14 +358,6 @@ const Navbar: React.FC = () => {
               >
                 {t('navbar.about', 'About Better Obando')}
               </Link>
-              <button
-                type="button"
-                onClick={togglePalette}
-                className="btn btn-foam w-full"
-              >
-                <Palette className="h-4 w-4 text-sun" aria-hidden />
-                {paletteLabel}
-              </button>
             </div>
           </div>
         </div>

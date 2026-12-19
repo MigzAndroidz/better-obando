@@ -3,12 +3,15 @@ import { useNavigate, Link } from 'react-router';
 import { Search, ArrowRight, Compass, Waves, MapPin } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import Wave from '../ui/Wave';
+import { PhotoCredit } from '../ui/PhotoFigure';
+import { PHOTOS } from '../../data/photos';
 
 export default function Hero() {
   const [searchQuery, setSearchQuery] = useState('');
   const navigate = useNavigate();
   const { t, i18n } = useTranslation('common');
   const isFilipino = i18n.language?.startsWith('fil');
+  const photo = PHOTOS['obando-church-2023'];
 
   const POPULAR_SEARCHES = [
     {
@@ -33,7 +36,7 @@ export default function Hero() {
       label: isFilipino
         ? 'Abiso sa High Tide at Baha'
         : 'High Tide & Flood Advisory',
-      href: '/community-tools',
+      href: '/community-tools?tool=tide',
     },
     {
       label: isFilipino ? '11 Barangay ng Obando' : '11 Barangays Directory',
@@ -52,14 +55,28 @@ export default function Hero() {
 
   return (
     <section
-      aria-label="Hero Introduction"
+      aria-label={isFilipino ? 'Panimula' : 'Introduction'}
       className="relative overflow-hidden bg-bay on-bay"
     >
+      <img
+        src={photo.src}
+        srcSet={`${photo.srcSmall} 640w, ${photo.src} ${photo.width}w`}
+        sizes="100vw"
+        width={photo.width}
+        height={photo.height}
+        alt=""
+        fetchPriority="high"
+        className="absolute inset-0 h-full w-full object-cover object-[70%_center] opacity-60"
+      />
+      <div
+        className="absolute inset-0 bg-gradient-to-r from-bay via-bay/85 to-bay/35"
+        aria-hidden
+      />
       <div className="salambao pointer-events-none absolute inset-0" />
       <div className="sun-disc" aria-hidden />
       <div className="relative mx-auto grid max-w-6xl grid-cols-1 items-center gap-8 px-4 pb-20 pt-8 sm:px-6 sm:pt-12 lg:grid-cols-12 lg:pb-24 lg:pt-16">
         <div className="lg:col-span-7">
-          <p className="mb-3 text-sm font-semibold text-sun">
+          <p className="kicker mb-3 !text-sun">
             {t(
               'hero.eyebrow',
               'Independent • Community-Built • Bayan ng Obando'
@@ -93,11 +110,9 @@ export default function Hero() {
               <MapPin className="h-4 w-4" aria-hidden />
               {t('navbar.barangays', 'The 11 Barangays')}
             </Link>
-            <Link to="/community-tools" className="btn btn-foam">
+            <Link to="/discover" className="btn btn-foam">
               <Waves className="h-4 w-4" aria-hidden />
-              {isFilipino
-                ? 'Bantay Baha at High Tide'
-                : 'High Tide & Flood Watch'}
+              {isFilipino ? 'Tuklasin ang Obando' : 'Discover Obando'}
             </Link>
           </div>
         </div>
@@ -114,7 +129,7 @@ export default function Hero() {
               role="search"
             >
               <label htmlFor="hero-search" className="sr-only">
-                Search Obando government services
+                {t('hero.findService', 'Find an Obando Government Service')}
               </label>
               <input
                 id="hero-search"
@@ -129,7 +144,7 @@ export default function Hero() {
               />
               <button
                 type="submit"
-                aria-label="Submit Search"
+                aria-label={isFilipino ? 'Maghanap' : 'Search'}
                 className="absolute right-1.5 top-1/2 inline-flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full bg-lagoon text-white hover:bg-lagoon-deep"
               >
                 <ArrowRight className="h-4 w-4" />
@@ -154,6 +169,11 @@ export default function Hero() {
           </div>
         </div>
       </div>
+      <PhotoCredit
+        photo={photo}
+        tone="dark"
+        className="absolute bottom-12 right-4 z-10 text-[11px] text-on-bay/75 sm:bottom-16 sm:right-6"
+      />
       <Wave className="absolute bottom-0 left-0 h-12 w-full sm:h-16" />
     </section>
   );

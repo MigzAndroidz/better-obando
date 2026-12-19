@@ -8,7 +8,6 @@ import {
 } from 'maplibre-gl';
 import maplibreWorkerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url';
 import 'maplibre-gl/dist/maplibre-gl.css';
-import { useColorScheme } from '../../hooks/useColorScheme';
 
 setWorkerUrl(maplibreWorkerUrl);
 
@@ -21,7 +20,6 @@ export interface MapMarker {
 }
 
 const LIGHT_STYLE = 'https://tiles.openfreemap.org/styles/liberty';
-const DARK_STYLE = 'https://tiles.openfreemap.org/styles/dark';
 
 export default function CivicMap({
   markers,
@@ -34,7 +32,6 @@ export default function CivicMap({
   onSelect: (id: string) => void;
   label: string;
 }) {
-  const scheme = useColorScheme();
   const holder = useRef<HTMLDivElement>(null);
   const mapRef = useRef<Map | null>(null);
   const onSelectRef = useRef(onSelect);
@@ -53,7 +50,7 @@ export default function CivicMap({
         .trim() || '#0e6a64';
     const map = new Map({
       container: element,
-      style: scheme === 'dark' ? DARK_STYLE : LIGHT_STYLE,
+      style: LIGHT_STYLE,
       center: [120.93, 14.72],
       zoom: 12,
     });
@@ -93,7 +90,7 @@ export default function CivicMap({
       map.remove();
       mapRef.current = null;
     };
-  }, [markers, scheme]);
+  }, [markers]);
 
   useEffect(() => {
     if (skipFly.current) {

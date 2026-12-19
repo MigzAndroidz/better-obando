@@ -3,18 +3,31 @@
   "site_description": "Isang independyenteng portal pangkomunidad para sa Bayan ng Obando, Bulacan",
   "navbar": {
     "home": "Tahanan",
-    "services": "Mga Serbisyo",
+    "services": "Serbisyo",
     "forms": "Mga Porma at Permiso",
-    "barangays": "Mga Barangay",
-    "communitytools": "Mga Gamit Pangkomunidad",
+    "barangays": "Barangay",
+    "communitytools": "Kasangkapan",
     "government": "Pamahalaan",
-    "about": "Tungkol Dito",
-    "switchTheme": "Tema",
-    "riverPalette": "Ilog at Bakawan",
-    "heritagePalette": "Pista at Tradisyon",
+    "about": "Tungkol",
     "hotlines": "Mga Hotline",
     "viewAll": "Tingnan Lahat →",
-    "transparency": "Audit, Badyet, at Proyekto"
+    "transparency": "Bukas na Datos: Proyekto, Audit at Badyet",
+    "discover": "Tuklasin",
+    "openData": "Bukas na Datos",
+    "formsHub": "Mga Form at Permiso",
+    "allServices": "Lahat ng Serbisyo →",
+    "landmarks": "Mga Pook at Palatandaan",
+    "fiestaGuide": "Gabay sa 3-Araw na Pista",
+    "history": "Kasaysayan at Pamanang Baybayin",
+    "photoCredits": "Kredito ng mga Larawan",
+    "tideTool": "Abiso sa High Tide at Baha",
+    "hotlinesTool": "Direktoryo ng Hotline ng Obando",
+    "heritageTool": "Gabay sa Sayaw at Pamana",
+    "infraDashboard": "Dashboard ng Proyekto ng DPWH",
+    "audits": "Audit at Pananalapi (COA)",
+    "budget": "Pambansang Badyet (GAA)",
+    "procurement": "Procurement (PhilGEPS)",
+    "statistics": "Populasyon at Estadistika"
   },
   "emergency": {
     "title": "Mga Hotline ng Obando:",
@@ -54,7 +67,24 @@
   },
   "footer": {
     "copyright": "© 2026 Better Obando. Proyektong Civic Technology para sa Bayan ng Obando, Bulacan.",
-    "disclaimer": "Ang Better Obando ay isang independyenteng civic portal na binuo ng mga boluntaryo alinsunod sa mga pamantayan ng open-source civic tech. Hindi ito isang opisyal na ahensya ng gobyerno. Ang mga pormal na transaksyon ay dapat isagawa sa Munisipyo ng Obando, J.P. Rizal St., Brgy. Paliwas, Obando, Bulacan."
+    "disclaimer": "Ang Better Obando ay isang independyenteng civic portal na binuo ng mga boluntaryo alinsunod sa mga pamantayan ng open-source civic tech. Hindi ito isang opisyal na ahensya ng gobyerno. Ang mga pormal na transaksyon ay dapat isagawa sa Munisipyo ng Obando, J.P. Rizal St., Brgy. Paliwas, Obando, Bulacan.",
+    "tagline": "Isang independiyenteng gabay na gawa ng mga boluntaryo sa serbisyo, hotline, bukas na datos, at pamana para sa mga taga-Obando at mga deboto.",
+    "sections": {
+      "discover": "Tuklasin",
+      "services": "Serbisyo",
+      "openGov": "Bukas na pamahalaan"
+    },
+    "links": {
+      "discover": "Tuklasin ang Obando",
+      "barangays": "Ang 11 barangay",
+      "about": "Tungkol sa Better Obando",
+      "services": "Lahat ng serbisyo",
+      "betterGovHotlines": "Direktoryo ng hotline ng BetterGov",
+      "officials": "Mga opisyal ng bayan",
+      "philgeps": "PhilGEPS (opisyal)",
+      "foi": "Freedom of Information (FOI)",
+      "volunteer": "Magboluntaryo"
+    }
   },
   "a11y": {
     "newTab": "(bubukas sa bagong tab)"
@@ -64,15 +94,18 @@
     "live": "Na-update noong {{date}}",
     "stale": "Ipinapakita ang datos na naka-save sa browser mula {{date}}. Hindi tumugon ang live na pinagmulan.",
     "fallback": "Ipinapakita ang kopyang kasama ng site ({{date}}). Hindi tumugon ang live na pinagmulan.",
-    "retry": "Subukan muli"
+    "retry": "Subukan muli",
+    "badgeLive": "Live",
+    "badgeChecking": "Sinusuri",
+    "badgeSaved": "Naka-save na kopya"
   },
   "transparency": {
-    "seoTitle": "Audit, badyet, at proyekto - Obando, Bulacan",
-    "seoDescription": "Mga numero ng audit ng COA, linya ng pambansang badyet, at proyektong DPWH para sa Bayan ng Obando, Bulacan.",
-    "crumb": "Audit at badyet",
+    "seoTitle": "Bukas na datos: proyekto, audit, badyet, at procurement - Obando, Bulacan",
+    "seoDescription": "Dashboard ng imprastruktura ng DPWH, datos ng audit ng COA, linya ng pambansang badyet, at kontrata sa PhilGEPS para sa Bayan ng Obando, Bulacan.",
+    "crumb": "Bukas na datos",
     "kicker": "Bukas na datos",
-    "title": "Audit, badyet, at proyekto",
-    "intro": "Mga numero para sa Bayan ng Obando, kinukuha nang live mula sa pampublikong API ng BetterGov. Galing ang mga ito sa COA, sa pambansang badyet, at sa DPWH. Hindi kinokopya ng pahinang ito ang sariling teksto ng BetterGov.",
+    "title": "Saan napupunta ang pera sa Obando",
+    "intro": "Mga pampublikong proyekto, audit, linya ng badyet, at kontrata ng Bayan ng Obando, live na kinukuha mula sa pampublikong API ng BetterGov. May link sa pinagmulan ang bawat numero.",
     "jumpLabel": "Sa pahinang ito",
     "jumpAudit": "Audit ng COA",
     "jumpBudget": "Pambansang badyet",
@@ -120,7 +153,30 @@
     "progress": "Iniulat na progreso",
     "showFewer": "Ipakita ang mas kaunti",
     "showAll": "Ipakita ang lahat ng {{count}}",
-    "license": "Mga pinagmulan: taunang ulat pinansyal ng COA sa pamamagitan ng BetterGov audits API, ang pinagtibay na GAA sa pamamagitan ng BetterGov budget API, at mga rekord ng kontrata ng DPWH sa pamamagitan ng BetterGov DPWH API. MIT ang code ng BetterGov at CC BY-NC-ND ang sarili nitong teksto; datos ang ginagamit ng pahinang ito, hindi ang tekstong iyon. Kumpirmahin ang mga numero sa ahensyang naglabas bago umasa sa mga ito."
+    "license": "Mga pinagmulan: taunang ulat pinansyal ng COA sa pamamagitan ng BetterGov audits API, ang pinagtibay na GAA sa pamamagitan ng BetterGov budget API, at mga rekord ng kontrata ng DPWH sa pamamagitan ng BetterGov DPWH API. MIT ang code ng BetterGov at CC BY-NC-ND ang sarili nitong teksto; datos ang ginagamit ng pahinang ito, hindi ang tekstong iyon. Kumpirmahin ang mga numero sa ahensyang naglabas bago umasa sa mga ito.",
+    "tabsLabel": "Mga bahagi ng bukas na datos",
+    "tabs": {
+      "infrastructure": "Proyekto ng DPWH",
+      "audits": "Audit ng COA",
+      "budget": "Pambansang badyet",
+      "procurement": "Procurement"
+    },
+    "auditKicker": "Commission on Audit",
+    "budgetKicker": "General Appropriations Act",
+    "peer": {
+      "title": "Bawat residente, kumpara sa kahalintulad na bayan",
+      "body": "Hinati sa {{population}} residente, at itinapat sa median ng {{count}} munisipyong {{klass}} class sa parehong datos ng COA.",
+      "revenue": "Kita bawat residente",
+      "assets": "Ari-arian bawat residente",
+      "debt": "Utang kumpara sa ari-arian",
+      "obando": "Obando",
+      "median": "Median ng kapwa bayan"
+    },
+    "statsKicker": "Populasyon at estadistika",
+    "statsTitle": "Ang Obando sa mga numero",
+    "statsBody": "Bilang ng 2024 census sa 11 barangay, lawak ng lupa, densidad, at bahaging urban.",
+    "statsCta": "Buksan ang estadistika",
+    "apiSources": "Mga raw API endpoint:"
   },
   "census": {
     "heading": "Senso ng {{year}}, ayon sa edad at kasarian",
@@ -162,7 +218,9 @@
     "forms": "Mga porma at permiso",
     "tide": "Tide, panahon, at baha",
     "barangays": "Ang 11 barangay",
-    "transparency": "Audit, badyet, at proyekto"
+    "transparency": "Audit, badyet, at proyekto",
+    "discover": "Tuklasin ang Obando",
+    "statistics": "Populasyon at estadistika"
   },
   "marine": {
     "title": "Modelong panahon at taas ng dagat",
@@ -215,5 +273,374 @@
     "map": "Mapa ng ebakwasyon",
     "hotlines": "Mga hotline",
     "heritage": "Sayaw ng fertility"
+  },
+  "dataSources": {
+    "kicker": "Basahin muna",
+    "title": "Pinagmulan at petsa ng datos",
+    "intro": "Live na kinukuha ang bawat numero mula sa pampublikong pinagmulan nito. Kapag hindi tumugon ang pinagmulan, ipinapakita ang huling naka-save na kopya at sinasabi ito.",
+    "dpwh": "Mga proyektong imprastruktura ng DPWH",
+    "dpwhPublisher": "BetterGov DPWH API, mula sa rekord ng DPWH",
+    "coa": "Taunang ulat pampinansiyal ng COA",
+    "coaPublisher": "BetterGov Audits API, mula sa ulat ng Commission on Audit",
+    "gaa": "Mga linya ng General Appropriations Act",
+    "gaaPublisher": "BetterGov Budget API, mula sa GAA na inilathala ng DBM",
+    "philgeps": "Mga kontratang iginawad sa PhilGEPS",
+    "philgepsPublisher": "BetterGov PhilGEPS search, mula sa award notice ng PhilGEPS",
+    "psa": "2024 Census of Population (POPCEN)",
+    "psaPublisher": "BetterGov Statistics, kopya ng mga talaan ng PSA OpenSTAT",
+    "census2020": "Edad at kasarian, Census 2020",
+    "census2020Publisher": "BetterGov PlaceCheck, mula sa PSA sa HDX (CC BY)"
+  },
+  "infra": {
+    "kicker": "Imprastruktura ng DPWH",
+    "title": "Mga proyektong imprastruktura at kontra-baha",
+    "subtitle": "Lahat ng kontrata ng DPWH na nakatala para sa Obando: pader sa ilog, dike, pumping station, kalsada, at gusaling pampubliko. I-filter, ayusin, at buksan ang bawat proyekto para sa detalye.",
+    "disclaimerTitle": "Pambansang proyekto ito, hindi proyekto ng Munisipyo.",
+    "disclaimer": "Ipinatutupad ito ng DPWH Bulacan 2nd District Engineering Office. Maaaring kulang o luma ang rekord, kaya kumpirmahin ang detalye sa DPWH o sa Munisipyo.",
+    "townWide": "Buong bayan / hindi binanggit",
+    "projectCount_one": "{{count}} proyekto",
+    "projectCount_other": "{{count}} proyekto",
+    "category": {
+      "flood": "Kontra-baha",
+      "buildings": "Gusali at pasilidad",
+      "roads": "Kalsada at tulay",
+      "other": "Iba pang gawain"
+    },
+    "status": {
+      "completed": "Tapos na",
+      "ongoing": "Ginagawa",
+      "procurement": "Para sa procurement",
+      "other": "Iba pa"
+    },
+    "stats": {
+      "projects": "Proyekto",
+      "value": "Halaga ng kontrata",
+      "avgProgress": "Karaniwang progreso"
+    },
+    "viz": {
+      "title": "Badyet sa isang tingin",
+      "year": "Bawat taon",
+      "category": "Bawat kategorya",
+      "barangay": "Bawat barangay",
+      "show": "Ipakita ang tsart",
+      "hide": "Itago ang tsart",
+      "hint": "Pindutin ang bar o card para i-filter ang listahan sa ibaba. Pindutin muli para alisin.",
+      "barangayNote": "Walang field para sa barangay ang rekord ng DPWH. Binabasa ang barangay mula sa paglalarawan ng kontrata, kaya maaaring mabilang ang isang proyekto sa ilang barangay."
+    },
+    "list": {
+      "title": "Listahan ng proyekto",
+      "showing": "{{count}} sa {{total}} proyekto · {{value}}",
+      "view": "Ayos",
+      "cards": "Card",
+      "table": "Talahanayan",
+      "showMap": "Ipakita ang mapa",
+      "hideMap": "Itago ang mapa",
+      "mapLabel": "Mapa ng mga proyekto ng DPWH sa Obando",
+      "mapNote": "{{count}} proyektong may coordinates. Sumusunod ang mga pin sa iyong filter.",
+      "details": "Detalye",
+      "empty": "Walang proyektong tugma sa mga filter na ito."
+    },
+    "filters": {
+      "search": "Maghanap ng proyekto",
+      "searchPlaceholder": "Hanapin ang paglalarawan, contract ID, kontratista…",
+      "category": "Kategorya",
+      "allCategories": "Lahat ng kategorya",
+      "status": "Katayuan",
+      "allStatuses": "Lahat ng katayuan",
+      "barangay": "Barangay",
+      "allBarangays": "Lahat ng barangay",
+      "year": "Taon",
+      "allYears": "Lahat ng taon",
+      "sort": "Ayusin",
+      "reset": "I-reset ang filter"
+    },
+    "sort": {
+      "budgetDesc": "Badyet: mataas pababa",
+      "budgetAsc": "Badyet: mababa pataas",
+      "progressDesc": "Progreso: mataas pababa",
+      "progressAsc": "Progreso: mababa pataas",
+      "yearDesc": "Pinakabagong taon muna",
+      "idAsc": "Contract ID"
+    },
+    "table": {
+      "project": "Proyekto",
+      "budget": "Badyet"
+    },
+    "pagination": {
+      "label": "Mga pahina",
+      "perPage": "Bawat pahina",
+      "all": "Lahat",
+      "previous": "Nakaraang pahina",
+      "next": "Susunod na pahina"
+    },
+    "drawer": {
+      "kicker": "Detalye ng proyekto",
+      "close": "Isara ang detalye",
+      "contractId": "Contract ID",
+      "copy": "Kopyahin",
+      "copied": "Nakopya",
+      "progress": "Progreso",
+      "year": "Taon ng infra",
+      "start": "Petsa ng simula",
+      "completion": "Pagtatapos",
+      "contractor": "Kontratista",
+      "office": "Nagpapatupad na tanggapan",
+      "program": "Programa",
+      "funds": "Pinagmulan ng pondo",
+      "barangays": "Mga barangay na binanggit",
+      "coordinates": "Coordinates",
+      "googleMaps": "Buksan sa Google Maps",
+      "bettergov": "Hanapin sa BetterGov",
+      "dpwhPortal": "DPWH Transparency Portal",
+      "note": "Ang coordinates at progreso ay ayon sa ulat ng DPWH. Ang pin ay ang nakatalang lugar, na maaaring isang punto lang ng mas mahabang istruktura."
+    }
+  },
+  "procurement": {
+    "kicker": "PhilGEPS",
+    "title": "Mga kontratang bumabanggit sa Obando",
+    "subtitle": "Mga kontratang inilathala sa PhilGEPS ng Munisipyo, ng lalawigan, ng DPWH, at ng mga paaralan, hinanap sa pampublikong kopya ng PhilGEPS sa BetterGov.",
+    "scope": "Nagbalik ang live na paghahanap ng {{raw}} rekord para sa “obando”. {{kept}} ang natira matapos alisin ang mga rekord mula sa ibang lugar na kapangalan (sa Batangas, Albay, at Metro Manila) at pagsamahin ang mga dobleng hanay.",
+    "stats": {
+      "awards": "Kontrata",
+      "value": "Kabuuang halaga",
+      "entities": "Mga ahensiyang bumili",
+      "years": "Mga taong saklaw"
+    },
+    "lgu": {
+      "title": "Mga kontrata sa pangalan ng Munisipyo",
+      "body": "{{count}} kontrata lamang ang nasa ilalim ng “Municipality of Obando, Bulacan” sa kopyang ito. Maaaring nakalathala sa ibang lugar ang mas bagong bid ng munisipyo, kaya tingnan din ang PhilGEPS."
+    },
+    "entities": {
+      "title": "Sino ang bumili",
+      "hint": "Pindutin ang ahensiya para i-filter ang listahan."
+    },
+    "table": {
+      "title": "Lahat ng tugmang kontrata",
+      "search": "Hanapin ang pamagat, nanalo, o ahensiya",
+      "entity": "Ahensiyang bumili",
+      "allEntities": "Lahat ng ahensiya",
+      "showing": "{{count}} kontrata",
+      "awardee": "Nanalo",
+      "empty": "Walang kontratang tugma sa paghahanap.",
+      "page": "Pahina {{page}} ng {{total}}"
+    },
+    "links": {
+      "title": "Opisyal at BetterGov na pinagmulan ng procurement",
+      "lgu": "Bayan ng Obando sa BetterGov Transparency",
+      "search": "BetterGov PhilGEPS search",
+      "dashboard": "BetterGov procurement dashboard",
+      "philgeps": "PhilGEPS (opisyal)",
+      "notices": "Mga bid notice sa PhilGEPS"
+    }
+  },
+  "stats": {
+    "seoTitle": "Populasyon at estadistika - Obando, Bulacan",
+    "seoDescription": "Populasyon sa 2024 census, sambahayan, lawak ng lupa, densidad, at bahaging urban ng Obando, Bulacan at ng 11 barangay nito, mula sa datos ng PSA.",
+    "crumb": "Estadistika",
+    "kicker": "Bukas na datos · PSGC 0301414000",
+    "title": "Ang Obando sa mga numero",
+    "intro": "Populasyon, sambahayan, lupa, at pananalapi ng Bayan ng Obando, mula sa Philippine Statistics Authority at Commission on Audit. Live na kinukuha mula sa BetterGov, at may naka-save na kopya kapag hindi ito maabot.",
+    "glance": {
+      "kicker": "Pangunahing numero",
+      "title": "Ang Obando sa isang tingin",
+      "subtitle": "Ang 2024 Census of Population, bilang noong Hulyo 1, 2024.",
+      "population": "Populasyon (2024)",
+      "populationNote": "Mula {{value}} noong 2020.",
+      "households": "Sambahayan",
+      "householdsNote": "Mga {{value}} katao bawat sambahayan.",
+      "area": "Lawak ng lupa",
+      "areaNote": "Pinakamaliit sa 24 na lungsod at bayan ng Bulacan.",
+      "density": "Katao bawat km²",
+      "densityNote": "Lalawigan ng Bulacan: {{value}} bawat km².",
+      "urban": "Populasyong urban",
+      "urbanNote": "Lalawigan ng Bulacan: {{value}}% urban.",
+      "incomeClass": "Income class",
+      "incomeClassNote": "Ayon sa rekord ng audit ng COA."
+    },
+    "growth": {
+      "kicker": "Paglago",
+      "title": "Mabagal pero tuloy-tuloy",
+      "subtitle": "Mas mabagal ang paglago ng Obando kaysa sa Bulacan sa pagitan ng mga census. Kaunti na lang ang lupang matatayuan sa bayan.",
+      "caption": "Kabuuang populasyon, census ng PSA noong 2015, 2020, at 2024.",
+      "versus": "Lalawigan ng Bulacan: {{value}}",
+      "note": "Iniuulat ito ng PSA bilang pagbabago sa densidad. Hindi nagbago ang lawak ng lupa, kaya katumbas ito ng paglago ng populasyon."
+    },
+    "barangays": {
+      "kicker": "11 barangay",
+      "title": "Populasyon bawat barangay",
+      "subtitle": "Bilang ng 2024 census katabi ng 2020, at sambahayan mula sa 2024.",
+      "sort": "Ayusin ang mga barangay",
+      "sortBy": {
+        "population": "Pinakamalaki",
+        "change": "Pinakamabilis lumago",
+        "name": "A–Z"
+      },
+      "name": "Barangay",
+      "population2024": "Populasyon 2024",
+      "change": "Pagbabago",
+      "households": "Sambahayan",
+      "note": "2024: PSA 2024 POPCEN. 2020: PSA 2020 Census sa HDX. Sumusunod sa PSGC ang code ng barangay."
+    },
+    "age": {
+      "kicker": "Mga tao",
+      "title": "Batang bayan",
+      "subtitle": "{{value}} ang median na edad sa census ng 2020.",
+      "sexTitle": "Ayon sa kasarian (2020)",
+      "male": "Lalaki",
+      "female": "Babae",
+      "groupsTitle": "Ayon sa edad (2020)",
+      "children": "Bata (0–14)",
+      "working": "Edad-trabaho (15–64)",
+      "seniors": "Senior (65+)"
+    },
+    "finance": {
+      "kicker": "Pananalapi ng bayan",
+      "title": "Pumapasok at lumalabas na pera",
+      "subtitle": "Mula sa taunang ulat pampinansiyal ng COA para sa CY{{year}}.",
+      "cta": "Buong rekord ng audit",
+      "revenuePerResident": "Kita bawat residente",
+      "peerMedian": "Median ng {{count}} kapwa bayan",
+      "barangays": "Noong FY{{year}}, {{filed}} sa {{total}} barangay ang nagsumite ng financial statement, na may kabuuang kita na {{revenue}} at gastos na {{expenses}}."
+    },
+    "sources": {
+      "kicker": "Mga pinagmulan",
+      "title": "Mga talaang ginamit sa pahinang ito",
+      "original": "Orihinal na talaan ng PSA",
+      "release": "snapshot {{release}}",
+      "note": "Maaaring harangin ng PSA OpenSTAT ang awtomatikong kahilingan, kaya binabasa ng pahinang ito ang naka-save na snapshot ng BetterGov ng parehong talaan. Kapag napalitan ang snapshot, awtomatikong hinahanap ang pinakabago."
+    }
+  },
+  "discover": {
+    "seoTitle": "Tuklasin ang Obando: mga pook, pista, at kasaysayan",
+    "seoDescription": "Gabay na may larawan sa Obando, Bulacan: ang Pambansang Dambana ng Mahal na Birhen ng Salambao, ang sayaw tuwing Mayo 17–19, mga daungan ng isda, palaisdaan, at tatlong siglo ng kasaysayan.",
+    "kicker": "Tuklasin ang Obando",
+    "title": "Bayang baybayin na sumasayaw",
+    "subtitle": "Tatlong patron, isang dambana sa tabing-tubig, at mga baryong pangisda na nararating sa bangka. Narito ang mga puntahan at dapat malaman.",
+    "ctaFiesta": "Gabay sa 3-araw na pista",
+    "ctaLandmarks": "Mga pook",
+    "jump": {
+      "label": "Sa pahinang ito",
+      "landmarks": "Mga pook",
+      "fiesta": "Gabay sa pista",
+      "history": "Kasaysayan",
+      "gallery": "Galeriya",
+      "credits": "Kredito ng larawan"
+    },
+    "landmarks": {
+      "kicker": "Mga puntahan",
+      "title": "Mga pook at palatandaan",
+      "subtitle": "Mula sa dambana sa kabayanan hanggang sa daungan ng isda sa madaling-araw.",
+      "map": "Google Maps",
+      "barangay": "Pahina ng barangay"
+    },
+    "fiesta": {
+      "kicker": "Tuwing Mayo 17, 18, at 19",
+      "title": "Gabay sa 3-araw na pista at sayaw ng fertility",
+      "subtitle": "Isang santo ang nangunguna sa prusisyon bawat araw. Sumasayaw ng fandango sa kalye ang mga deboto para sa anak, asawa, o magandang kapalaran.",
+      "day": "Ika-{{day}} araw",
+      "tipsTitle": "Bago pumunta",
+      "schedule": "Pareho ang petsa taon-taon. Alamin sa parokya ang oras ng Misa at prusisyon sa taong iyon."
+    },
+    "history": {
+      "kicker": "Kasaysayan at pamanang baybayin",
+      "title": "Tatlong siglo sa tabi ng look",
+      "subtitle": "Mula sa baryong Catanghalan hanggang sa Pambansang Dambana.",
+      "coastalTitle": "Itinayo sa isang wawa",
+      "coastalBody": "Nasa mababa at patag na kapatagang baybayin ang Obando na dating wawa. Natabunan ito ng buhangin sa paglipas ng panahon, kaya naiwan ang bayang may mga ilog, sapa, at palaisdaan, na kahangganan ng Valenzuela, Navotas, Malabon, Bulakan, at Manila Bay.",
+      "sources": "Mga pinagmulan:"
+    },
+    "gallery": {
+      "kicker": "Galeriya",
+      "title": "Ang Obando sa larawan",
+      "subtitle": "Simbahan, ilog, at palaisdaan, kuha ng mga nag-ambag sa Wikimedia Commons."
+    }
+  },
+  "photos": {
+    "kicker": "Kredito",
+    "title": "Kredito ng mga larawan",
+    "creditsIntro": "Mula sa Wikimedia Commons ang lahat ng larawan sa Better Obando, sa ilalim ng lisensiyang Creative Commons Attribution-ShareAlike. Pinaliit lamang namin ang mga larawan at sinave bilang WebP; walang ibang binago. Salamat sa bawat potograpo.",
+    "commons": "Tingnan ang iba pang larawan ng Obando sa Wikimedia Commons"
+  },
+  "home": {
+    "seoDescription": "Portal ng komunidad para sa Obando, Bulacan: serbisyo, direktoryo ng 11 barangay, abiso sa high tide, bukas na datos ng proyekto at badyet, at gabay sa sayaw tuwing Mayo.",
+    "glance": {
+      "kicker": "Sa mga numero",
+      "title": "Ang Obando sa isang tingin",
+      "subtitle": "Apat na numero, bawat isa ay sinuri sa pampublikong pinagmulan nito.",
+      "cta": "Lahat ng estadistika",
+      "population": "Residente",
+      "populationNote": "Mula {{value}} noong 2020.",
+      "populationSource": "PSA 2024 Census",
+      "barangays": "Barangay",
+      "barangaysNote": "Mula sa isla ng Binuangan hanggang sa Panghulo.",
+      "barangaysSource": "PSA PSGC",
+      "area": "Lawak ng lupa",
+      "areaNote": "Pinakamaliit na bayan sa Bulacan.",
+      "areaSource": "PSA 2024 Census",
+      "revenue": "Kita, CY{{year}}",
+      "revenueNote": "Munisipyong {{klass}} class.",
+      "revenueSource": "Taunang ulat ng COA"
+    },
+    "frontline": {
+      "kicker": "Pangunahing serbisyo",
+      "title": "Ang madalas ipunta sa Munisipyo",
+      "subtitle": "Ang pinakahinihinging serbisyo, kasama ang hakbang at form na kailangan mo."
+    },
+    "advisory": {
+      "kicker": "Pampublikong abiso",
+      "title": "Renewal ng permiso tuwing Enero at spring tide",
+      "body": "Ginagawa tuwing Enero sa Business One-Stop Shop ang renewal ng business permit. Tuwing kabilugan at bagong buwan, maaaring bahain ng high tide ang mga kalsada sa tabing-ilog, kaya tingnan muna ang gabay sa tide bago bumiyahe.",
+      "forms": "Mga form sa renewal",
+      "tide": "Tingnan ang gabay sa tide"
+    },
+    "services": {
+      "kicker": "Serbisyo sa mamamayan",
+      "forms": "Mga form at permiso",
+      "view": "Tingnan ang serbisyo"
+    },
+    "government": {
+      "kicker": "Pamahalaang bayan",
+      "cta": "Mga opisyal at tanggapan",
+      "view": "Tingnan ang tanggapan"
+    },
+    "fiesta": {
+      "kicker": "Tuwing Mayo 17–19",
+      "title": "Sayaw sa Obando",
+      "body": "Tatlong araw na sumasayaw ang bayan. Sinusundan ng mga deboto sina San Pascual Baylón, Santa Clara, at ang Mahal na Birhen ng Salambao sa mga lansangan, para humiling ng anak, asawa, o masaganang huli. Isinulat ito ni José Rizal sa Noli Me Tángere.",
+      "cta": "Basahin ang gabay sa pista",
+      "discover": "Tuklasin ang Obando"
+    },
+    "history": {
+      "kicker": "Timeline ng kasaysayan ng Obando",
+      "title": "Mula Catanghalan hanggang Pambansang Dambana",
+      "subtitle": "Mahahalagang sandali sa mahigit 270 taon bilang bayan.",
+      "cta": "Buong kasaysayan"
+    },
+    "barangays": {
+      "kicker": "Bayan ng Obando",
+      "title": "Kilalanin ang 11 barangay",
+      "subtitle": "Mga islang pangisda sa Manila Bay, ang makasaysayang kabayanan, at abalang daanan papuntang Valenzuela.",
+      "cta": "Direktoryo ng barangay",
+      "all": "Lahat ng 11 barangay",
+      "kind": {
+        "Town": "Kabayanan",
+        "Coastal": "Baybayin",
+        "Mainland": "Kalupaan"
+      }
+    },
+    "openData": {
+      "kicker": "Bukas na datos",
+      "title": "Sundan ang pera",
+      "subtitle": "Proyekto, audit, badyet, at kontrata ng Obando, live mula sa pampublikong pinagmulan.",
+      "infraTitle": "Dashboard ng proyekto ng DPWH",
+      "infraBody": "Kontrata sa kontra-baha, kalsada, at gusali, may tsart, filter, at mapa.",
+      "statsTitle": "Populasyon at estadistika",
+      "statsBody": "Bilang ng 2024 census bawat barangay, densidad, at sambahayan.",
+      "auditTitle": "Audit ng COA",
+      "auditBody": "Kita, gastos, at opinyon ng audit bawat taon.",
+      "procurementTitle": "Procurement",
+      "procurementBody": "Mga kontrata sa PhilGEPS na bumabanggit sa Obando.",
+      "open": "Buksan"
+    }
   }
 }

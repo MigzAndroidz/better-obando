@@ -1,349 +1,325 @@
-import React from 'react';
-import Hero from '../components/sections/Hero';
-import ServicesSection from '../components/home/ServicesSection';
-import GovernmentActivitySection from '../components/home/GovernmentActivitySection';
-import SEO from '../components/SEO';
-import Section from '../components/ui/Section';
 import { Link } from 'react-router';
+import { useTranslation } from 'react-i18next';
 import {
-  MapPin,
-  Waves,
-  PhoneCall,
   ArrowRight,
   Briefcase,
   FileCheck,
   HeartPulse,
+  MapPin,
+  PhoneCall,
   Users2,
-  Calendar,
-  ExternalLink,
+  Waves,
+  type LucideIcon,
 } from 'lucide-react';
+import Hero from '../components/sections/Hero';
+import ServicesSection from '../components/home/ServicesSection';
+import GovernmentActivitySection from '../components/home/GovernmentActivitySection';
+import AtAGlance from '../components/home/AtAGlance';
+import FiestaPanel from '../components/home/FiestaPanel';
+import HistorySection from '../components/home/HistorySection';
+import OpenDataTeaser from '../components/home/OpenDataTeaser';
+import SEO from '../components/SEO';
+import Section from '../components/ui/Section';
+import SectionHeading from '../components/ui/SectionHeading';
 import { OBANDO_BARANGAYS } from '../data/barangays';
+import { type Bi, useBilingual } from '../lib/bilingual';
+import { cn } from '../lib/utils';
 
-const Home: React.FC = () => {
+interface QuickCard {
+  to: string;
+  icon: LucideIcon;
+  kicker: Bi;
+  title: Bi;
+  body: Bi;
+  alert?: boolean;
+}
+
+const QUICK_CARDS: QuickCard[] = [
+  {
+    to: '/community-tools?tool=tide',
+    icon: Waves,
+    kicker: { en: 'Coastal watch', fil: 'Bantay-baybayin' },
+    title: {
+      en: 'High tide & flood advisory',
+      fil: 'Abiso sa high tide at baha',
+    },
+    body: {
+      en: 'Tide times for Manila Bay, flood-prone streets, and what to do when the water rises.',
+      fil: 'Oras ng high tide sa Manila Bay, mga kalyeng binabaha, at ang dapat gawin kapag tumaas ang tubig.',
+    },
+  },
+  {
+    to: '/barangays',
+    icon: MapPin,
+    kicker: { en: 'Local directory', fil: 'Direktoryo' },
+    title: { en: 'The 11 barangays', fil: 'Ang 11 barangay' },
+    body: {
+      en: 'Hall addresses, phone numbers, evacuation centers, and 2024 population for every barangay.',
+      fil: 'Address ng barangay hall, telepono, evacuation center, at populasyon noong 2024 ng bawat barangay.',
+    },
+  },
+  {
+    to: '/community-tools?tool=hotlines',
+    icon: PhoneCall,
+    kicker: { en: 'Emergency', fil: 'Emerhensiya' },
+    title: { en: 'Who to call', fil: 'Sino ang tatawagan' },
+    body: {
+      en: 'MDRRMO rescue, police, fire, and the Rural Health Unit, plus nearby BetterGov hotlines.',
+      fil: 'MDRRMO rescue, pulis, bumbero, at Rural Health Unit, kasama ang mga kalapit na hotline sa BetterGov.',
+    },
+    alert: true,
+  },
+];
+
+interface ServiceCard {
+  icon: LucideIcon;
+  title: Bi;
+  body: Bi;
+  links: { to: string; label: Bi }[];
+  alert?: boolean;
+}
+
+const SERVICE_CARDS: ServiceCard[] = [
+  {
+    icon: Briefcase,
+    title: { en: 'Business permits', fil: 'Permiso sa negosyo' },
+    body: {
+      en: 'Open a new business or renew at the January Business One-Stop Shop (BOSS) through the BPLO.',
+      fil: 'Magbukas ng bagong negosyo o mag-renew sa Business One-Stop Shop (BOSS) tuwing Enero sa BPLO.',
+    },
+    links: [
+      {
+        to: '/services/business/apply-for-barangay-clearance-and-mayors-business-permits',
+        label: { en: 'New permit guide', fil: 'Gabay sa bagong permiso' },
+      },
+      { to: '/forms', label: { en: 'BPLO forms', fil: 'Mga form ng BPLO' } },
+    ],
+  },
+  {
+    icon: FileCheck,
+    title: { en: 'Civil registry', fil: 'Rehistro sibil' },
+    body: {
+      en: 'Birth, marriage, and death certificates, marriage licenses, and late registration.',
+      fil: 'Sertipiko ng kapanganakan, kasal, at kamatayan, lisensiya sa kasal, at huling pagpaparehistro.',
+    },
+    links: [
+      {
+        to: '/forms',
+        label: { en: 'Request a certificate', fil: 'Humingi ng sertipiko' },
+      },
+      {
+        to: '/forms',
+        label: { en: 'Marriage license', fil: 'Lisensiya sa kasal' },
+      },
+    ],
+  },
+  {
+    icon: HeartPulse,
+    title: { en: 'Health & vaccines', fil: 'Kalusugan at bakuna' },
+    body: {
+      en: 'Free check-ups, baby shots, maternal care, anti-rabies, and basic medicines at the RHU.',
+      fil: 'Libreng check-up, bakuna ng sanggol, pangangalaga sa ina, anti-rabies, at gamot sa RHU.',
+    },
+    links: [
+      {
+        to: '/services/health-services/get-free-check-ups-basic-medicines-and-vaccines',
+        label: {
+          en: 'Clinic hours & vaccines',
+          fil: 'Oras ng klinika at bakuna',
+        },
+      },
+      {
+        to: '/services/health-services/access-maternal-care-and-child-immunization',
+        label: { en: 'Maternal care', fil: 'Pangangalaga sa ina' },
+      },
+    ],
+    alert: true,
+  },
+  {
+    icon: Users2,
+    title: { en: 'Seniors & social aid', fil: 'Senior at tulong panlipunan' },
+    body: {
+      en: 'Senior citizen and PWD IDs, solo parent cards, and AICS assistance through the MSWDO.',
+      fil: 'ID ng senior citizen at PWD, solo parent card, at tulong AICS sa MSWDO.',
+    },
+    links: [
+      {
+        to: '/forms',
+        label: { en: 'Senior citizen ID', fil: 'Senior citizen ID' },
+      },
+      {
+        to: '/forms',
+        label: { en: 'PWD ID requirements', fil: 'Requirements sa PWD ID' },
+      },
+    ],
+  },
+];
+
+export default function Home() {
+  const { t } = useTranslation('common');
+  const { pick } = useBilingual();
+
   return (
     <>
       <SEO
         title="BetterObando | Community portal for Obando"
-        description="Official community portal for the Municipality of Obando, Bulacan. Access government services, municipal forms, 11 barangay directories, high tide advisories, and local information."
-        keywords="BetterObando, Obando Bulacan, Municipality of Obando, Obando services, Obando barangays, Obando fertility dance, high tide obando, obando business permit"
+        description={t('home.seoDescription')}
+        keywords="BetterObando, Obando Bulacan, Municipality of Obando, Obando services, Obando barangays, Sayaw sa Obando, Obando fertility dance, Obando Church, high tide Obando"
       />
-      <div>
-        <Hero />
+      <Hero />
 
-        <Section className="pt-6 pb-4 sm:pt-8">
-          <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
-            <Link
-              to="/community-tools"
-              className="group rounded-3xl border border-net bg-foam p-5 hover:border-lagoon"
-            >
-              <div className="mb-3 inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-shore text-lagoon">
-                <Waves className="h-5 w-5" aria-hidden />
-              </div>
-              <p className="text-sm font-semibold text-link">Coastal Watch</p>
-              <h2 className="mt-1 flex items-center gap-1 font-display text-xl font-semibold text-ink">
-                High Tide & Flood Advisory
-                <ArrowRight className="h-4 w-4 opacity-0 transition group-hover:opacity-100" />
-              </h2>
-              <p className="mt-2 text-sm leading-relaxed text-muted">
-                Manila Bay tide forecasts, riverside road advisories, and MDRRMO
-                flood monitoring.
-              </p>
-            </Link>
-
-            <Link
-              to="/barangays"
-              className="group rounded-3xl border border-net bg-foam p-5 hover:border-lagoon"
-            >
-              <div className="mb-3 inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-shore text-lagoon">
-                <MapPin className="h-5 w-5" aria-hidden />
-              </div>
-              <p className="text-sm font-semibold text-link">Local Directory</p>
-              <h2 className="mt-1 flex items-center gap-1 font-display text-xl font-semibold text-ink">
-                The 11 Barangays of Obando
-                <ArrowRight className="h-4 w-4 opacity-0 transition group-hover:opacity-100" />
-              </h2>
-              <p className="mt-2 text-sm leading-relaxed text-muted">
-                Hall locations, phone numbers, and designated evacuation
-                shelters across all 11 barangays.
-              </p>
-            </Link>
-
-            <Link
-              to="/community-tools"
-              className="group rounded-3xl border border-net bg-foam p-5 hover:border-fiesta"
-            >
-              <div className="mb-3 inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-shore text-fiesta">
-                <PhoneCall className="h-5 w-5" aria-hidden />
-              </div>
-              <p className="text-sm font-semibold text-fiesta">
-                Emergency Assistance
-              </p>
-              <h2 className="mt-1 flex items-center gap-1 font-display text-xl font-semibold text-ink">
-                Obando Emergency Directory
-                <ArrowRight className="h-4 w-4 opacity-0 transition group-hover:opacity-100" />
-              </h2>
-              <p className="mt-2 text-sm leading-relaxed text-muted">
-                Verified dispatch hotlines for MDRRMO Rescue, Obando Police, BFP
-                Fire, and RHU Health.
-              </p>
-            </Link>
-          </div>
-        </Section>
-
-        <Section className="py-8 sm:py-12">
-          <div className="mb-6 max-w-3xl">
-            <p className="text-sm font-semibold text-link">
-              Citizen Frontline Services
-            </p>
-            <h2 className="mt-1 font-display text-2xl font-semibold text-ink sm:text-3xl">
-              Common Government Services & Applications
-            </h2>
-            <p className="mt-2 text-base text-muted">
-              Direct access to the most requested municipal procedures at the
-              Obando Municipal Hall in Brgy. Paliwas.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            <article className="flex flex-col justify-between rounded-3xl border border-net bg-foam p-5">
-              <div>
-                <div className="mb-3 inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-shore text-lagoon">
-                  <Briefcase className="h-5 w-5" aria-hidden />
-                </div>
-                <h3 className="font-display text-lg font-semibold text-ink">
-                  Business & Mayor&apos;s Permits
-                </h3>
-                <p className="mt-2 text-sm leading-relaxed text-muted">
-                  Step-by-step requirements for registering a new business, BOSS
-                  annual renewals, and commercial licenses through BPLO Obando.
-                </p>
-              </div>
-              <div className="mt-4 space-y-1 border-t border-net pt-3">
-                <Link
-                  to="/services/business/apply-for-barangay-clearance-and-mayors-business-permits"
-                  className="flex min-h-11 items-center justify-between text-sm font-semibold text-link"
+      <Section className="pb-12 pt-6 sm:pb-16 sm:pt-8">
+        <ul className="grid gap-4 md:grid-cols-3">
+          {QUICK_CARDS.map(card => (
+            <li key={card.to}>
+              <Link
+                to={card.to}
+                className="card card-lift group flex h-full flex-col p-5"
+              >
+                <span
+                  className={cn('icon-tile mb-4', card.alert && 'text-fiesta')}
+                  aria-hidden
                 >
-                  New Business Permit Guide <span aria-hidden>→</span>
-                </Link>
-                <Link
-                  to="/forms"
-                  className="flex min-h-11 items-center justify-between text-sm font-medium text-muted hover:text-link"
-                >
-                  Download BPLO Forms <span aria-hidden>→</span>
-                </Link>
-              </div>
-            </article>
-
-            <article className="flex flex-col justify-between rounded-3xl border border-net bg-foam p-5">
-              <div>
-                <div className="mb-3 inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-shore text-lagoon">
-                  <FileCheck className="h-5 w-5" aria-hidden />
-                </div>
-                <h3 className="font-display text-lg font-semibold text-ink">
-                  Civil Registry & Records
-                </h3>
-                <p className="mt-2 text-sm leading-relaxed text-muted">
-                  Certified true copies of Birth, Marriage, and Death
-                  certificates, marriage licenses, and delayed registration at
-                  the Municipal Civil Registrar.
-                </p>
-              </div>
-              <div className="mt-4 space-y-1 border-t border-net pt-3">
-                <Link
-                  to="/forms"
-                  className="flex min-h-11 items-center justify-between text-sm font-semibold text-link"
-                >
-                  Request Civil Certificates <span aria-hidden>→</span>
-                </Link>
-                <Link
-                  to="/forms"
-                  className="flex min-h-11 items-center justify-between text-sm font-medium text-muted hover:text-link"
-                >
-                  Marriage License Filing <span aria-hidden>→</span>
-                </Link>
-              </div>
-            </article>
-
-            <article className="flex flex-col justify-between rounded-3xl border border-net bg-foam p-5">
-              <div>
-                <div className="mb-3 inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-shore text-fiesta">
-                  <HeartPulse className="h-5 w-5" aria-hidden />
-                </div>
-                <h3 className="font-display text-lg font-semibold text-ink">
-                  Public Health & Vaccines
-                </h3>
-                <p className="mt-2 text-sm leading-relaxed text-muted">
-                  Free medical check-ups, infant immunizations, maternal care,
-                  animal bite anti-rabies, and medicines at the Rural Health
-                  Unit (RHU Paliwas).
-                </p>
-              </div>
-              <div className="mt-4 space-y-1 border-t border-net pt-3">
-                <Link
-                  to="/services/health-services/get-free-check-ups-basic-medicines-and-vaccines"
-                  className="flex min-h-11 items-center justify-between text-sm font-semibold text-link"
-                >
-                  RHU Clinic Hours & Vaccines <span aria-hidden>→</span>
-                </Link>
-                <Link
-                  to="/services/health-services/access-maternal-care-and-child-immunization"
-                  className="flex min-h-11 items-center justify-between text-sm font-medium text-muted hover:text-link"
-                >
-                  Maternal Care Program <span aria-hidden>→</span>
-                </Link>
-              </div>
-            </article>
-
-            <article className="flex flex-col justify-between rounded-3xl border border-net bg-foam p-5">
-              <div>
-                <div className="mb-3 inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-shore text-lagoon">
-                  <Users2 className="h-5 w-5" aria-hidden />
-                </div>
-                <h3 className="font-display text-lg font-semibold text-ink">
-                  Social Welfare & Senior Aid
-                </h3>
-                <p className="mt-2 text-sm leading-relaxed text-muted">
-                  Senior Citizen ID (OSCA), PWD cards, Solo Parent
-                  accreditation, and emergency AICS financial assistance through
-                  the MSWDO.
-                </p>
-              </div>
-              <div className="mt-4 space-y-1 border-t border-net pt-3">
-                <Link
-                  to="/forms"
-                  className="flex min-h-11 items-center justify-between text-sm font-semibold text-link"
-                >
-                  Senior Citizen ID Filing <span aria-hidden>→</span>
-                </Link>
-                <Link
-                  to="/forms"
-                  className="flex min-h-11 items-center justify-between text-sm font-medium text-muted hover:text-link"
-                >
-                  PWD ID Requirements <span aria-hidden>→</span>
-                </Link>
-              </div>
-            </article>
-          </div>
-        </Section>
-
-        <Section className="py-4">
-          <div className="rounded-3xl border border-net border-l-4 border-l-fiesta bg-foam p-6 sm:p-8">
-            <p className="text-sm font-semibold text-fiesta">
-              Municipal Public Advisory
-            </p>
-            <h2 className="mt-1 font-display text-xl font-semibold text-ink sm:text-2xl">
-              Annual Business One-Stop Shop (BOSS) & High Tide Advisory Notice
-            </h2>
-            <p className="mt-2 max-w-3xl text-sm leading-relaxed text-muted sm:text-base">
-              Renewals for business permits take place at the Paliwas Municipal
-              Gymnasium every January. For residents commuting during full moon
-              and new moon spring tides, please review the daily astronomical
-              tide advisory before traveling along riverside roads.
-            </p>
-            <div className="mt-5 flex flex-col gap-2 sm:flex-row">
-              <Link to="/forms" className="btn btn-solid">
-                View Renewal Forms
+                  <card.icon className="h-5 w-5" />
+                </span>
+                <span className={cn('kicker', card.alert && '!text-fiesta')}>
+                  {pick(card.kicker)}
+                </span>
+                <span className="mt-1 flex items-center gap-1 font-display text-xl font-semibold text-ink">
+                  {pick(card.title)}
+                  <ArrowRight
+                    className="h-4 w-4 opacity-0 transition group-hover:opacity-100"
+                    aria-hidden
+                  />
+                </span>
+                <span className="mt-2 text-sm leading-relaxed text-muted">
+                  {pick(card.body)}
+                </span>
               </Link>
-              <Link to="/community-tools" className="btn btn-foam">
-                Check Tide Levels
-              </Link>
-            </div>
+            </li>
+          ))}
+        </ul>
+      </Section>
+
+      <AtAGlance />
+
+      <Section labelledBy="frontline-heading">
+        <SectionHeading
+          id="frontline-heading"
+          kicker={t('home.frontline.kicker')}
+          title={t('home.frontline.title')}
+          subtitle={t('home.frontline.subtitle')}
+        />
+        <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {SERVICE_CARDS.map(card => (
+            <li key={card.title.en}>
+              <article className="card card-lift flex h-full flex-col p-5">
+                <span
+                  className={cn('icon-tile mb-4', card.alert && 'text-fiesta')}
+                  aria-hidden
+                >
+                  <card.icon className="h-5 w-5" />
+                </span>
+                <h3 className="font-display text-lg font-semibold text-ink">
+                  {pick(card.title)}
+                </h3>
+                <p className="mt-2 flex-1 text-sm leading-relaxed text-muted">
+                  {pick(card.body)}
+                </p>
+                <div className="mt-4 border-t border-net pt-2">
+                  {card.links.map((link, index) => (
+                    <Link
+                      key={link.label.en}
+                      to={link.to}
+                      className={cn(
+                        'flex min-h-11 items-center justify-between text-sm',
+                        index === 0
+                          ? 'font-semibold text-link'
+                          : 'font-medium text-muted hover:text-link'
+                      )}
+                    >
+                      {pick(link.label)}
+                      <span aria-hidden>→</span>
+                    </Link>
+                  ))}
+                </div>
+              </article>
+            </li>
+          ))}
+        </ul>
+
+        <div className="card mt-8 border-l-4 border-l-fiesta p-6 sm:p-8">
+          <p className="kicker !text-fiesta">{t('home.advisory.kicker')}</p>
+          <h3 className="mt-1 font-display text-xl font-semibold text-ink sm:text-2xl">
+            {t('home.advisory.title')}
+          </h3>
+          <p className="mt-2 max-w-3xl text-sm leading-relaxed text-muted sm:text-base">
+            {t('home.advisory.body')}
+          </p>
+          <div className="mt-5 flex flex-col gap-2 sm:flex-row">
+            <Link to="/forms" className="btn btn-solid">
+              {t('home.advisory.forms')}
+            </Link>
+            <Link to="/community-tools?tool=tide" className="btn btn-foam">
+              {t('home.advisory.tide')}
+            </Link>
           </div>
-        </Section>
+        </div>
+      </Section>
 
-        <ServicesSection />
+      <ServicesSection />
 
-        <Section className="border-y border-net bg-foam py-10 sm:py-14">
-          <div className="mb-6 flex flex-col items-start justify-between gap-3 sm:flex-row sm:items-end">
-            <div className="max-w-2xl">
-              <p className="text-sm font-semibold text-link">Bayan ng Obando</p>
-              <h2 className="mt-1 font-display text-2xl font-semibold text-ink sm:text-3xl">
-                Explore the 11 Barangays of Obando
-              </h2>
-              <p className="mt-2 text-base text-muted">
-                From coastal fishpond communities along Manila Bay to the
-                historic town center and commercial gateways.
-              </p>
-            </div>
-            <Link
-              to="/barangays"
-              className="inline-flex min-h-11 items-center gap-1.5 text-sm font-semibold text-link"
-            >
-              View Complete Barangays Directory
+      <FiestaPanel />
+
+      <HistorySection />
+
+      <Section labelledBy="barangays-heading">
+        <SectionHeading
+          id="barangays-heading"
+          kicker={t('home.barangays.kicker')}
+          title={t('home.barangays.title')}
+          subtitle={t('home.barangays.subtitle')}
+          action={
+            <Link to="/barangays" className="btn btn-foam">
+              {t('home.barangays.cta')}
               <ArrowRight className="h-4 w-4" aria-hidden />
             </Link>
-          </div>
-
-          <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6">
-            {OBANDO_BARANGAYS.map(b => (
+          }
+        />
+        <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6">
+          {OBANDO_BARANGAYS.map(b => (
+            <li key={b.slug}>
               <Link
-                key={b.slug}
                 to={`/barangays/${b.slug}`}
-                className="block rounded-2xl border border-net bg-sand p-3.5 text-left hover:border-lagoon"
+                className="card card-lift block h-full p-3.5"
               >
-                <div className="mb-1 truncate text-xs font-semibold text-link">
-                  {b.classification.split('/')[0].trim()}
-                </div>
-                <div className="truncate font-display text-base font-semibold text-ink">
+                <span className="block truncate text-xs font-semibold text-link">
+                  {t(`home.barangays.kind.${b.classification.split(' ')[0]}`)}
+                </span>
+                <span className="block truncate font-display text-base font-semibold text-ink">
                   {b.name}
-                </div>
-                <div className="mt-1 truncate text-xs text-muted">
-                  {b.hallAddress.split(',')[0]}
-                </div>
+                </span>
+                <span className="mt-1 block truncate text-xs text-muted">
+                  PSGC {b.psgcCode}
+                </span>
               </Link>
-            ))}
+            </li>
+          ))}
+          <li>
             <Link
               to="/barangays"
-              className="flex flex-col items-center justify-center rounded-2xl border border-dashed border-lagoon bg-shore p-3.5 text-center text-sm font-semibold text-link"
+              className="flex h-full min-h-[5.5rem] flex-col items-center justify-center rounded-2xl border border-dashed border-lagoon bg-shore p-3.5 text-center text-sm font-semibold text-link"
             >
-              <span>View All 11 Barangays</span>
+              {t('home.barangays.all')}
               <ArrowRight className="mt-1 h-4 w-4" aria-hidden />
             </Link>
-          </div>
-        </Section>
+          </li>
+        </ul>
+      </Section>
 
-        <Section className="py-10 sm:py-14">
-          <div className="relative overflow-hidden rounded-3xl bg-bay p-6 text-on-bay on-bay sm:p-10">
-            <div className="salambao pointer-events-none absolute inset-0" />
-            <div className="sun-disc" aria-hidden />
-            <div className="relative max-w-2xl space-y-4">
-              <p className="inline-flex items-center gap-2 text-sm font-semibold text-sun">
-                <Calendar className="h-4 w-4" aria-hidden />
-                Historic Cultural Heritage
-              </p>
-              <h2 className="font-display text-2xl font-semibold leading-tight sm:text-3xl">
-                Sayaw sa Obando: Faith, Culture, and Coastal Tradition
-              </h2>
-              <p className="text-sm leading-relaxed text-on-bay/85 sm:text-base">
-                Celebrated annually on <strong>May 17, 18, and 19</strong> at
-                the historic San Pascual Baylon Parish in Brgy. Pag-asa
-                (Poblacion), the Obando Fertility Dance honors patron saints San
-                Pascual Baylon, Santa Clara de Asis, and Nuestra Señora de
-                Salambao — drawing pilgrims from across the nation and
-                celebrating the town&apos;s vibrant fishing and cultural legacy.
-              </p>
-              <div className="flex flex-col gap-2 pt-1 sm:flex-row sm:flex-wrap">
-                <Link to="/community-tools" className="btn btn-solid">
-                  Read Pilgrim & Festival Guide
-                </Link>
-                <a
-                  href="https://obando.gov.ph"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="btn btn-foam"
-                >
-                  Official Municipal Site
-                  <ExternalLink className="h-4 w-4" aria-hidden />
-                </a>
-              </div>
-            </div>
-          </div>
-        </Section>
+      <OpenDataTeaser />
 
-        <GovernmentActivitySection />
-      </div>
+      <GovernmentActivitySection />
     </>
   );
-};
-
-export default Home;
+}

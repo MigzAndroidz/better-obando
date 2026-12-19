@@ -62,11 +62,10 @@ Each theme can customize the following elements:
 
 1. Create your theme configuration in `typographyThemes.ts`
 2. Add it to the `typographyThemes` object
-3. The theme will automatically appear in the theme selector
+3. Pass the theme to the document renderer
 
 ## Components
 
 - `typographyThemes.ts`: Theme definitions and utilities
 - `markdownComponents.tsx`: ReactMarkdown component mapping
-- `ThemeSelector.tsx`: UI component for theme switching
 - `markdownLoader.ts`: Markdown content loading utilities

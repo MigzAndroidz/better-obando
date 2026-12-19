@@ -9,12 +9,25 @@
     "communitytools": "Community Tools",
     "government": "Government",
     "about": "About",
-    "switchTheme": "Theme",
-    "riverPalette": "River & Mangrove",
-    "heritagePalette": "Fiesta & Heritage",
     "hotlines": "Hotlines",
     "viewAll": "View All →",
-    "transparency": "Audits, Budget & Projects"
+    "transparency": "Open Data: Projects, Audits & Budget",
+    "discover": "Discover",
+    "openData": "Open Data",
+    "formsHub": "Forms & Permits Hub",
+    "allServices": "View All Services →",
+    "landmarks": "Landmarks & Places",
+    "fiestaGuide": "3-Day Fiesta Guide",
+    "history": "History & Coastal Heritage",
+    "photoCredits": "Photo Credits",
+    "tideTool": "High Tide & Flood Advisory",
+    "hotlinesTool": "Obando Hotlines Directory",
+    "heritageTool": "Fertility Dance & Heritage Guide",
+    "infraDashboard": "DPWH Infrastructure Dashboard",
+    "audits": "COA Audits & Finances",
+    "budget": "National Budget (GAA)",
+    "procurement": "Procurement (PhilGEPS)",
+    "statistics": "Population & Statistics"
   },
   "emergency": {
     "title": "Obando Hotlines:",
@@ -54,7 +67,24 @@
   },
   "footer": {
     "copyright": "© 2026 Better Obando. Independent Civic Technology Project for Obando, Bulacan.",
-    "disclaimer": "Better Obando is an independent civic portal created by volunteers under open-source civic technology standards. It is not an official municipal agency or government endorsement. Official transactions should be finalized at the Obando Municipal Hall, J.P. Rizal St., Brgy. Paliwas, Obando, Bulacan."
+    "disclaimer": "Better Obando is an independent civic portal created by volunteers under open-source civic technology standards. It is not an official municipal agency or government endorsement. Official transactions should be finalized at the Obando Municipal Hall, J.P. Rizal St., Brgy. Paliwas, Obando, Bulacan.",
+    "tagline": "An independent, volunteer-built guide to services, hotlines, open data, and heritage for the people and pilgrims of Obando.",
+    "sections": {
+      "discover": "Discover",
+      "services": "Services",
+      "openGov": "Open government"
+    },
+    "links": {
+      "discover": "Discover Obando",
+      "barangays": "The 11 barangays",
+      "about": "About Better Obando",
+      "services": "All services",
+      "betterGovHotlines": "BetterGov hotlines directory",
+      "officials": "Municipal officials",
+      "philgeps": "PhilGEPS (official)",
+      "foi": "Freedom of Information (FOI)",
+      "volunteer": "Volunteer"
+    }
   },
   "a11y": {
     "newTab": "(opens in a new tab)"
@@ -64,15 +94,18 @@
     "live": "Updated {{date}}",
     "stale": "Showing data saved in this browser from {{date}}. The live source did not respond.",
     "fallback": "Showing the copy saved with this site ({{date}}). The live source did not respond.",
-    "retry": "Try again"
+    "retry": "Try again",
+    "badgeLive": "Live",
+    "badgeChecking": "Checking",
+    "badgeSaved": "Saved copy"
   },
   "transparency": {
-    "seoTitle": "Audits, budget, and projects - Obando, Bulacan",
-    "seoDescription": "COA audit figures, national budget line items, and DPWH projects for the Municipality of Obando, Bulacan.",
-    "crumb": "Audits and budget",
+    "seoTitle": "Open data: projects, audits, budget, and procurement - Obando, Bulacan",
+    "seoDescription": "DPWH infrastructure dashboard, COA audit figures, national budget lines, and PhilGEPS contract awards for the Municipality of Obando, Bulacan.",
+    "crumb": "Open data",
     "kicker": "Open data",
-    "title": "Audits, budget, and projects",
-    "intro": "Figures for the Municipality of Obando, drawn live from public BetterGov APIs. The numbers come from COA, the national budget, and DPWH. This page does not copy BetterGov’s own writing.",
+    "title": "Where the money goes in Obando",
+    "intro": "Public projects, audits, budget lines, and contract awards for the Municipality of Obando, drawn live from BetterGov’s public APIs. Every number links back to its source.",
     "jumpLabel": "On this page",
     "jumpAudit": "COA audit",
     "jumpBudget": "National budget",
@@ -120,7 +153,30 @@
     "progress": "Reported progress",
     "showFewer": "Show fewer projects",
     "showAll": "Show all {{count}} projects",
-    "license": "Sources: COA annual financial reports via the BetterGov audits API, the enacted GAA via the BetterGov budget API, and DPWH contract records via the BetterGov DPWH API. BetterGov’s code is MIT and its own writing is CC BY-NC-ND; this page uses the published data and not that writing. Confirm figures with the issuing agency before you rely on them."
+    "license": "Sources: COA annual financial reports via the BetterGov audits API, the enacted GAA via the BetterGov budget API, and DPWH contract records via the BetterGov DPWH API. BetterGov’s code is MIT and its own writing is CC BY-NC-ND; this page uses the published data and not that writing. Confirm figures with the issuing agency before you rely on them.",
+    "tabsLabel": "Open data sections",
+    "tabs": {
+      "infrastructure": "DPWH projects",
+      "audits": "COA audits",
+      "budget": "National budget",
+      "procurement": "Procurement"
+    },
+    "auditKicker": "Commission on Audit",
+    "budgetKicker": "General Appropriations Act",
+    "peer": {
+      "title": "Per resident, compared with similar towns",
+      "body": "Figures divided by {{population}} residents, set against the median of {{count}} {{klass}}-class municipalities in the same COA data.",
+      "revenue": "Revenue per resident",
+      "assets": "Assets per resident",
+      "debt": "Liabilities to assets",
+      "obando": "Obando",
+      "median": "Peer median"
+    },
+    "statsKicker": "Population & statistics",
+    "statsTitle": "Obando in numbers",
+    "statsBody": "2024 census counts for all 11 barangays, land area, density, and urban share.",
+    "statsCta": "Open statistics",
+    "apiSources": "Raw API endpoints:"
   },
   "census": {
     "heading": "{{year}} census, by age and sex",
@@ -162,7 +218,9 @@
     "forms": "Application forms and permits",
     "tide": "Tide, weather, and flood tools",
     "barangays": "The 11 barangays",
-    "transparency": "Audits, budget, and projects"
+    "transparency": "Audits, budget, and projects",
+    "discover": "Discover Obando",
+    "statistics": "Population & statistics"
   },
   "marine": {
     "title": "Modelled weather and sea level",
@@ -215,5 +273,374 @@
     "map": "Evacuation map",
     "hotlines": "Hotlines",
     "heritage": "Fertility dance"
+  },
+  "dataSources": {
+    "kicker": "Read me first",
+    "title": "Data sources & freshness",
+    "intro": "Each figure loads live from its public source. If a source does not respond, the page shows the last saved copy and says so.",
+    "dpwh": "DPWH infrastructure projects",
+    "dpwhPublisher": "BetterGov DPWH API, from DPWH records",
+    "coa": "COA annual financial reports",
+    "coaPublisher": "BetterGov Audits API, from Commission on Audit reports",
+    "gaa": "General Appropriations Act lines",
+    "gaaPublisher": "BetterGov Budget API, from the DBM-published GAA",
+    "philgeps": "PhilGEPS contract awards",
+    "philgepsPublisher": "BetterGov PhilGEPS search, from PhilGEPS award notices",
+    "psa": "2024 Census of Population (POPCEN)",
+    "psaPublisher": "BetterGov Statistics, mirroring PSA OpenSTAT tables",
+    "census2020": "2020 Census age and sex",
+    "census2020Publisher": "BetterGov PlaceCheck, from PSA via HDX (CC BY)"
+  },
+  "infra": {
+    "kicker": "DPWH infrastructure",
+    "title": "Infrastructure & flood-control projects",
+    "subtitle": "Every DPWH contract on record for Obando: river walls, dikes, pumping stations, roads, and public buildings. Filter, sort, and open any project for details.",
+    "disclaimerTitle": "National projects, not Municipal Hall projects.",
+    "disclaimer": "These are implemented by the DPWH Bulacan 2nd District Engineering Office. Records may be incomplete or out of date, so confirm details with DPWH or the Municipal Hall.",
+    "townWide": "Town-wide / not named",
+    "projectCount_one": "{{count}} project",
+    "projectCount_other": "{{count}} projects",
+    "category": {
+      "flood": "Flood control",
+      "buildings": "Buildings & facilities",
+      "roads": "Roads & bridges",
+      "other": "Other works"
+    },
+    "status": {
+      "completed": "Completed",
+      "ongoing": "Ongoing",
+      "procurement": "For procurement",
+      "other": "Other"
+    },
+    "stats": {
+      "projects": "Projects",
+      "value": "Contract value",
+      "avgProgress": "Avg. progress"
+    },
+    "viz": {
+      "title": "Budget at a glance",
+      "year": "By year",
+      "category": "By category",
+      "barangay": "By barangay",
+      "show": "Show charts",
+      "hide": "Hide charts",
+      "hint": "Tap a bar or card to filter the project list below. Tap it again to clear.",
+      "barangayNote": "DPWH records have no barangay field. Barangays are read from each contract description, so one project can count toward several barangays."
+    },
+    "list": {
+      "title": "Project list",
+      "showing": "{{count}} of {{total}} projects · {{value}}",
+      "view": "Layout",
+      "cards": "Cards",
+      "table": "Table",
+      "showMap": "Show map",
+      "hideMap": "Hide map",
+      "mapLabel": "Map of DPWH projects in Obando",
+      "mapNote": "{{count}} projects with coordinates. Pins follow your filters.",
+      "details": "Details",
+      "empty": "No projects match these filters."
+    },
+    "filters": {
+      "search": "Search projects",
+      "searchPlaceholder": "Search description, contract ID, contractor…",
+      "category": "Category",
+      "allCategories": "All categories",
+      "status": "Status",
+      "allStatuses": "All statuses",
+      "barangay": "Barangay",
+      "allBarangays": "All barangays",
+      "year": "Year",
+      "allYears": "All years",
+      "sort": "Sort",
+      "reset": "Reset filters"
+    },
+    "sort": {
+      "budgetDesc": "Budget: high to low",
+      "budgetAsc": "Budget: low to high",
+      "progressDesc": "Progress: high to low",
+      "progressAsc": "Progress: low to high",
+      "yearDesc": "Newest year first",
+      "idAsc": "Contract ID"
+    },
+    "table": {
+      "project": "Project",
+      "budget": "Budget"
+    },
+    "pagination": {
+      "label": "Pages",
+      "perPage": "Per page",
+      "all": "All",
+      "previous": "Previous page",
+      "next": "Next page"
+    },
+    "drawer": {
+      "kicker": "Project details",
+      "close": "Close details",
+      "contractId": "Contract ID",
+      "copy": "Copy",
+      "copied": "Copied",
+      "progress": "Progress",
+      "year": "Infra year",
+      "start": "Start date",
+      "completion": "Completion",
+      "contractor": "Contractor",
+      "office": "Implementing office",
+      "program": "Program",
+      "funds": "Source of funds",
+      "barangays": "Barangays named",
+      "coordinates": "Coordinates",
+      "googleMaps": "Open in Google Maps",
+      "bettergov": "Find on BetterGov",
+      "dpwhPortal": "DPWH Transparency Portal",
+      "note": "Coordinates and progress are as reported by DPWH. A pin marks the recorded site, which may be one point along a longer structure."
+    }
+  },
+  "procurement": {
+    "kicker": "PhilGEPS",
+    "title": "Contract awards that mention Obando",
+    "subtitle": "Awards posted on PhilGEPS by the Municipality, the province, DPWH, and schools, searched through BetterGov’s public PhilGEPS mirror.",
+    "scope": "The live search returned {{raw}} records for “obando”. {{kept}} remain after removing records from other places that share the name (in Batangas, Albay, and Metro Manila) and merging duplicate rows.",
+    "stats": {
+      "awards": "Awards",
+      "value": "Total contract value",
+      "entities": "Procuring entities",
+      "years": "Years covered"
+    },
+    "lgu": {
+      "title": "Awards under the Municipality’s name",
+      "body": "Only {{count}} awards appear under “Municipality of Obando, Bulacan” in this mirror. Newer municipal bids may be posted elsewhere, so check PhilGEPS directly."
+    },
+    "entities": {
+      "title": "Who procured",
+      "hint": "Tap an entity to filter the awards list."
+    },
+    "table": {
+      "title": "All matching awards",
+      "search": "Search title, awardee, or entity",
+      "entity": "Procuring entity",
+      "allEntities": "All procuring entities",
+      "showing": "{{count}} awards",
+      "awardee": "Awardee",
+      "empty": "No awards match this search.",
+      "page": "Page {{page}} of {{total}}"
+    },
+    "links": {
+      "title": "Official and BetterGov procurement sources",
+      "lgu": "Municipality of Obando on BetterGov Transparency",
+      "search": "BetterGov PhilGEPS search",
+      "dashboard": "BetterGov procurement dashboard",
+      "philgeps": "PhilGEPS (official)",
+      "notices": "PhilGEPS bid notices"
+    }
+  },
+  "stats": {
+    "seoTitle": "Population and statistics - Obando, Bulacan",
+    "seoDescription": "2024 census population, households, land area, density, and urban share for Obando, Bulacan and its 11 barangays, from PSA data.",
+    "crumb": "Statistics",
+    "kicker": "Open data · PSGC 0301414000",
+    "title": "Obando in numbers",
+    "intro": "Population, households, land, and money for the Municipality of Obando, from the Philippine Statistics Authority and the Commission on Audit. Figures load live from BetterGov and fall back to a saved copy.",
+    "glance": {
+      "kicker": "Key figures",
+      "title": "Obando at a glance",
+      "subtitle": "The 2024 Census of Population, counted as of July 1, 2024.",
+      "population": "Population (2024)",
+      "populationNote": "Up from {{value}} in 2020.",
+      "households": "Households",
+      "householdsNote": "About {{value}} people per household.",
+      "area": "Land area",
+      "areaNote": "The smallest of Bulacan’s 24 cities and municipalities.",
+      "density": "People per km²",
+      "densityNote": "Bulacan province: {{value}} per km².",
+      "urban": "Urban population",
+      "urbanNote": "Bulacan province: {{value}}% urban.",
+      "incomeClass": "Income class",
+      "incomeClassNote": "As listed in the COA audit record."
+    },
+    "growth": {
+      "kicker": "Growth",
+      "title": "Slow, steady growth",
+      "subtitle": "Obando grew far more slowly than Bulacan between censuses. The town has little room left to build on.",
+      "caption": "Total population, PSA censuses of 2015, 2020, and 2024.",
+      "versus": "Bulacan province: {{value}}",
+      "note": "PSA reports these as changes in population density. Land area is unchanged, so they equal population growth."
+    },
+    "barangays": {
+      "kicker": "11 barangays",
+      "title": "Population by barangay",
+      "subtitle": "2024 census counts next to 2020, with households from the 2024 count.",
+      "sort": "Sort barangays",
+      "sortBy": {
+        "population": "Largest",
+        "change": "Fastest growing",
+        "name": "A–Z"
+      },
+      "name": "Barangay",
+      "population2024": "2024 population",
+      "change": "Change",
+      "households": "Households",
+      "note": "2024: PSA 2024 POPCEN. 2020: PSA 2020 Census via HDX. Barangay codes follow the PSGC."
+    },
+    "age": {
+      "kicker": "People",
+      "title": "A young town",
+      "subtitle": "Median age was {{value}} in the 2020 census.",
+      "sexTitle": "By sex (2020)",
+      "male": "Male",
+      "female": "Female",
+      "groupsTitle": "By age group (2020)",
+      "children": "Children (0–14)",
+      "working": "Working age (15–64)",
+      "seniors": "Seniors (65+)"
+    },
+    "finance": {
+      "kicker": "Municipal finances",
+      "title": "Money in, money out",
+      "subtitle": "From the CY{{year}} COA annual financial report.",
+      "cta": "Full audit record",
+      "revenuePerResident": "Revenue per resident",
+      "peerMedian": "Median of {{count}} peer towns",
+      "barangays": "In FY{{year}}, {{filed}} of {{total}} barangays filed financial statements, reporting {{revenue}} in combined revenue and {{expenses}} in expenses."
+    },
+    "sources": {
+      "kicker": "Sources",
+      "title": "Tables used on this page",
+      "original": "Original PSA table",
+      "release": "snapshot {{release}}",
+      "note": "PSA OpenSTAT can block automated requests, so this page reads BetterGov’s saved snapshots of the same tables. If a snapshot is replaced, the page looks up the newest one automatically."
+    }
+  },
+  "discover": {
+    "seoTitle": "Discover Obando: landmarks, fiesta, and history",
+    "seoDescription": "A photo guide to Obando, Bulacan: the National Shrine of Our Lady of Salambao, the May 17–19 fertility dance, fish ports, fish ponds, and three centuries of history.",
+    "kicker": "Discover Obando",
+    "title": "A bay town that dances",
+    "subtitle": "Three patron saints, a shrine by the water, and fishing barrios you reach by boat. Here is where to go and what to know.",
+    "ctaFiesta": "3-day fiesta guide",
+    "ctaLandmarks": "Landmarks",
+    "jump": {
+      "label": "On this page",
+      "landmarks": "Landmarks",
+      "fiesta": "Fiesta guide",
+      "history": "History",
+      "gallery": "Gallery",
+      "credits": "Photo credits"
+    },
+    "landmarks": {
+      "kicker": "Places to see",
+      "title": "Landmarks & places",
+      "subtitle": "From the shrine in the town proper to the fish port at dawn.",
+      "map": "Google Maps",
+      "barangay": "Barangay page"
+    },
+    "fiesta": {
+      "kicker": "Every May 17, 18, and 19",
+      "title": "3-day fiesta & fertility rites guide",
+      "subtitle": "One saint leads the procession each day. Pilgrims dance the fandango in the streets for a child, a spouse, or good fortune.",
+      "day": "Day {{day}}",
+      "tipsTitle": "Before you go",
+      "schedule": "The dates are the same every year. Check the parish for the year’s Mass and procession times."
+    },
+    "history": {
+      "kicker": "History & coastal heritage",
+      "title": "Three centuries by the bay",
+      "subtitle": "From a barrio called Catanghalan to a National Shrine.",
+      "coastalTitle": "Built on an estuary",
+      "coastalBody": "Obando sits on low, flat coastal plain that was once an estuary. Sand bars filled in over time, leaving a town of rivers, creeks, and fish ponds that borders Valenzuela, Navotas, Malabon, Bulakan, and Manila Bay.",
+      "sources": "Sources:"
+    },
+    "gallery": {
+      "kicker": "Gallery",
+      "title": "Obando in pictures",
+      "subtitle": "Church, river, and pond, photographed by contributors to Wikimedia Commons."
+    }
+  },
+  "photos": {
+    "kicker": "Credits",
+    "title": "Photo credits",
+    "creditsIntro": "Every photo on Better Obando comes from Wikimedia Commons under a Creative Commons Attribution-ShareAlike license. We resized the images and saved them as WebP; nothing else was changed. Thank you to each photographer.",
+    "commons": "Browse more Obando photos on Wikimedia Commons"
+  },
+  "home": {
+    "seoDescription": "Community portal for Obando, Bulacan: services, 11 barangay directories, high tide advisories, open data on projects and budgets, and a guide to the May fertility dance.",
+    "glance": {
+      "kicker": "By the numbers",
+      "title": "Obando at a glance",
+      "subtitle": "Four figures, each checked against its public source.",
+      "cta": "All statistics",
+      "population": "Residents",
+      "populationNote": "Up from {{value}} in 2020.",
+      "populationSource": "PSA 2024 Census",
+      "barangays": "Barangays",
+      "barangaysNote": "From island Binuangan to inland Panghulo.",
+      "barangaysSource": "PSA PSGC",
+      "area": "Land area",
+      "areaNote": "Smallest town in Bulacan.",
+      "areaSource": "PSA 2024 Census",
+      "revenue": "Revenue, CY{{year}}",
+      "revenueNote": "A {{klass}}-class municipality.",
+      "revenueSource": "COA annual report"
+    },
+    "frontline": {
+      "kicker": "Frontline services",
+      "title": "What people come to the Municipal Hall for",
+      "subtitle": "The most requested services, with the steps and forms you need."
+    },
+    "advisory": {
+      "kicker": "Public advisory",
+      "title": "January permit renewals and spring tides",
+      "body": "Business permit renewals run at the Business One-Stop Shop every January. On full-moon and new-moon days, high tides can flood riverside roads, so check the tide guide before you travel.",
+      "forms": "Renewal forms",
+      "tide": "Check the tide guide"
+    },
+    "services": {
+      "kicker": "Citizen services",
+      "forms": "Forms & permits hub",
+      "view": "View services"
+    },
+    "government": {
+      "kicker": "Municipal government",
+      "cta": "Officials & offices",
+      "view": "View offices"
+    },
+    "fiesta": {
+      "kicker": "Every May 17–19",
+      "title": "Sayaw sa Obando",
+      "body": "For three days the town dances. Pilgrims follow San Pascual Baylón, Santa Clara, and Our Lady of Salambao through the streets, asking for a child, a spouse, or a good catch. José Rizal wrote the dance into Noli Me Tángere.",
+      "cta": "Read the fiesta guide",
+      "discover": "Discover Obando"
+    },
+    "history": {
+      "kicker": "Obando history timeline",
+      "title": "From Catanghalan to National Shrine",
+      "subtitle": "Key moments in more than 270 years as a town.",
+      "cta": "Full history"
+    },
+    "barangays": {
+      "kicker": "Bayan ng Obando",
+      "title": "Explore the 11 barangays",
+      "subtitle": "Fishing islands on Manila Bay, the historic town proper, and busy gateways to Valenzuela.",
+      "cta": "Barangay directory",
+      "all": "All 11 barangays",
+      "kind": {
+        "Town": "Town center",
+        "Coastal": "Coastal",
+        "Mainland": "Mainland"
+      }
+    },
+    "openData": {
+      "kicker": "Open data",
+      "title": "Follow the money",
+      "subtitle": "Projects, audits, budgets, and contracts for Obando, live from public sources.",
+      "infraTitle": "DPWH projects dashboard",
+      "infraBody": "Flood-control, road, and building contracts with charts, filters, and maps.",
+      "statsTitle": "Population & statistics",
+      "statsBody": "2024 census counts for every barangay, density, and households.",
+      "auditTitle": "COA audits",
+      "auditBody": "Revenue, spending, and audit opinions year by year.",
+      "procurementTitle": "Procurement",
+      "procurementBody": "PhilGEPS contract awards that mention Obando.",
+      "open": "Open"
+    }
   }
 }
