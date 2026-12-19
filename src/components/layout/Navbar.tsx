@@ -158,7 +158,7 @@ const Navbar: React.FC = () => {
         >
           <Link
             to="/"
-            className="flex min-w-0 items-center gap-2.5 rounded-xl"
+            className="flex min-w-0 items-center gap-2.5 rounded-xl lg:shrink-0"
             aria-label="Better Obando Home"
             onClick={closeMenu}
           >
@@ -173,18 +173,18 @@ const Navbar: React.FC = () => {
               <span className="block whitespace-nowrap font-display text-base font-semibold leading-tight text-ink sm:text-lg">
                 Better Obando
               </span>
-              <span className="hidden sm:block text-sm leading-tight text-muted">
+              <span className="hidden whitespace-nowrap text-sm leading-tight text-muted sm:block lg:hidden xl:block">
                 Municipality of Obando, Bulacan
               </span>
             </span>
           </Link>
 
           <div className="hidden lg:flex items-center gap-1">
-            {mainNavigation.map(item => (
+            {mainNavigation.map((item, index) => (
               <div key={item.label} className="relative group">
                 <Link
                   to={item.href}
-                  className={`inline-flex items-center rounded-full px-3 py-2 text-sm font-semibold ${
+                  className={`inline-flex items-center whitespace-nowrap rounded-full px-2.5 py-2 text-sm font-semibold xl:px-3 ${
                     isActive(item.href, item.children)
                       ? 'bg-shore text-link'
                       : 'text-ink hover:bg-shore'
@@ -199,7 +199,11 @@ const Navbar: React.FC = () => {
                   )}
                 </Link>
                 {item.children && (
-                  <div className="invisible absolute left-0 top-full z-50 w-72 pt-2 opacity-0 transition group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
+                  <div
+                    className={`invisible absolute top-full z-50 w-72 pt-2 opacity-0 transition ${
+                      index >= mainNavigation.length - 2 ? 'right-0' : 'left-0'
+                    } group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100`}
+                  >
                     <div className="max-h-96 overflow-y-auto rounded-2xl border border-net bg-foam py-2 shadow-lg">
                       {item.children.map(child => (
                         <Link
@@ -217,16 +221,20 @@ const Navbar: React.FC = () => {
             ))}
             <Link
               to="/search"
-              className={`inline-flex items-center gap-1.5 rounded-full px-3 py-2 text-sm font-semibold ${
+              aria-label={isFilipino ? 'Maghanap' : 'Search'}
+              title={isFilipino ? 'Maghanap' : 'Search'}
+              className={`inline-flex h-10 w-10 items-center justify-center rounded-full ${
                 isActive('/search')
                   ? 'bg-shore text-link'
                   : 'text-ink hover:bg-shore'
               }`}
             >
-              <Search className="h-4 w-4" aria-hidden />
-              {isFilipino ? 'Maghanap' : 'Search'}
+              <Search className="h-[1.125rem] w-[1.125rem]" aria-hidden />
             </Link>
-            <Link to="/about" className="btn btn-solid ml-2 px-4 text-sm">
+            <Link
+              to="/about"
+              className="btn btn-solid ml-2 whitespace-nowrap px-4 text-sm"
+            >
               {t('navbar.about', 'About')}
             </Link>
           </div>

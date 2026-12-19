@@ -46,7 +46,10 @@ export default function DataNotice({
       )}
       role="status"
     >
-      <span className="pill border border-net bg-foam text-ink">
+      <span
+        className="pill border border-net bg-foam text-ink"
+        data-live-badge={status}
+      >
         <span className={cn('h-2 w-2 rounded-full', dot)} aria-hidden />
         {badge}
       </span>

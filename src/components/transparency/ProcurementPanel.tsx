@@ -146,7 +146,7 @@ export default function ProcurementPanel({ file }: { file: ProcurementFile }) {
 
       <div className="grid gap-4 lg:grid-cols-5">
         <section
-          className="card p-4 sm:p-5 lg:col-span-2"
+          className="card min-w-0 p-4 sm:p-5 lg:col-span-2"
           aria-labelledby="lgu-awards-title"
         >
           <div className="flex items-center gap-2">
@@ -167,7 +167,7 @@ export default function ProcurementPanel({ file }: { file: ProcurementFile }) {
                 key={row.id}
                 className="rounded-xl border border-net bg-sand p-3"
               >
-                <p className="text-sm font-semibold text-ink">
+                <p className="break-words text-sm font-semibold text-ink">
                   {titleCase(row.title)}
                 </p>
                 <p className="text-xs text-muted">
@@ -191,7 +191,7 @@ export default function ProcurementPanel({ file }: { file: ProcurementFile }) {
         </section>
 
         <section
-          className="card p-4 sm:p-5 lg:col-span-3"
+          className="card min-w-0 p-4 sm:p-5 lg:col-span-3"
           aria-labelledby="entities-title"
         >
           <h3

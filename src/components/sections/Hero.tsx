@@ -66,10 +66,10 @@ export default function Hero() {
         height={photo.height}
         alt=""
         fetchPriority="high"
-        className="absolute inset-0 h-full w-full object-cover object-[70%_center] opacity-45"
+        className="absolute inset-0 h-full w-full object-cover object-[70%_center] opacity-60"
       />
       <div
-        className="absolute inset-0 bg-gradient-to-r from-bay via-bay/90 to-bay/55"
+        className="absolute inset-0 bg-gradient-to-r from-bay via-bay/85 to-bay/35"
         aria-hidden
       />
       <div className="salambao pointer-events-none absolute inset-0" />

@@ -360,7 +360,7 @@ export const HERITAGE_HIGHLIGHTS: Highlight[] = [
     href: '/discover#fiesta',
   },
   {
-    photo: 'fiesta-crowd',
+    photo: 'fertility-rites-monument',
     kicker: { en: 'Every May 17–19', fil: 'Tuwing Mayo 17–19' },
     title: { en: 'Sayaw sa Obando', fil: 'Sayaw sa Obando' },
     body: {

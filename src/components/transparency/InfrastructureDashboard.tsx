@@ -409,7 +409,7 @@ export default function InfrastructureDashboard({
             )}
             <button
               type="button"
-              className="btn btn-ghost min-h-9 px-3 text-sm"
+              className="btn btn-foam min-h-9 px-3 text-sm"
               aria-expanded={showCharts}
               onClick={() => setShowCharts(value => !value)}
             >
@@ -850,43 +850,48 @@ export default function InfrastructureDashboard({
               ]}
             />
             {totalPages > 1 && (
-              <div className="flex items-center gap-1">
+              <div className="flex max-w-full flex-wrap items-center justify-center gap-0.5 sm:gap-1">
                 <button
                   type="button"
                   onClick={() => goToPage(currentPage - 1)}
                   disabled={currentPage === 1}
-                  className="inline-flex h-10 w-10 items-center justify-center rounded-full text-ink hover:bg-shore disabled:opacity-40"
+                  className="inline-flex h-10 w-9 items-center justify-center rounded-full text-ink hover:bg-shore disabled:opacity-40 sm:w-10"
                   aria-label={t('infra.pagination.previous')}
                 >
                   <ChevronLeft className="h-5 w-5" aria-hidden />
                 </button>
-                {pageList(currentPage, totalPages).map((item, index) =>
-                  item === 'gap' ? (
-                    <span key={`gap-${index}`} className="px-1 text-muted">
-                      …
-                    </span>
-                  ) : (
-                    <button
-                      key={item}
-                      type="button"
-                      onClick={() => goToPage(item)}
-                      aria-current={item === currentPage ? 'page' : undefined}
-                      className={cn(
-                        'h-10 min-w-10 rounded-full px-2 text-sm font-semibold tabular-nums',
-                        item === currentPage
-                          ? 'bg-lagoon text-white'
-                          : 'text-ink hover:bg-shore'
-                      )}
-                    >
-                      {item}
-                    </button>
-                  )
-                )}
+                <span className="px-3 text-sm font-semibold tabular-nums text-ink sm:hidden">
+                  {currentPage} / {totalPages}
+                </span>
+                <span className="hidden items-center gap-1 sm:flex">
+                  {pageList(currentPage, totalPages).map((item, index) =>
+                    item === 'gap' ? (
+                      <span key={`gap-${index}`} className="px-1 text-muted">
+                        …
+                      </span>
+                    ) : (
+                      <button
+                        key={item}
+                        type="button"
+                        onClick={() => goToPage(item)}
+                        aria-current={item === currentPage ? 'page' : undefined}
+                        className={cn(
+                          'h-10 min-w-9 rounded-full px-2 text-sm font-semibold tabular-nums sm:min-w-10',
+                          item === currentPage
+                            ? 'bg-lagoon text-white'
+                            : 'text-ink hover:bg-shore'
+                        )}
+                      >
+                        {item}
+                      </button>
+                    )
+                  )}
+                </span>
                 <button
                   type="button"
                   onClick={() => goToPage(currentPage + 1)}
                   disabled={currentPage === totalPages}
-                  className="inline-flex h-10 w-10 items-center justify-center rounded-full text-ink hover:bg-shore disabled:opacity-40"
+                  className="inline-flex h-10 w-9 items-center justify-center rounded-full text-ink hover:bg-shore disabled:opacity-40 sm:w-10"
                   aria-label={t('infra.pagination.next')}
                 >
                   <ChevronRight className="h-5 w-5" aria-hidden />
@@ -935,7 +940,7 @@ function FilterSelect({
       <label
         htmlFor={id}
         className={cn(
-          'text-xs font-semibold uppercase tracking-wider text-muted',
+          'whitespace-nowrap text-xs font-semibold uppercase tracking-wider text-muted',
           !inline && 'sr-only'
         )}
       >
@@ -1248,7 +1253,7 @@ function ProjectDrawer({
               href="https://transparency.dpwh.gov.ph/"
               target="_blank"
               rel="noreferrer"
-              className="btn btn-ghost"
+              className="btn btn-foam"
             >
               {t('infra.drawer.dpwhPortal')}
               <ExternalLink className="h-4 w-4" aria-hidden />

@@ -21,7 +21,7 @@ export default function HistoryTimeline({
           key={item.year}
           className="relative grid grid-cols-[5.25rem_1fr] gap-3 pb-6 last:pb-0 sm:grid-cols-[6.25rem_1fr] sm:gap-4"
         >
-          <span className="relative z-10 flex justify-center pt-0.5">
+          <span className="relative z-10 flex items-start justify-center pt-0.5">
             <span
               className={cn(
                 'inline-flex min-w-[4.75rem] justify-center rounded-full px-2.5 py-1 font-display text-sm font-semibold tabular-nums sm:min-w-[5.5rem] sm:text-base',
