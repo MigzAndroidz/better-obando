@@ -39,7 +39,7 @@ export default function OpenDataTeaser() {
     },
   ];
   return (
-    <Section tone="foam" labelledBy="open-data-heading">
+    <Section tone="surface" labelledBy="open-data-heading">
       <SectionHeading
         id="open-data-heading"
         kicker={t('home.openData.kicker')}
@@ -56,13 +56,13 @@ export default function OpenDataTeaser() {
               <span className="icon-tile mb-4" aria-hidden>
                 <Icon className="h-5 w-5" />
               </span>
-              <span className="font-display text-lg font-semibold text-ink group-hover:text-link">
+              <span className="font-display text-lg font-bold text-ink group-hover:text-link">
                 {title}
               </span>
               <span className="mt-2 flex-1 text-sm leading-relaxed text-muted">
                 {body}
               </span>
-              <span className="mt-4 inline-flex items-center gap-1 border-t border-net pt-3 text-sm font-semibold text-link">
+              <span className="mt-4 inline-flex items-center gap-1 border-t border-line pt-3 text-sm font-semibold text-link">
                 {t('home.openData.open')}
                 <ArrowRight className="h-4 w-4" aria-hidden />
               </span>

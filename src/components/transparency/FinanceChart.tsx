@@ -26,7 +26,7 @@ export default function FinanceChart({
     <figure>
       <div className="mb-3 flex flex-wrap gap-4 text-sm text-ink">
         <span className="inline-flex items-center gap-2">
-          <span className="h-3 w-3 rounded-sm bg-lagoon" aria-hidden />
+          <span className="h-3 w-3 rounded-sm bg-royal" aria-hidden />
           {revenueLabel}
         </span>
         <span className="inline-flex items-center gap-2">
@@ -55,7 +55,7 @@ export default function FinanceChart({
                   width={bar}
                   height={revenueH}
                   rx="2"
-                  className="fill-lagoon"
+                  className="fill-royal"
                 >
                   <title>
                     {row.fy} {revenueLabel}: {row.revenue}

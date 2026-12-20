@@ -21,14 +21,14 @@ export default function HistorySection() {
   );
 
   return (
-    <Section tone="foam" labelledBy="history-heading">
+    <Section tone="surface" labelledBy="history-heading">
       <SectionHeading
         id="history-heading"
         kicker={t('home.history.kicker')}
         title={t('home.history.title')}
         subtitle={t('home.history.subtitle')}
         action={
-          <Link to="/discover#history" className="btn btn-foam">
+          <Link to="/discover#history" className="btn btn-outline">
             {t('home.history.cta')}
             <ArrowRight className="h-4 w-4" aria-hidden />
           </Link>
@@ -44,7 +44,7 @@ export default function HistorySection() {
             return (
               <li key={item.title.en}>
                 <article className="card card-lift relative flex h-full flex-col overflow-hidden lg:flex-row">
-                  <div className="aspect-[4/3] shrink-0 overflow-hidden bg-shore lg:aspect-auto lg:w-44">
+                  <div className="aspect-[4/3] shrink-0 overflow-hidden bg-subtle lg:aspect-auto lg:w-44">
                     <img
                       src={photo.srcSmall}
                       width={photo.height > photo.width ? 480 : 640}
@@ -63,7 +63,7 @@ export default function HistorySection() {
                     <p className="kicker !text-[0.68rem]">
                       {pick(item.kicker)}
                     </p>
-                    <h3 className="mt-1 font-display text-lg font-semibold text-ink">
+                    <h3 className="mt-1 font-display text-lg font-bold text-ink">
                       <Link
                         to={item.href}
                         className="after:absolute after:inset-0 hover:text-link"

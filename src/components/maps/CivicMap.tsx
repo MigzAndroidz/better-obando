@@ -46,8 +46,8 @@ export default function CivicMap({
     if (!element) return;
     const color =
       getComputedStyle(document.documentElement)
-        .getPropertyValue('--lagoon')
-        .trim() || '#0e6a64';
+        .getPropertyValue('--royal')
+        .trim() || '#0038a8';
     const map = new Map({
       container: element,
       style: LIGHT_STYLE,
@@ -111,7 +111,7 @@ export default function CivicMap({
       ref={holder}
       role="application"
       aria-label={label}
-      className="h-80 w-full overflow-hidden rounded-2xl border border-net sm:h-[26rem]"
+      className="h-80 w-full overflow-hidden rounded-2xl border border-line sm:h-[26rem]"
     />
   );
 }

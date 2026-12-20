@@ -23,12 +23,12 @@ const Discover = lazy(() => import('./pages/Discover'));
 function PageFallback() {
   return (
     <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6" aria-busy="true">
-      <div className="h-8 w-56 animate-pulse rounded-full bg-shore" />
-      <div className="mt-4 h-4 w-full max-w-xl animate-pulse rounded-full bg-shore" />
+      <div className="h-8 w-56 animate-pulse rounded-full bg-subtle" />
+      <div className="mt-4 h-4 w-full max-w-xl animate-pulse rounded-full bg-subtle" />
       <div className="mt-8 grid gap-4 sm:grid-cols-3">
-        <div className="h-40 animate-pulse rounded-2xl bg-shore" />
-        <div className="h-40 animate-pulse rounded-2xl bg-shore" />
-        <div className="h-40 animate-pulse rounded-2xl bg-shore" />
+        <div className="h-40 animate-pulse rounded-2xl bg-subtle" />
+        <div className="h-40 animate-pulse rounded-2xl bg-subtle" />
+        <div className="h-40 animate-pulse rounded-2xl bg-subtle" />
       </div>
     </div>
   );
@@ -42,7 +42,7 @@ function App() {
     <HelmetProvider>
       <Router>
         <NuqsAdapter>
-          <div className="min-h-screen flex flex-col bg-sand text-ink">
+          <div className="min-h-screen flex flex-col bg-canvas text-ink">
             <a href="#main" className="skip-link">
               {isFilipino ? 'Lumaktaw sa nilalaman' : 'Skip to content'}
             </a>

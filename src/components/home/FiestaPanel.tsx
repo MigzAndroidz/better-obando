@@ -14,13 +14,13 @@ export default function FiestaPanel() {
     <Section labelledBy="fiesta-heading">
       <div className="grid items-center gap-8 lg:grid-cols-12 lg:gap-12">
         <div className="lg:col-span-5">
-          <p className="kicker inline-flex items-center gap-2 !text-fiesta">
+          <p className="kicker inline-flex items-center gap-2 !text-sun-ink">
             <CalendarDays className="h-4 w-4" aria-hidden />
             {t('home.fiesta.kicker')}
           </p>
           <h2
             id="fiesta-heading"
-            className="mt-2 font-display text-[2rem] font-semibold leading-tight tracking-tight text-ink sm:text-4xl"
+            className="mt-2 font-display text-[2rem] font-bold leading-tight tracking-tight text-ink sm:text-4xl"
           >
             {t('home.fiesta.title')}
           </h2>
@@ -31,13 +31,13 @@ export default function FiestaPanel() {
             {FIESTA_DAYS.map(day => (
               <li
                 key={day.saint}
-                className="flex items-center gap-3 rounded-2xl border border-net bg-foam px-3 py-2.5"
+                className="flex items-center gap-3 rounded-2xl border border-line bg-surface px-3 py-2.5"
               >
-                <span className="inline-flex h-11 w-14 shrink-0 flex-col items-center justify-center rounded-xl bg-fiesta text-white">
+                <span className="inline-flex h-11 w-14 shrink-0 flex-col items-center justify-center rounded-xl bg-sun text-ink">
                   <span className="text-[10px] font-semibold uppercase leading-none tracking-wider">
                     {pick(day.date).split(' ')[0]}
                   </span>
-                  <span className="font-display text-lg font-semibold leading-none">
+                  <span className="font-display text-lg font-bold leading-none">
                     {pick(day.date).split(' ')[1]}
                   </span>
                 </span>
@@ -57,7 +57,7 @@ export default function FiestaPanel() {
               <Compass className="h-4 w-4" aria-hidden />
               {t('home.fiesta.cta')}
             </Link>
-            <Link to="/discover" className="btn btn-foam">
+            <Link to="/discover" className="btn btn-outline">
               {t('home.fiesta.discover')}
             </Link>
           </div>

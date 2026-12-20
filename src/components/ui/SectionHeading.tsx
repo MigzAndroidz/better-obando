@@ -35,7 +35,7 @@ export default function SectionHeading({
         <p className="kicker">{kicker}</p>
         <Tag
           id={id}
-          className="mt-2 font-display text-2xl font-semibold leading-tight tracking-tight text-ink sm:text-[2rem]"
+          className="mt-2 font-display text-2xl font-bold leading-tight tracking-tight text-ink sm:text-[2rem]"
         >
           {title}
         </Tag>

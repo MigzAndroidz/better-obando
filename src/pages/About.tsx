@@ -28,15 +28,15 @@ export default function About() {
           <img
             src="/images/better-obando-logo.png"
             alt="Better Obando Emblem"
-            className="h-20 w-20 sm:h-24 sm:w-24 rounded-full shadow-md shrink-0 border border-net bg-[#032759]"
+            className="h-20 w-20 sm:h-24 sm:w-24 rounded-full shadow-md shrink-0 border border-line bg-royal-dark"
           />
           <div className="max-w-2xl">
-            <div className="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-shore text-link mb-3">
+            <div className="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-subtle text-link mb-3">
               Civic Technology Initiative
             </div>
             <Heading
               level={1}
-              className="text-3xl sm:text-4xl font-display font-semibold text-ink mb-3"
+              className="text-3xl sm:text-4xl font-display font-bold text-ink mb-3"
             >
               About Better Obando
             </Heading>
@@ -50,9 +50,9 @@ export default function About() {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
-          <Card className="border border-net bg-foam">
+          <Card className="border border-line bg-surface">
             <CardContent className="p-6">
-              <div className="p-2.5 rounded-xl bg-shore text-link w-fit mb-4">
+              <div className="p-2.5 rounded-xl bg-subtle text-link w-fit mb-4">
                 <Code2 className="h-6 w-6" />
               </div>
               <h3 className="font-bold text-ink text-lg mb-2">
@@ -66,7 +66,7 @@ export default function About() {
             </CardContent>
           </Card>
 
-          <Card className="border border-net bg-foam">
+          <Card className="border border-line bg-surface">
             <CardContent className="p-6">
               <div className="p-2.5 rounded-xl bg-accent-50 text-accent-700 w-fit mb-4">
                 <Users className="h-6 w-6" />
@@ -82,7 +82,7 @@ export default function About() {
             </CardContent>
           </Card>
 
-          <Card className="border border-net bg-foam">
+          <Card className="border border-line bg-surface">
             <CardContent className="p-6">
               <div className="p-2.5 rounded-xl bg-emerald-50 text-emerald-600 w-fit mb-4">
                 <ShieldCheck className="h-6 w-6" />
@@ -98,7 +98,7 @@ export default function About() {
             </CardContent>
           </Card>
 
-          <Card className="border border-net bg-foam">
+          <Card className="border border-line bg-surface">
             <CardContent className="p-6">
               <div className="p-2.5 rounded-xl bg-red-50 text-red-600 w-fit mb-4">
                 <Heart className="h-6 w-6" />
@@ -116,7 +116,7 @@ export default function About() {
         </div>
 
         {/* Public Disclaimer & Transparency */}
-        <div className="bg-shore rounded-2xl p-6 md:p-8 mb-12 text-ink text-sm leading-relaxed border border-net">
+        <div className="bg-subtle rounded-2xl p-6 md:p-8 mb-12 text-ink text-sm leading-relaxed border border-line">
           <h4 className="font-bold text-base text-ink mb-2">
             Public Notice & Disclaimer
           </h4>
@@ -142,12 +142,12 @@ export default function About() {
         </div>
 
         {/* Call to action */}
-        <div className="on-bay flex flex-col items-start justify-between gap-6 rounded-3xl bg-bay p-8 text-on-bay md:flex-row md:items-center">
+        <div className="on-royal flex flex-col items-start justify-between gap-6 rounded-3xl bg-royal p-8 text-on-royal md:flex-row md:items-center">
           <div>
-            <h3 className="mb-2 font-display text-2xl font-semibold">
+            <h3 className="mb-2 font-display text-2xl font-bold">
               Want to Help Build Better Obando?
             </h3>
-            <p className="max-w-xl text-base text-on-bay/80">
+            <p className="max-w-xl text-base text-on-royal/80">
               Whether you are a developer, designer, researcher, or resident of
               Obando, your contributions make local government information
               clearer and more accessible for everyone.

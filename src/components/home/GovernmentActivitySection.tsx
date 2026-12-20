@@ -48,8 +48,8 @@ export default function GovernmentActivitySection({
         title={title || t('governmentActivity.title')}
         subtitle={description || t('governmentActivity.description')}
         action={
-          <Link to="/government" className="btn btn-foam">
-            <Landmark className="h-4 w-4 text-lagoon" aria-hidden />
+          <Link to="/government" className="btn btn-outline">
+            <Landmark className="h-4 w-4 text-royal" aria-hidden />
             {t('home.government.cta', 'Officials & offices')}
           </Link>
         }
@@ -63,13 +63,13 @@ export default function GovernmentActivitySection({
             className="card card-lift group flex h-full flex-col p-5"
           >
             <div className="icon-tile mb-4">{getIcon(category.icon)}</div>
-            <h3 className="font-display text-lg font-semibold text-ink group-hover:text-link">
+            <h3 className="font-display text-lg font-bold text-ink group-hover:text-link">
               {category.category}
             </h3>
             <p className="mt-2 line-clamp-3 flex-grow text-sm leading-relaxed text-muted">
               {category.description}
             </p>
-            <span className="mt-4 inline-flex items-center justify-between border-t border-net pt-3 text-sm font-semibold text-link">
+            <span className="mt-4 inline-flex items-center justify-between border-t border-line pt-3 text-sm font-semibold text-link">
               {t('home.government.view', 'View offices')}
               <ArrowRight className="h-4 w-4" aria-hidden />
             </span>

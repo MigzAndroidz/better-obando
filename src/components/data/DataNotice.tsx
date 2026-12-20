@@ -23,7 +23,7 @@ export default function DataNotice({
   const date = formatWhen(updatedAt, i18n.language);
   let message = t('dataStatus.live', { date });
   let badge = t('dataStatus.badgeLive', 'Live');
-  let dot = 'bg-lagoon';
+  let dot = 'bg-royal';
   if (refreshing && status !== 'live') {
     message = t('dataStatus.refreshing');
     badge = t('dataStatus.badgeChecking', 'Checking');
@@ -47,7 +47,7 @@ export default function DataNotice({
       role="status"
     >
       <span
-        className="pill border border-net bg-foam text-ink"
+        className="pill border border-line bg-surface text-ink"
         data-live-badge={status}
       >
         <span className={cn('h-2 w-2 rounded-full', dot)} aria-hidden />

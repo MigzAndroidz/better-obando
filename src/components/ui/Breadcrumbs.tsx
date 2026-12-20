@@ -49,7 +49,7 @@ const Breadcrumbs: React.FC<BreadcrumbsProps> = ({ items, className = '' }) => {
         <React.Fragment key={index}>
           {index === 0 && <Home className="h-4 w-4 shrink-0" aria-hidden />}
           {index > 0 && (
-            <ChevronRight className="h-4 w-4 shrink-0 text-net" aria-hidden />
+            <ChevronRight className="h-4 w-4 shrink-0 text-line" aria-hidden />
           )}
           {item.href ? (
             <Link

@@ -58,7 +58,7 @@ function opinionClass(opinion: string): string {
     return 'chip-ok';
   }
   if (value.includes('adverse') || value.includes('disclaimer')) {
-    return 'bg-[#f8e4e6] text-[#6e222b]';
+    return 'bg-ink text-white';
   }
   return 'chip-wait';
 }
@@ -166,7 +166,7 @@ export default function Transparency() {
         />
       </Section>
 
-      <Section tone="foam" className="pt-8 sm:pt-10">
+      <Section tone="surface" className="pt-8 sm:pt-10">
         <div
           role="tablist"
           aria-label={t('transparency.tabsLabel')}
@@ -190,8 +190,8 @@ export default function Transparency() {
                 onKeyDown={onTabKey}
                 className={`inline-flex min-h-11 shrink-0 items-center gap-2 rounded-full border px-4 text-sm font-semibold ${
                   active
-                    ? 'border-lagoon bg-lagoon text-white'
-                    : 'border-net bg-sand text-ink hover:border-lagoon'
+                    ? 'border-royal bg-royal text-white'
+                    : 'border-line bg-canvas text-ink hover:border-royal'
                 }`}
               >
                 <Icon className="h-4 w-4" aria-hidden />
@@ -242,7 +242,7 @@ export default function Transparency() {
             </span>
             <span>
               <span className="kicker">{t('transparency.statsKicker')}</span>
-              <span className="mt-1 block font-display text-xl font-semibold text-ink">
+              <span className="mt-1 block font-display text-xl font-bold text-ink">
                 {t('transparency.statsTitle')}
               </span>
               <span className="mt-1 block text-sm text-muted">
@@ -254,7 +254,7 @@ export default function Transparency() {
             {t('transparency.statsCta')}
           </span>
         </Link>
-        <footer className="mt-10 border-t border-net pt-5 text-sm leading-relaxed text-muted">
+        <footer className="mt-10 border-t border-line pt-5 text-sm leading-relaxed text-muted">
           <p>{t('transparency.license')}</p>
           <p className="mt-2">
             {t('transparency.apiSources')}{' '}
@@ -294,7 +294,7 @@ function PanelHeading({
   return (
     <div className="mb-6 max-w-3xl">
       <p className="kicker">{kicker}</p>
-      <h2 className="mt-2 font-display text-2xl font-semibold leading-tight text-ink sm:text-[2rem]">
+      <h2 className="mt-2 font-display text-2xl font-bold leading-tight text-ink sm:text-[2rem]">
         {title}
       </h2>
       <p className="mt-2 text-base leading-relaxed text-muted">{subtitle}</p>
@@ -368,7 +368,7 @@ function AuditPanel({ audit }: { audit: AuditDossier }) {
             <dt className="text-xs font-semibold uppercase tracking-wider text-muted">
               {label}
             </dt>
-            <dd className="mt-1 font-display text-2xl font-semibold text-ink">
+            <dd className="mt-1 font-display text-2xl font-bold text-ink">
               {value}
             </dd>
             <dd className="text-xs text-muted">CY {latest?.fy ?? '—'}</dd>
@@ -390,7 +390,7 @@ function AuditPanel({ audit }: { audit: AuditDossier }) {
         <section className="card mt-6 p-4 sm:p-5" aria-labelledby="peer-title">
           <h3
             id="peer-title"
-            className="font-display text-lg font-semibold text-ink"
+            className="font-display text-lg font-bold text-ink"
           >
             {t('transparency.peer.title')}
           </h3>
@@ -416,7 +416,7 @@ function AuditPanel({ audit }: { audit: AuditDossier }) {
                 <div key={row.label}>
                   <p className="text-sm font-semibold text-ink">{row.label}</p>
                   {[
-                    [t('transparency.peer.obando'), row.value, 'bg-lagoon'],
+                    [t('transparency.peer.obando'), row.value, 'bg-royal'],
                     [t('transparency.peer.median'), row.median, 'bg-sun'],
                   ].map(([label, value, color]) => (
                     <div key={label as string} className="mt-2">
@@ -426,7 +426,7 @@ function AuditPanel({ audit }: { audit: AuditDossier }) {
                           {show(value as number | null)}
                         </span>
                       </div>
-                      <div className="mt-1 h-2.5 overflow-hidden rounded-full bg-shore">
+                      <div className="mt-1 h-2.5 overflow-hidden rounded-full bg-subtle">
                         <div
                           className={`h-full rounded-full ${color}`}
                           style={{
@@ -445,12 +445,12 @@ function AuditPanel({ audit }: { audit: AuditDossier }) {
 
       <div className="card mt-6 p-4 sm:p-5">
         <div className="mb-3 flex flex-wrap items-center justify-between gap-3">
-          <h3 className="font-display text-lg font-semibold text-ink">
+          <h3 className="font-display text-lg font-bold text-ink">
             {t('transparency.trend')}
           </h3>
           <button
             type="button"
-            className="btn btn-foam text-sm"
+            className="btn btn-outline text-sm"
             onClick={() => setAllYears(value => !value)}
             aria-pressed={allYears}
           >
@@ -479,7 +479,7 @@ function AuditPanel({ audit }: { audit: AuditDossier }) {
           <table className="w-full min-w-[36rem] text-left text-sm">
             <caption className="sr-only">{t('transparency.trend')}</caption>
             <thead>
-              <tr className="border-b border-net text-muted">
+              <tr className="border-b border-line text-muted">
                 <th scope="col" className="py-2 pr-3 font-semibold">
                   {t('transparency.year')}
                 </th>
@@ -496,7 +496,7 @@ function AuditPanel({ audit }: { audit: AuditDossier }) {
             </thead>
             <tbody>
               {chartRows.map(row => (
-                <tr key={row.fy} className="border-b border-net/80">
+                <tr key={row.fy} className="border-b border-line/80">
                   <th scope="row" className="py-2 pr-3 font-semibold text-ink">
                     {row.fy}
                   </th>
@@ -511,7 +511,7 @@ function AuditPanel({ audit }: { audit: AuditDossier }) {
       </div>
 
       <div className="mt-6">
-        <h3 className="font-display text-lg font-semibold text-ink">
+        <h3 className="font-display text-lg font-bold text-ink">
           {t('transparency.opinionsTitle')}
         </h3>
         {opinions.length === 0 ? (
@@ -528,8 +528,8 @@ function AuditPanel({ audit }: { audit: AuditDossier }) {
                   onClick={() => setOpinionYear(row.fy)}
                   className={`min-h-11 shrink-0 rounded-full px-3 text-sm font-semibold ${
                     activeOpinion?.fy === row.fy
-                      ? 'bg-lagoon text-white'
-                      : 'border border-net bg-sand text-ink'
+                      ? 'bg-royal text-white'
+                      : 'border border-line bg-canvas text-ink'
                   }`}
                   aria-pressed={activeOpinion?.fy === row.fy}
                 >
@@ -612,16 +612,16 @@ function BudgetPanel({ budget }: { budget: BudgetFile }) {
         })}
       </p>
       {budget.items.length === 0 ? (
-        <p className="mt-4 rounded-2xl border border-dashed border-net px-4 py-8 text-center text-sm text-muted">
+        <p className="mt-4 rounded-2xl border border-dashed border-line px-4 py-8 text-center text-sm text-muted">
           {t('transparency.noBudget')}
         </p>
       ) : (
-        <div className="mt-4 overflow-x-auto rounded-2xl border border-net bg-foam">
+        <div className="mt-4 overflow-x-auto rounded-2xl border border-line bg-surface">
           <table className="w-full min-w-[40rem] text-left text-sm">
             <caption className="sr-only">
               {t('transparency.budgetTitle')}
             </caption>
-            <thead className="bg-shore text-ink">
+            <thead className="bg-subtle text-ink">
               <tr>
                 <th scope="col" className="px-4 py-3 font-semibold">
                   {t('transparency.lineItem')}
@@ -636,7 +636,7 @@ function BudgetPanel({ budget }: { budget: BudgetFile }) {
             </thead>
             <tbody>
               {budget.items.map(item => (
-                <tr key={item.name} className="border-t border-net align-top">
+                <tr key={item.name} className="border-t border-line align-top">
                   <th scope="row" className="px-4 py-3 font-semibold text-ink">
                     {item.name}
                   </th>

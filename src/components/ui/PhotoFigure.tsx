@@ -15,7 +15,7 @@ export function PhotoCredit({
   const linkClass =
     tone === 'dark'
       ? 'underline decoration-white/40 underline-offset-2 hover:decoration-white'
-      : 'underline decoration-net underline-offset-2 hover:text-link hover:decoration-link';
+      : 'underline decoration-line underline-offset-2 hover:text-link hover:decoration-link';
   return (
     <span className={className}>
       {isFilipino ? 'Larawan: ' : 'Photo: '}
@@ -61,7 +61,7 @@ export default function PhotoFigure({
   const smallWidth = photo.height > photo.width ? 480 : 640;
   return (
     <figure className={cn('min-w-0', className)}>
-      <div className={cn('overflow-hidden rounded-2xl bg-shore', aspect)}>
+      <div className={cn('overflow-hidden rounded-2xl bg-subtle', aspect)}>
         <img
           src={photo.src}
           srcSet={`${photo.srcSmall} ${smallWidth}w, ${photo.src} ${photo.width}w`}

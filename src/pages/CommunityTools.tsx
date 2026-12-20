@@ -50,7 +50,7 @@ const TIDE_LEVELS: TideLevel[] = [
       en: 'Main national and municipal roads (J.P. Rizal St., the Paliwas corridor) stay dry and open to light vehicles.',
       fil: 'Tuyo at bukas sa magagaang sasakyan ang mga pangunahing kalsada (J.P. Rizal St., Paliwas corridor).',
     },
-    tone: 'border-l-lagoon',
+    tone: 'border-l-royal',
   },
   {
     level: {
@@ -77,7 +77,7 @@ const TIDE_LEVELS: TideLevel[] = [
       en: 'Widespread road flooding. Coastal barangays may need boats. Follow MDRRMO Obando bulletins.',
       fil: 'Malawakang baha sa kalsada. Maaaring kailanganin ng bangka sa mga barangay sa baybayin. Sundan ang abiso ng MDRRMO Obando.',
     },
-    tone: 'border-l-fiesta',
+    tone: 'border-l-crimson',
   },
 ];
 
@@ -237,7 +237,7 @@ export default function CommunityTools() {
         </PageHeader>
 
         <div
-          className="mb-8 flex overflow-x-auto border-b border-net"
+          className="mb-8 flex overflow-x-auto border-b border-line"
           role="tablist"
           aria-label={t('tools.tabs')}
         >
@@ -258,7 +258,7 @@ export default function CommunityTools() {
                 className={cn(
                   'flex min-h-12 items-center gap-2 whitespace-nowrap border-b-2 px-4 text-sm font-semibold',
                   selected
-                    ? 'border-lagoon text-link'
+                    ? 'border-royal text-link'
                     : 'border-transparent text-muted hover:text-ink'
                 )}
               >
@@ -279,7 +279,7 @@ export default function CommunityTools() {
             <TideWeatherWidget />
             <div className="card flex items-start gap-3 border-l-4 border-l-sun p-5 sm:p-6">
               <AlertTriangle
-                className="mt-0.5 h-6 w-6 shrink-0 text-sun"
+                className="mt-0.5 h-6 w-6 shrink-0 text-sun-ink"
                 aria-hidden
               />
               <div>
@@ -432,13 +432,13 @@ export default function CommunityTools() {
           >
             <div className="card grid gap-6 overflow-hidden p-5 sm:p-6 lg:grid-cols-5 lg:items-center">
               <div className="lg:col-span-3">
-                <p className="kicker !text-fiesta">
+                <p className="kicker !text-sun-ink">
                   {pick({
                     en: 'Every May 17, 18, and 19',
                     fil: 'Tuwing Mayo 17, 18, at 19',
                   })}
                 </p>
-                <h2 className="mt-1 font-display text-2xl font-semibold text-ink sm:text-3xl">
+                <h2 className="mt-1 font-display text-2xl font-bold text-ink sm:text-3xl">
                   {pick({
                     en: 'The Obando fertility dance',
                     fil: 'Ang Sayaw sa Obando',
@@ -475,10 +475,10 @@ export default function CommunityTools() {
                       sizes="(min-width: 768px) 360px, 92vw"
                     />
                     <div className="flex flex-1 flex-col p-5 pt-3">
-                      <p className="pill w-fit bg-fiesta text-white">
+                      <p className="pill w-fit bg-sun text-ink">
                         {pick(day.date)}
                       </p>
-                      <h3 className="mt-3 font-display text-lg font-semibold text-ink">
+                      <h3 className="mt-3 font-display text-lg font-bold text-ink">
                         {day.saint}
                       </h3>
                       <p className="text-sm font-semibold text-link">
@@ -525,15 +525,15 @@ export default function CommunityTools() {
           </div>
         )}
 
-        <div className="on-bay mt-12 flex flex-col items-start justify-between gap-6 rounded-3xl bg-bay p-6 text-on-bay sm:p-8 md:flex-row md:items-center">
+        <div className="on-royal mt-12 flex flex-col items-start justify-between gap-6 rounded-3xl bg-royal p-6 text-on-royal sm:p-8 md:flex-row md:items-center">
           <div>
-            <h3 className="mb-1 font-display text-xl font-semibold">
+            <h3 className="mb-1 font-display text-xl font-bold">
               {pick({
                 en: 'Have an idea for a new Obando tool?',
                 fil: 'May ideya para sa bagong kasangkapan?',
               })}
             </h3>
-            <p className="max-w-xl text-sm text-on-bay/80 sm:text-base">
+            <p className="max-w-xl text-sm text-on-royal/80 sm:text-base">
               {pick({
                 en: 'Better Obando is built by volunteers. Share public data, correct a hotline, or help build a feature.',
                 fil: 'Gawa ng mga boluntaryo ang Better Obando. Magbahagi ng pampublikong datos, itama ang hotline, o tumulong gumawa ng feature.',
@@ -568,12 +568,12 @@ function HotlineList({
   const { pick } = useBilingual();
   return (
     <div
-      className={cn('card p-5 sm:p-6', alert && 'border-t-4 border-t-fiesta')}
+      className={cn('card p-5 sm:p-6', alert && 'border-t-4 border-t-crimson')}
     >
       <h3
         className={cn(
           'mb-4 flex items-center gap-2 font-semibold',
-          alert ? 'text-fiesta' : 'text-link'
+          alert ? 'text-crimson' : 'text-link'
         )}
       >
         <Phone className="h-5 w-5" aria-hidden />
@@ -583,7 +583,7 @@ function HotlineList({
         {items.map(item => (
           <li
             key={item.tel}
-            className="rounded-xl border border-net bg-shore/60 px-3 py-2.5"
+            className="rounded-xl border border-line bg-subtle/60 px-3 py-2.5"
           >
             <div className="flex items-center justify-between gap-3">
               <span className="text-sm font-semibold text-ink">

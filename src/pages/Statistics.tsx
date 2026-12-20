@@ -218,7 +218,7 @@ export default function Statistics() {
         />
       </Section>
 
-      <Section tone="foam" labelledBy="glance-title">
+      <Section tone="surface" labelledBy="glance-title">
         <SectionHeading
           id="glance-title"
           kicker={t('stats.glance.kicker')}
@@ -235,7 +235,7 @@ export default function Statistics() {
                 <dt className="text-xs font-semibold uppercase tracking-wider text-muted">
                   {label}
                 </dt>
-                <dd className="mt-1 font-display text-3xl font-semibold tabular-nums text-ink">
+                <dd className="mt-1 font-display text-3xl font-bold tabular-nums text-ink">
                   {value}
                 </dd>
                 <dd className="mt-1 text-sm leading-snug text-muted">{note}</dd>
@@ -260,13 +260,13 @@ export default function Statistics() {
                   key={row.year}
                   className="flex h-full flex-1 flex-col items-center justify-end gap-2"
                 >
-                  <span className="font-display text-lg font-semibold tabular-nums text-ink">
+                  <span className="font-display text-lg font-bold tabular-nums text-ink">
                     {fmt(row.value)}
                   </span>
                   <span
                     className={cn(
                       'w-full max-w-28 rounded-t-xl',
-                      row.year === 2024 ? 'bg-lagoon' : 'bg-lagoon/45'
+                      row.year === 2024 ? 'bg-royal' : 'bg-royal/45'
                     )}
                     style={{
                       height: `${Math.max(6, ((row.value ?? 0) / maxTrend) * 100)}%`,
@@ -297,7 +297,7 @@ export default function Statistics() {
             ].map(row => (
               <div key={row.label} className="card p-5">
                 <p className="kicker">{row.label}</p>
-                <p className="mt-1 font-display text-3xl font-semibold tabular-nums text-ink">
+                <p className="mt-1 font-display text-3xl font-bold tabular-nums text-ink">
                   {pct(row.town, 2)}
                 </p>
                 <p className="mt-1 text-sm text-muted">
@@ -312,7 +312,7 @@ export default function Statistics() {
         </div>
       </Section>
 
-      <Section tone="foam" labelledBy="barangay-stats-title">
+      <Section tone="surface" labelledBy="barangay-stats-title">
         <SectionHeading
           id="barangay-stats-title"
           kicker={t('stats.barangays.kicker')}
@@ -337,10 +337,10 @@ export default function Statistics() {
             </div>
           }
         />
-        <div className="overflow-x-auto rounded-2xl border border-net bg-foam">
+        <div className="overflow-x-auto rounded-2xl border border-line bg-surface">
           <table className="w-full min-w-[44rem] text-left text-sm">
             <caption className="sr-only">{t('stats.barangays.title')}</caption>
-            <thead className="bg-shore/70 text-xs uppercase tracking-wider text-muted">
+            <thead className="bg-subtle/70 text-xs uppercase tracking-wider text-muted">
               <tr>
                 <th scope="col" className="px-4 py-3">
                   {t('stats.barangays.name')}
@@ -359,9 +359,9 @@ export default function Statistics() {
                 </th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-net">
+            <tbody className="divide-y divide-line">
               {barangayRows.map(row => (
-                <tr key={row.code} className="hover:bg-sand">
+                <tr key={row.code} className="hover:bg-canvas">
                   <th scope="row" className="px-4 py-3 font-semibold">
                     {row.slug ? (
                       <Link
@@ -376,9 +376,9 @@ export default function Statistics() {
                   </th>
                   <td className="px-4 py-3">
                     <div className="flex items-center gap-3">
-                      <span className="h-2.5 flex-1 overflow-hidden rounded-full bg-shore">
+                      <span className="h-2.5 flex-1 overflow-hidden rounded-full bg-subtle">
                         <span
-                          className="block h-full rounded-full bg-lagoon"
+                          className="block h-full rounded-full bg-royal"
                           style={{
                             width: `${((row.total ?? 0) / maxBarangay) * 100}%`,
                           }}
@@ -400,7 +400,7 @@ export default function Statistics() {
                   <td
                     className={cn(
                       'px-4 py-3 text-right font-semibold tabular-nums',
-                      (row.change ?? 0) < 0 ? 'text-fiesta' : 'text-lagoon'
+                      (row.change ?? 0) < 0 ? 'text-sun-ink' : 'text-royal'
                     )}
                   >
                     {pct(row.change)}
@@ -432,7 +432,7 @@ export default function Statistics() {
             </h3>
             <div className="mt-4 flex h-4 overflow-hidden rounded-full">
               <span
-                className="bg-lagoon"
+                className="bg-royal"
                 style={{ width: `${(people.male / people.total) * 100}%` }}
               />
               <span
@@ -444,12 +444,12 @@ export default function Statistics() {
               <div>
                 <dt className="flex items-center gap-2 text-muted">
                   <span
-                    className="h-2.5 w-2.5 rounded-full bg-lagoon"
+                    className="h-2.5 w-2.5 rounded-full bg-royal"
                     aria-hidden
                   />
                   {t('stats.age.male')}
                 </dt>
-                <dd className="font-display text-xl font-semibold text-ink">
+                <dd className="font-display text-xl font-bold text-ink">
                   {fmt(people.male)}
                 </dd>
               </div>
@@ -461,7 +461,7 @@ export default function Statistics() {
                   />
                   {t('stats.age.female')}
                 </dt>
-                <dd className="font-display text-xl font-semibold text-ink">
+                <dd className="font-display text-xl font-bold text-ink">
                   {fmt(people.female)}
                 </dd>
               </div>
@@ -481,9 +481,9 @@ export default function Statistics() {
                       {fmt((group.value / people.total) * 100, 1)}%
                     </span>
                   </div>
-                  <div className="mt-1 h-2.5 overflow-hidden rounded-full bg-shore">
+                  <div className="mt-1 h-2.5 overflow-hidden rounded-full bg-subtle">
                     <div
-                      className="h-full rounded-full bg-lagoon"
+                      className="h-full rounded-full bg-royal"
                       style={{
                         width: `${(group.value / people.total) * 100}%`,
                       }}
@@ -496,14 +496,14 @@ export default function Statistics() {
         </div>
       </Section>
 
-      <Section tone="foam" labelledBy="finance-title">
+      <Section tone="surface" labelledBy="finance-title">
         <SectionHeading
           id="finance-title"
           kicker={t('stats.finance.kicker')}
           title={t('stats.finance.title')}
           subtitle={t('stats.finance.subtitle', { year: latest?.fy ?? '' })}
           action={
-            <Link to="/transparency?tab=audits" className="btn btn-foam">
+            <Link to="/transparency?tab=audits" className="btn btn-outline">
               {t('stats.finance.cta')}
               <ArrowRight className="h-4 w-4" aria-hidden />
             </Link>
@@ -528,7 +528,7 @@ export default function Statistics() {
               <dt className="text-xs font-semibold uppercase tracking-wider text-muted">
                 {label}
               </dt>
-              <dd className="mt-1 font-display text-2xl font-semibold tabular-nums text-ink">
+              <dd className="mt-1 font-display text-2xl font-bold tabular-nums text-ink">
                 {value}
               </dd>
             </div>

@@ -190,19 +190,19 @@ export default function Document({
         <div className="mt-6 flex flex-wrap gap-3">
           <Link
             to="/services"
-            className="px-4 py-2 bg-lagoon hover:bg-lagoon-deep text-white rounded-lg text-xs font-bold transition-colors"
+            className="px-4 py-2 bg-royal hover:bg-royal-dark text-white rounded-lg text-xs font-bold transition-colors"
           >
             {pick(COPY.browseServices)}
           </Link>
           <Link
             to="/forms"
-            className="px-4 py-2 bg-shore hover:bg-gray-200 text-ink rounded-lg text-xs font-semibold transition-colors"
+            className="px-4 py-2 bg-subtle hover:bg-gray-200 text-ink rounded-lg text-xs font-semibold transition-colors"
           >
             {pick(COPY.forms)}
           </Link>
           <Link
             to="/"
-            className="px-4 py-2 border border-net rounded-lg text-xs font-medium text-muted hover:bg-shore transition-colors"
+            className="px-4 py-2 border border-line rounded-lg text-xs font-medium text-muted hover:bg-subtle transition-colors"
           >
             {pick(COPY.backHome)}
           </Link>
@@ -224,7 +224,7 @@ export default function Document({
           {nestedIndex.title && (
             <Heading
               level={1}
-              className="text-2xl sm:text-3xl font-display font-semibold text-ink mb-2"
+              className="text-2xl sm:text-3xl font-display font-bold text-ink mb-2"
             >
               {nestedIndex.title}
             </Heading>
@@ -240,7 +240,7 @@ export default function Document({
                 <Card
                   hoverable
                   key={page.slug ?? i}
-                  className="h-full border border-net bg-foam"
+                  className="h-full border border-line bg-surface"
                 >
                   <CardContent className="p-6">
                     <h3 className="text-base font-bold text-ink mb-2">
@@ -269,7 +269,7 @@ export default function Document({
                 <Card
                   hoverable
                   key={page.slug ?? i}
-                  className="border border-net bg-foam"
+                  className="border border-line bg-surface"
                 >
                   <CardContent className="p-6">
                     <h3 className="text-base font-bold text-ink mb-2">
@@ -323,7 +323,7 @@ export default function Document({
 
           <button
             onClick={() => window.print()}
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-net bg-foam text-muted hover:bg-shore text-xs font-semibold shadow-sm transition-colors print:hidden"
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-line bg-surface text-muted hover:bg-subtle text-xs font-semibold shadow-sm transition-colors print:hidden"
           >
             <Printer className="h-3.5 w-3.5 text-link" />
             {pick(COPY.print)}
@@ -333,7 +333,7 @@ export default function Document({
         {isFilipino && (
           <p
             lang="fil"
-            className="mb-6 rounded-xl border border-net bg-shore/70 px-4 py-3 text-sm text-muted print:hidden"
+            className="mb-6 rounded-xl border border-line bg-subtle/70 px-4 py-3 text-sm text-muted print:hidden"
           >
             {ENGLISH_ONLY_NOTE}
           </p>
@@ -341,7 +341,7 @@ export default function Document({
 
         {serviceMetadata && <ServiceSummaryCard metadata={serviceMetadata} />}
 
-        <Card className="border border-net bg-foam shadow-sm markdown-content">
+        <Card className="border border-line bg-surface shadow-sm markdown-content">
           <CardHeader className="p-5 sm:p-8 lg:px-10">
             <MarkdownBody
               content={markdownContent.content}

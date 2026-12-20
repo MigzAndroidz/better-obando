@@ -65,24 +65,24 @@ export default function Discover() {
           <CalendarDays className="h-4 w-4" aria-hidden />
           {t('discover.ctaFiesta')}
         </a>
-        <a href="#landmarks" className="btn btn-foam">
-          <MapPin className="h-4 w-4 text-lagoon" aria-hidden />
+        <a href="#landmarks" className="btn btn-outline">
+          <MapPin className="h-4 w-4 text-royal" aria-hidden />
           {t('discover.ctaLandmarks')}
         </a>
       </PhotoHero>
 
       <nav
         aria-label={t('discover.jump.label')}
-        className="border-b border-net/70 bg-sand"
+        className="border-b border-line/70 bg-canvas"
       >
         <ul className="mx-auto flex max-w-6xl gap-2 overflow-x-auto px-4 py-3 sm:px-6">
           {jumps.map(({ href, label, icon: Icon }) => (
             <li key={href} className="shrink-0">
               <a
                 href={href}
-                className="inline-flex min-h-10 items-center gap-1.5 rounded-full border border-net bg-foam px-3.5 text-sm font-semibold text-ink hover:border-lagoon hover:text-link"
+                className="inline-flex min-h-10 items-center gap-1.5 rounded-full border border-line bg-surface px-3.5 text-sm font-semibold text-ink hover:border-royal hover:text-link"
               >
-                <Icon className="h-4 w-4 text-lagoon" aria-hidden />
+                <Icon className="h-4 w-4 text-royal" aria-hidden />
                 {label}
               </a>
             </li>
@@ -113,13 +113,13 @@ export default function Discover() {
                 />
                 <div className="flex flex-1 flex-col p-4 pt-3">
                   <p className="kicker !text-[0.68rem]">{pick(place.place)}</p>
-                  <h3 className="mt-1 font-display text-lg font-semibold leading-snug text-ink">
+                  <h3 className="mt-1 font-display text-lg font-bold leading-snug text-ink">
                     {pick(place.name)}
                   </h3>
                   <p className="mt-2 flex-1 text-sm leading-relaxed text-muted">
                     {pick(place.body)}
                   </p>
-                  <div className="mt-4 flex flex-wrap gap-x-4 gap-y-2 border-t border-net pt-3 text-sm font-semibold">
+                  <div className="mt-4 flex flex-wrap gap-x-4 gap-y-2 border-t border-line pt-3 text-sm font-semibold">
                     <a
                       href={mapsSearchUrl(place.mapsQuery)}
                       target="_blank"
@@ -148,7 +148,7 @@ export default function Discover() {
 
       <Section
         id="fiesta"
-        tone="foam"
+        tone="surface"
         labelledBy="fiesta-title"
         className="scroll-mt-28"
       >
@@ -169,14 +169,14 @@ export default function Discover() {
                 />
                 <div className="flex flex-1 flex-col p-5 pt-3">
                   <div className="flex items-center gap-2">
-                    <span className="pill bg-fiesta text-white">
+                    <span className="pill bg-sun text-ink">
                       {t('discover.fiesta.day', { day: day.day })}
                     </span>
-                    <span className="font-display text-lg font-semibold text-ink">
+                    <span className="font-display text-lg font-bold text-ink">
                       {pick(day.date)}
                     </span>
                   </div>
-                  <h3 className="mt-3 font-display text-xl font-semibold text-ink">
+                  <h3 className="mt-3 font-display text-xl font-bold text-ink">
                     {day.saint}
                   </h3>
                   <p className="text-sm font-semibold text-link">
@@ -193,7 +193,7 @@ export default function Discover() {
 
         <div className="mt-8 grid items-start gap-6 lg:grid-cols-5">
           <div className="card p-5 sm:p-6 lg:col-span-3">
-            <h3 className="font-display text-xl font-semibold text-ink">
+            <h3 className="font-display text-xl font-bold text-ink">
               {t('discover.fiesta.tipsTitle')}
             </h3>
             <ul className="mt-4 space-y-3">
@@ -210,7 +210,7 @@ export default function Discover() {
                 </li>
               ))}
             </ul>
-            <p className="mt-5 rounded-xl bg-sand p-3 text-sm text-muted">
+            <p className="mt-5 rounded-xl bg-canvas p-3 text-sm text-muted">
               {t('discover.fiesta.schedule')}
             </p>
           </div>
@@ -234,7 +234,7 @@ export default function Discover() {
           {COASTAL_FACTS.map(fact => (
             <div key={fact.label.en} className="card p-4">
               <dt className="sr-only">{pick(fact.label)}</dt>
-              <dd className="font-display text-3xl font-semibold text-lagoon">
+              <dd className="font-display text-3xl font-bold text-royal">
                 {fact.value}
               </dd>
               <dd className="mt-1 text-sm leading-snug text-muted">
@@ -250,8 +250,8 @@ export default function Discover() {
           <aside className="space-y-6 lg:col-span-5">
             <div className="card p-5">
               <div className="flex items-center gap-2">
-                <LandmarkIcon className="h-5 w-5 text-lagoon" aria-hidden />
-                <h3 className="font-display text-lg font-semibold text-ink">
+                <LandmarkIcon className="h-5 w-5 text-royal" aria-hidden />
+                <h3 className="font-display text-lg font-bold text-ink">
                   {t('discover.history.coastalTitle')}
                 </h3>
               </div>
@@ -311,7 +311,7 @@ export default function Discover() {
 
       <Section
         id="gallery"
-        tone="foam"
+        tone="surface"
         labelledBy="gallery-title"
         className="scroll-mt-28"
       >
