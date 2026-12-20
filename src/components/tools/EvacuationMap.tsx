@@ -1,5 +1,5 @@
 import { lazy, Suspense, useMemo, useState } from 'react';
-import { Link } from 'react-router';
+import { Link, useSearchParams } from 'react-router';
 import { useTranslation } from 'react-i18next';
 import { OBANDO_BARANGAYS } from '../../data/barangays';
 import { placeCheckUrl } from '../../lib/censusApi';
@@ -9,8 +9,12 @@ const CivicMap = lazy(() => import('../maps/CivicMap'));
 
 export default function EvacuationMap() {
   const { t, i18n } = useTranslation('common');
+  const [params] = useSearchParams();
+  const requested = params.get('barangay');
   const [selectedId, setSelectedId] = useState<string | null>(
-    OBANDO_BARANGAYS[0]?.slug ?? null
+    OBANDO_BARANGAYS.find(barangay => barangay.slug === requested)?.slug ??
+      OBANDO_BARANGAYS[0]?.slug ??
+      null
   );
   const markers = useMemo<MapMarker[]>(
     () =>
@@ -34,7 +38,7 @@ export default function EvacuationMap() {
       </p>
       <Suspense
         fallback={
-          <div className="flex h-80 items-center justify-center rounded-2xl border border-net bg-foam text-sm text-muted">
+          <div className="flex h-80 items-center justify-center rounded-2xl border border-line bg-surface text-sm text-muted">
             {t('hazard.loading')}
           </div>
         }
@@ -47,7 +51,7 @@ export default function EvacuationMap() {
         />
       </Suspense>
       <div className="grid gap-4 lg:grid-cols-[1fr_18rem]">
-        <ul className="divide-y divide-net overflow-hidden rounded-2xl border border-net bg-foam">
+        <ul className="divide-y divide-line overflow-hidden rounded-2xl border border-line bg-surface">
           {OBANDO_BARANGAYS.map(barangay => {
             const selectedRow = barangay.slug === selected?.slug;
             return (
@@ -56,7 +60,7 @@ export default function EvacuationMap() {
                   type="button"
                   onClick={() => setSelectedId(barangay.slug)}
                   className={`flex w-full items-start justify-between gap-3 px-4 py-3 text-left ${
-                    selectedRow ? 'bg-shore' : 'hover:bg-shore/70'
+                    selectedRow ? 'bg-subtle' : 'hover:bg-subtle/70'
                   }`}
                   aria-current={selectedRow ? 'true' : undefined}
                 >
@@ -79,8 +83,8 @@ export default function EvacuationMap() {
           })}
         </ul>
         {selected && (
-          <aside className="rounded-2xl border border-net bg-foam p-4">
-            <h3 className="font-display text-xl font-semibold text-ink">
+          <aside className="rounded-2xl border border-line bg-surface p-4">
+            <h3 className="font-display text-xl font-bold text-ink">
               {selected.name}
             </h3>
             <p className="mt-2 text-sm text-muted">
@@ -106,7 +110,7 @@ export default function EvacuationMap() {
                 href={placeCheckUrl(i18n.language)}
                 target="_blank"
                 rel="noreferrer"
-                className="btn btn-foam text-sm"
+                className="btn btn-outline text-sm"
               >
                 {t('hazard.placeCheck')}
                 <span className="sr-only"> {t('a11y.newTab')}</span>
