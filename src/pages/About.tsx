@@ -28,7 +28,7 @@ export default function About() {
           <img
             src="/images/better-obando-logo.png"
             alt="Better Obando Emblem"
-            className="h-20 w-20 sm:h-24 sm:w-24 rounded-full shadow-md shrink-0 border border-line bg-royal-dark"
+            className="h-20 w-20 sm:h-24 sm:w-24 rounded-full shadow-md shrink-0 border border-line"
           />
           <div className="max-w-2xl">
             <div className="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-subtle text-link mb-3">
