@@ -16,7 +16,7 @@ The market gives local entrepreneurs affordable space to do business, and the ce
 
 The Obando Public Market leases stalls in its dry, wet, and food sections.
 
-### What you'll need
+### What You'll Need
 
 - Filipino citizenship and residence in Obando (Barangay Certificate and Voter's Certificate).
 - Market Stall Lease Application Form submitted to the **Market Master's Office**.
@@ -39,7 +39,7 @@ The **Obando Municipal Cemetery** provides burial niches, apartment-type tombs, 
 - **Exhumation and Bone Transfer Permits:** Authorization to exhume remains after the mandatory 5-year burial period for cremation, transfer to ossuary niches, or family mausoleums.
 - **Cemetery Maintenance and Security:** Oversight of public pathways, perimeter fencing, and lighting.
 
-### Requirements for a burial permit and niche lease
+### Requirements for a Burial Permit and Niche Lease
 
 1. Certified True Copy of the **Death Certificate** registered and stamped by the Obando Local Civil Registry.
 2. **Barangay Certification of Residency** of the deceased (and claimant).

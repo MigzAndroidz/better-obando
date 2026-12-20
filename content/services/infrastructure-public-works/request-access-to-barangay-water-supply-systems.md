@@ -16,7 +16,7 @@ The **Municipal Health Office (RHU Sanitation Division)** and the **Municipal En
 
 Residents in mainland Obando barangays (Paliwas, Panghulo, Catanghalan, Paco, Lawa, San Pascual, Tawiran, Hulo, Pag-asa) can apply for their own household water connection.
 
-### What to bring
+### What to Bring
 
 - [ ] Duly accomplished **Maynilad Water Service Application Form**.
 - [ ] Proof of Ownership or Right of Occupancy:
@@ -26,7 +26,7 @@ Residents in mainland Obando barangays (Paliwas, Panghulo, Catanghalan, Paco, La
 - [ ] **Excavation Permit** issued by the Obando Municipal Engineering Office (if installation requires cutting concrete road pavement or sidewalk).
 - [ ] Two (2) valid government-issued IDs of the applicant.
 
-### How to apply
+### How to Apply
 
 :::steps
 

@@ -31,7 +31,7 @@ If you were seen at the Obando RHU, or you have a prescription from an accredite
 - **Medicines for children:** Paracetamol syrup, oral rehydration salts (ORS), zinc supplements, and multivitamins.
 - **Cough and cold medicines:** Salbutamol nebulizing solution, Cetirizine, and Ambroxol.
 
-### How to claim your medicines
+### How to Claim Your Medicines
 
 1. Finish your consultation with the Municipal Health Officer or the attending doctor.
 2. Hand your written prescription to the **RHU Pharmacy Window**.

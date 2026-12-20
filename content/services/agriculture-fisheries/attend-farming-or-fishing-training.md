@@ -14,19 +14,19 @@ The courses teach Obando's fisherfolk, fishpond workers, women's cooperatives, a
 
 ## Training Programs Offered
 
-### Modern aquaculture and fishpond management
+### Modern Aquaculture and Fishpond Management
 
 - **Bangus and Tilapia Culture Techniques:** Optimal stocking densities, feed conversion ratio (FCR) improvement, and natural feeding practices (lablab, plankton propagation).
 - **Water Quality Monitoring & Disease Prevention:** Testing salinity, dissolved oxygen (DO), pH, and ammonia levels; preventing mass fish kills during seasonal hot-cold water inversions and sudden torrential rain downpours.
 - **Polyculture and High-Value Species:** Integrating mud crab (alimango) fattening and giant tiger prawn (sugpo) polyculture in traditional bangus ponds.
 
-### Fish processing and value-added products
+### Fish Processing and Value-Added Products
 
 - **Smoked Fish (Tinapa) & Dried Fish Processing:** Good Manufacturing Practices (GMP), food safety, brine curing, and modern hygienic smokehouse operation.
 - **Fish Deboning and Bangus Processing:** Value-added deboning of fresh bangus, marinated daing na bangus, and bangus belly fillets for institutional buyers.
 - **Bottled Sardines & Seafood Condiments:** Canning and bottling techniques for gourmet fish delicacies and fermented shrimp paste (alamang/bagoong).
 
-### Urban farming and hydroponics
+### Urban Farming and Hydroponics
 
 - Backyard container gardening and vertical farming for flood-prone spaces.
 - Organic composting from fish offal and kitchen waste.

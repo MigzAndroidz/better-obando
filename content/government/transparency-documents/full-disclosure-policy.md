@@ -16,13 +16,13 @@ The policy promotes good financial housekeeping and fights corruption. It makes 
 
 These documents are posted every quarter and every year on the **Full Disclosure Policy board** at the Obando Municipal Hall, and sent to the DILG for online posting (see **Where to Find FDP Reports Online** below).
 
-### Annual financial documents
+### Annual Financial Documents
 
 - **Annual Budget Report:** A summary of the approved General Fund and Special Education Fund (SEF) budget enacted by the Sangguniang Bayan.
 - **Annual Statement of Receipts and Expenditures (SRE):** A certified report of revenue, showing local tax collections, business fees, and the municipality's share of national allotments.
 - **Annual Procurement Plan (APP):** An itemized schedule of the goods, civil works, and consulting services the Bids and Awards Committee (BAC) plans to put up for competitive bidding.
 
-### Quarterly financial reports
+### Quarterly Financial Reports
 
 - **Quarterly Statement of Cash Flows:** Money coming into and going out of all municipal bank accounts.
 - **Special Education Fund (SEF) Utilization Report:** A quarterly breakdown of spending on public elementary and high schools, teachers' allowances, and classroom repairs.
@@ -30,7 +30,7 @@ These documents are posted every quarter and every year on the **Full Disclosure
 - **20% Component Development Fund Utilization:** Capital spending on infrastructure, flood control dikes, and social development.
 - **Local Disaster Risk Reduction and Management Fund (LDRRMF) Report:** Spending on rescue equipment, pre-positioned relief food packs, and flood mitigation.
 
-### Procurement disclosures
+### Procurement Disclosures
 
 - **Bid results for civil works, goods, and services:** Winning contractors, bid prices, and awarded contracts.
 - **Abstract of Bids as Calculated:** The full side-by-side evaluation of supplier bids by the Obando Bids and Awards Committee (BAC).

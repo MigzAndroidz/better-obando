@@ -1,6 +1,6 @@
 # Disaster Relief Goods and Emergency Cash Assistance in Obando
 
-> Procedures for food pack distribution, temporary shelter assistance, and emergency relief during high tides, typhoons, and calamities in Obando, Bulacan.
+> How food packs, temporary shelter assistance, and emergency relief are given out during high tides, typhoons, and other calamities in Obando, Bulacan.
 
 ---
 

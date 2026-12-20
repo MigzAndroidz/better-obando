@@ -4,16 +4,16 @@
 pages:
   - name: 'Ask for free seeds, seedlings, fertilizers, or fingerlings'
     slug: 'ask-for-free-seeds-seedlings-fertilizers-or-fingerlings'
-    description: 'How to request free agricultural inputs like seeds, seedlings, fertilizers, and fingerlings from your local government.'
+    description: 'Get fingerlings, vegetable seeds, and other farm inputs from the Municipal Agriculture Office.'
     
   - name: 'Get veterinary services for livestock'
     slug: 'get-veterinary-services-for-livestock'
-    description: 'Access veterinary services for your livestock and farm animals from local government veterinarians.'
+    description: 'Free anti-rabies shots for dogs and cats, plus care for livestock and backyard poultry.'
     
   - name: 'Attend farming or fishing training'
     slug: 'attend-farming-or-fishing-training'
-    description: 'Join training programs for farming and fishing techniques offered by your local government.'
+    description: 'Free MAO training on fishpond management, fish processing, and home food production.'
     
   - name: 'Borrow farm tools or equipment from the LGU'
     slug: 'borrow-farm-tools-or-equipment-from-the-lgu'
-    description: 'How to borrow farm tools and equipment from your local government unit.'
+    description: 'Borrow water quality meters, pumps, sprayers, and post-harvest tools from the MAO.'
