@@ -1,5 +1,9 @@
 import React from 'react';
-import type { ServiceMetadata } from '../../types/serviceMetadata';
+import type {
+  ServiceMetadata,
+  VerificationStatus,
+} from '../../types/serviceMetadata';
+import { useBilingual, type Bi } from '../../lib/bilingual';
 import {
   Building2,
   Clock,
@@ -13,6 +17,47 @@ import {
   FileCheck,
 } from 'lucide-react';
 
+const COPY = {
+  kicker: {
+    en: "Citizen's Charter summary",
+    fil: "Buod mula sa Citizen's Charter",
+  },
+  fallbackTitle: { en: 'Service summary', fil: 'Buod ng serbisyo' },
+  section: { en: 'Section', fil: 'Seksiyon' },
+  office: { en: 'Office in charge', fil: 'Opisinang namamahala' },
+  time: { en: 'Processing time', fil: 'Tagal ng proseso' },
+  fee: { en: 'Fee', fil: 'Bayad' },
+  receipt: {
+    en: 'Pay at the Treasury and keep your official receipt (OR).',
+    fil: 'Magbayad sa Treasury at itago ang official receipt (OR).',
+  },
+  legal: { en: 'Legal basis', fil: 'Batayang legal' },
+  source: { en: 'Official source', fil: 'Opisyal na sanggunian' },
+  checked: {
+    en: 'Last checked against municipal records:',
+    fil: 'Huling sinuri sa mga rekord ng munisipyo:',
+  },
+  law: {
+    en: 'Covered by Republic Act No. 11032 (Ease of Doing Business Act)',
+    fil: 'Saklaw ng Republic Act No. 11032 (Ease of Doing Business Act)',
+  },
+};
+
+const STATUS: Record<VerificationStatus, Bi> = {
+  VERIFIED: { en: 'Verified', fil: 'Beripikado' },
+  'NEEDS CONFIRMATION': {
+    en: 'Needs confirmation',
+    fil: 'Kailangang kumpirmahin',
+  },
+  OUTDATED: { en: 'May be outdated', fil: 'Maaaring luma na' },
+  'BROKEN SOURCE': { en: 'Source unavailable', fil: 'Hindi maabot ang source' },
+  'CONFLICTING SOURCES': {
+    en: 'Sources disagree',
+    fil: 'Magkakaiba ang mga source',
+  },
+  'NOT YET VERIFIED': { en: 'Not yet verified', fil: 'Hindi pa beripikado' },
+};
+
 interface ServiceSummaryCardProps {
   metadata: ServiceMetadata;
 }
@@ -20,7 +65,9 @@ interface ServiceSummaryCardProps {
 export const ServiceSummaryCard: React.FC<ServiceSummaryCardProps> = ({
   metadata,
 }) => {
+  const { pick } = useBilingual();
   const isVerified = metadata.verificationStatus === 'VERIFIED';
+  const status = STATUS[metadata.verificationStatus];
 
   return (
     <div className="mb-8 rounded-2xl border border-net bg-foam p-5 sm:p-7 shadow-sm transition-all hover:border-lagoon">
@@ -32,10 +79,10 @@ export const ServiceSummaryCard: React.FC<ServiceSummaryCardProps> = ({
           </div>
           <div>
             <span className="text-[11px] font-bold uppercase tracking-wider text-link block">
-              Citizen&apos;s Charter Specification
+              {pick(COPY.kicker)}
             </span>
             <h3 className="text-sm font-bold text-ink">
-              {metadata.officialTitle || 'Official Government Service Summary'}
+              {metadata.officialTitle || pick(COPY.fallbackTitle)}
             </h3>
           </div>
         </div>
@@ -53,11 +100,11 @@ export const ServiceSummaryCard: React.FC<ServiceSummaryCardProps> = ({
             ) : (
               <AlertCircle className="h-3.5 w-3.5 text-amber-600" />
             )}
-            {metadata.verificationStatus}
+            {status ? pick(status) : metadata.verificationStatus}
           </span>
           {metadata.charterSection && (
             <span className="text-xs font-mono text-muted bg-shore px-2.5 py-1 rounded-md hidden sm:inline-block">
-              Sec: {metadata.charterSection}
+              {pick(COPY.section)} {metadata.charterSection}
             </span>
           )}
         </div>
@@ -70,7 +117,7 @@ export const ServiceSummaryCard: React.FC<ServiceSummaryCardProps> = ({
           <div>
             <div className="flex items-center gap-1.5 text-xs font-semibold text-muted uppercase tracking-wider mb-1.5">
               <Building2 className="h-4 w-4 text-link shrink-0" />
-              Responsible Office
+              {pick(COPY.office)}
             </div>
             <p className="text-sm font-bold text-ink leading-snug">
               {metadata.responsibleOffice}
@@ -78,8 +125,8 @@ export const ServiceSummaryCard: React.FC<ServiceSummaryCardProps> = ({
           </div>
           <div className="mt-3 pt-2.5 border-t border-net/60 text-xs text-muted space-y-1">
             <div className="flex items-start gap-1.5">
-              <MapPin className="h-3.5 w-3.5 text-gray-400 shrink-0 mt-0.5" />
-              <span className="line-clamp-2">{metadata.officeLocation}</span>
+              <MapPin className="h-3.5 w-3.5 text-link shrink-0 mt-0.5" />
+              <span>{metadata.officeLocation}</span>
             </div>
             {metadata.hotline && (
               <div className="flex items-center gap-1.5">
@@ -97,7 +144,7 @@ export const ServiceSummaryCard: React.FC<ServiceSummaryCardProps> = ({
           <div>
             <div className="flex items-center gap-1.5 text-xs font-semibold text-muted uppercase tracking-wider mb-1.5">
               <Clock className="h-4 w-4 text-link shrink-0" />
-              Statutory Turnaround
+              {pick(COPY.time)}
             </div>
             <p className="text-sm font-bold text-ink leading-snug">
               {metadata.processingTime}
@@ -115,14 +162,14 @@ export const ServiceSummaryCard: React.FC<ServiceSummaryCardProps> = ({
           <div>
             <div className="flex items-center gap-1.5 text-xs font-semibold text-muted uppercase tracking-wider mb-1.5">
               <Coins className="h-4 w-4 text-amber-600 shrink-0" />
-              Official Fee
+              {pick(COPY.fee)}
             </div>
             <p className="text-sm font-bold text-ink leading-snug">
               {metadata.officialFee}
             </p>
           </div>
           <div className="mt-3 pt-2.5 border-t border-net/60 text-[11px] text-muted">
-            Official receipt (OR) issued at Treasury
+            {pick(COPY.receipt)}
           </div>
         </div>
 
@@ -131,9 +178,9 @@ export const ServiceSummaryCard: React.FC<ServiceSummaryCardProps> = ({
           <div>
             <div className="flex items-center gap-1.5 text-xs font-semibold text-muted uppercase tracking-wider mb-1.5">
               <Scale className="h-4 w-4 text-link shrink-0" />
-              Legal Basis
+              {pick(COPY.legal)}
             </div>
-            <p className="text-xs font-medium text-ink leading-relaxed line-clamp-3">
+            <p className="text-xs font-medium text-ink leading-relaxed">
               {metadata.legalBasis}
             </p>
           </div>
@@ -145,7 +192,7 @@ export const ServiceSummaryCard: React.FC<ServiceSummaryCardProps> = ({
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1 text-xs font-semibold text-link hover:text-link hover:underline"
               >
-                <span>{metadata.sourceName || 'Official Source Portal'}</span>
+                <span>{metadata.sourceName || pick(COPY.source)}</span>
                 <ExternalLink className="h-3 w-3" />
               </a>
             </div>
@@ -156,12 +203,10 @@ export const ServiceSummaryCard: React.FC<ServiceSummaryCardProps> = ({
       {/* Footer Audit Trail Notice */}
       <div className="pt-3 border-t border-net flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2 text-[11px] text-muted">
         <div>
-          Verified against municipal records:{' '}
+          {pick(COPY.checked)}{' '}
           <strong className="text-muted">{metadata.lastVerified}</strong>
         </div>
-        <div className="text-gray-400">
-          Governed by Republic Act No. 11032 (Ease of Doing Business Act)
-        </div>
+        <div>{pick(COPY.law)}</div>
       </div>
     </div>
   );

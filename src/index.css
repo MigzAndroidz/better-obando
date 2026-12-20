@@ -544,10 +544,20 @@ h3,
   margin-bottom: 0.5rem;
 }
 
-.md-step-body :is(.md-ul, .md-ol),
-.md-card-body :is(.md-ul, .md-ol) {
+.md-step-body :is(.md-ul, .md-ol, .md-checklist),
+.md-card-body :is(.md-ul, .md-ol, .md-checklist) {
   gap: 0.35rem;
-  margin: 0.5rem 0;
+  margin: 0.5rem 0 0.85rem;
+}
+
+.md-step-body h4,
+.md-card-body h4 {
+  margin: 1rem 0 0.35rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--link);
 }
 
 @media (min-width: 640px) {

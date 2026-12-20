@@ -25,6 +25,34 @@ import SEO from '../components/SEO';
 import { Printer, ArrowLeft } from 'lucide-react';
 import { ServiceSummaryCard } from '../components/services/ServiceSummaryCard';
 import type { ServiceMetadata } from '../types/serviceMetadata';
+import { useBilingual } from '../lib/bilingual';
+
+const COPY = {
+  home: { en: 'Home', fil: 'Home' },
+  services: { en: 'Services', fil: 'Serbisyo' },
+  government: { en: 'Government', fil: 'Pamahalaan' },
+  loading: { en: 'Loading this guide…', fil: 'Nilo-load ang gabay…' },
+  notFound: { en: 'Page not found', fil: 'Hindi makita ang pahina' },
+  notFoundBody: {
+    en: "We couldn't find this guide. It may have moved or been renamed.",
+    fil: 'Hindi namin makita ang gabay na ito. Maaaring inilipat o pinalitan ang pangalan nito.',
+  },
+  browseServices: {
+    en: 'Browse all services',
+    fil: 'Tingnan ang lahat ng serbisyo',
+  },
+  forms: { en: 'Forms and permits', fil: 'Mga form at permiso' },
+  backHome: { en: 'Back to home', fil: 'Bumalik sa home' },
+  viewDetails: { en: 'View details', fil: 'Tingnan ang detalye' },
+  print: { en: 'Print or save this guide', fil: 'I-print o i-save ang gabay' },
+  backToCategory: { en: 'Back to category', fil: 'Bumalik sa kategorya' },
+  footer: {
+    en: "Municipality of Obando, Bulacan · Citizen's Charter",
+    fil: "Bayan ng Obando, Bulacan · Citizen's Charter",
+  },
+};
+
+const ENGLISH_ONLY_NOTE = 'Ang gabay na ito ay nasa Ingles pa lamang.';
 
 interface DocumentProps {
   theme?: string;
@@ -36,6 +64,7 @@ export default function Document({
   categoryType,
 }: DocumentProps) {
   const { documentSlug, category } = useParams();
+  const { pick, isFilipino } = useBilingual();
   const [markdownContent, setMarkdownContent] =
     useState<MarkdownContent | null>(null);
   const [nestedIndex, setNestedIndex] = useState<CategoryIndex | null>(null);
@@ -47,9 +76,21 @@ export default function Document({
     [initialTheme]
   );
 
-  const [breadcrumbs, setBreadcrumbs] = useState([
-    { label: 'Home', href: '/' },
-  ]);
+  const [trail, setTrail] = useState<{ label: string; href: string }[]>([]);
+  const isGovernment = categoryType === 'government';
+  const sectionHref = isGovernment ? '/government' : '/services';
+  const breadcrumbs = [
+    { label: pick(COPY.home), href: '/' },
+    ...(categoryType
+      ? [
+          {
+            label: pick(isGovernment ? COPY.government : COPY.services),
+            href: sectionHref,
+          },
+        ]
+      : []),
+    ...trail,
+  ];
 
   useEffect(() => {
     let active = true;
@@ -64,12 +105,11 @@ export default function Document({
 
     const loadContent = async () => {
       try {
-        const isGovernment = categoryType === 'government';
-        const categories = isGovernment
+        const isGovernmentDoc = categoryType === 'government';
+        const categories = isGovernmentDoc
           ? governmentCategories.categories
           : serviceCategories.categories;
-        const sectionLabel = isGovernment ? 'Government' : 'Services';
-        const sectionHref = isGovernment ? '/government' : '/services';
+        const sectionHref = isGovernmentDoc ? '/government' : '/services';
         const categoryData = categories.find(c => c.slug === category);
 
         // If the slug maps to its own index, render it as a nested listing
@@ -77,9 +117,7 @@ export default function Document({
           const index = await getCategorySubcategories(documentSlug);
           if (active) {
             setNestedIndex(index);
-            setBreadcrumbs([
-              { label: 'Home', href: '/' },
-              { label: sectionLabel, href: sectionHref },
+            setTrail([
               {
                 label: categoryData?.category ?? category,
                 href: `${sectionHref}/${category}`,
@@ -102,9 +140,7 @@ export default function Document({
 
         if (active) {
           setMarkdownContent(content);
-          setBreadcrumbs([
-            { label: 'Home', href: '/' },
-            { label: sectionLabel, href: sectionHref },
+          setTrail([
             {
               label: categoryData?.category ?? category,
               href: `${sectionHref}/${category}`,
@@ -136,7 +172,7 @@ export default function Document({
   if (loading) {
     return (
       <Section className="py-12">
-        <Banner type="info" description="Loading document guidelines..." />
+        <Banner type="info" description={pick(COPY.loading)} />
       </Section>
     );
   }
@@ -147,8 +183,8 @@ export default function Document({
         <Breadcrumbs className="mb-6" items={breadcrumbs} />
         <Banner
           type="error"
-          title="Document Not Found"
-          description={error}
+          title={pick(COPY.notFound)}
+          description={pick(COPY.notFoundBody)}
           icon
         />
         <div className="mt-6 flex flex-wrap gap-3">
@@ -156,19 +192,19 @@ export default function Document({
             to="/services"
             className="px-4 py-2 bg-lagoon hover:bg-lagoon-deep text-white rounded-lg text-xs font-bold transition-colors"
           >
-            Browse Services Directory
+            {pick(COPY.browseServices)}
           </Link>
           <Link
             to="/forms"
             className="px-4 py-2 bg-shore hover:bg-gray-200 text-ink rounded-lg text-xs font-semibold transition-colors"
           >
-            Check Application Forms Hub
+            {pick(COPY.forms)}
           </Link>
           <Link
             to="/"
             className="px-4 py-2 border border-net rounded-lg text-xs font-medium text-muted hover:bg-shore transition-colors"
           >
-            Return to Home
+            {pick(COPY.backHome)}
           </Link>
         </div>
       </Section>
@@ -220,7 +256,7 @@ export default function Document({
                         to={`/${categoryType === 'government' ? 'government' : 'services'}/${category}/${documentSlug}/${page.slug}`}
                         className="text-xs font-semibold text-link hover:underline"
                       >
-                        View Details →
+                        {pick(COPY.viewDetails)} →
                       </Link>
                     )}
                   </CardContent>
@@ -249,7 +285,7 @@ export default function Document({
                         to={`/${categoryType === 'government' ? 'government' : 'services'}/${category}/${documentSlug}/${page.slug}`}
                         className="text-xs font-semibold text-link hover:underline"
                       >
-                        View Details →
+                        {pick(COPY.viewDetails)} →
                       </Link>
                     )}
                   </CardContent>
@@ -290,11 +326,19 @@ export default function Document({
             className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-net bg-foam text-muted hover:bg-shore text-xs font-semibold shadow-sm transition-colors print:hidden"
           >
             <Printer className="h-3.5 w-3.5 text-link" />
-            Print / Save Guide
+            {pick(COPY.print)}
           </button>
         </div>
 
-        {/* Citizen's Charter / ARTA Service Specification Summary Card */}
+        {isFilipino && (
+          <p
+            lang="fil"
+            className="mb-6 rounded-xl border border-net bg-shore/70 px-4 py-3 text-sm text-muted print:hidden"
+          >
+            {ENGLISH_ONLY_NOTE}
+          </p>
+        )}
+
         {serviceMetadata && <ServiceSummaryCard metadata={serviceMetadata} />}
 
         <Card className="border border-net bg-foam shadow-sm markdown-content">
@@ -306,15 +350,15 @@ export default function Document({
           </CardHeader>
         </Card>
 
-        <div className="mt-8 flex justify-between items-center text-xs text-muted print:hidden">
+        <div className="mt-8 flex flex-wrap justify-between items-center gap-3 text-xs text-muted print:hidden">
           <Link
             to={`/${categoryType === 'government' ? 'government' : 'services'}/${category}`}
             className="inline-flex items-center gap-1.5 text-link hover:underline font-semibold"
           >
             <ArrowLeft className="h-4 w-4" />
-            Back to Category
+            {pick(COPY.backToCategory)}
           </Link>
-          <span>Municipality of Obando, Bulacan • Citizen's Charter</span>
+          <span>{pick(COPY.footer)}</span>
         </div>
       </Section>
     </>
