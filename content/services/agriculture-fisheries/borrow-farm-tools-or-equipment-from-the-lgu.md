@@ -1,55 +1,60 @@
 # Borrow Farm and Aquaculture Equipment from the Obando LGU
 
-> Lending procedures for water quality test meters, water pumps, sprayers, and post-harvest tools provided by the Obando Municipal Agriculture Office.
+> How to borrow water quality meters, water pumps, sprayers, and post-harvest tools from the Obando Municipal Agriculture Office.
 
 ---
 
 ## Overview
 
-Purchasing specialized aquaculture and agricultural machinery can require significant capital investment for individual smallholders and artisanal fisherfolk. To support local production efficiency, the **Municipal Agriculture Office (MAO)** of Obando maintains an equipment pool available for scheduled borrowing by accredited fisherfolk associations, cooperatives, and registered farmers.
+Specialized farm and fishpond equipment costs a lot for small farmers and fisherfolk to buy on their own. To help, the **Municipal Agriculture Office (MAO)** of the Obando local government unit (LGU) keeps a pool of equipment that accredited fisherfolk associations, cooperatives, and registered farmers can borrow on a set schedule.
 
-This equipment-sharing initiative ensures small operators have access to essential tools for water quality control, pond desiltation, post-harvest processing, and disaster recovery after flooding.
-
----
-
-## Available Equipment for Borrowing
-
-- **Aquaculture Water Quality Testing Kits:** Digital hand-held refractometers (salinity meters), dissolved oxygen (DO) meters, and pH testing kits for pond condition monitoring.
-- **Portable Water Pumps & Submersible Dewatering Units:** High-volume motorized pump sets for emergency fishpond draining, flood pumping, or water replenishment during low tide cycles.
-- **Knapsack Sprayers & Power Sprayers:** For applying biological probiotic pond treatments or organic fertilizers.
-- **Fish Processing & Deboning Kits:** Stainless steel deboning tables, vacuum packaging sealers, and impulse heat sealers for certified food processing groups.
-- **Weighing Scales (Heavy-Duty Platform Scales):** For cooperative fish harvest weighing and bulk marketing.
+This gives small operators the tools they need to check water quality, desilt ponds, process their harvest, and recover after floods.
 
 ---
 
-## Eligibility and Borrowing Guidelines
+## Equipment You Can Borrow
 
-- **Priority Given to Cooperatives:** Registered fisherfolk organizations, Barangay Fisheries and Aquatic Resources Management Councils (BFARMC), and recognized livelihood associations have first priority.
-- **Individual Borrowers:** Registered fishpond operators (FishR cardholders) may borrow hand-held testing meters or pumps upon endorsement by their Barangay Captain.
-- **Security & Care Agreement:** The borrower signs an Equipment Custody Receipt agreeing to handle machinery with due care, supply their own fuel and motor oil, and return tools in clean, working condition within the agreed timeframe (typically 1 to 5 days).
+- **Water quality test kits for fishponds:** Digital handheld refractometers (salinity meters), dissolved oxygen (DO) meters, and pH test kits for monitoring pond conditions.
+- **Portable water pumps and submersible dewatering units:** High-volume motorized pumps for emergency fishpond draining, flood pumping, or refilling ponds during low tide.
+- **Knapsack sprayers and power sprayers:** For applying biological (probiotic) pond treatments or organic fertilizer.
+- **Fish processing and deboning kits:** Stainless steel deboning tables, vacuum packaging sealers, and impulse heat sealers, for certified food processing groups.
+- **Heavy-duty platform scales:** For weighing cooperative fish harvests and for bulk marketing.
 
 ---
 
-## Step-by-Step Borrowing Procedure
+## Who Can Borrow, and the Rules
 
-```
-[Step 1: Check Equipment Availability]
-Inquire at the Municipal Agriculture Office at the Municipal Hall in Brgy. Paliwas.
-Verify that the requested equipment is in stock and operational.
-       ↓
-[Step 2: Submit Written Request Form]
-Submit a Borrowing Request Form at least 3 working days prior to target use date.
-Attach: Barangay Endorsement, valid government ID, and FishR card copy.
-       ↓
-[Step 3: Equipment Testing & Release]
-MAO property officer tests the machine with the borrower to verify working status.
-Borrower signs the Property Custody and Equipment Acknowledgement Receipt.
-Safety and operational briefing provided.
-       ↓
-[Step 4: Return and Return Inspection]
-Return the equipment on or before the due date, cleaned and drained of excess water.
-Officer signs off on return clearance.
-```
+- **Cooperatives come first:** Registered fisherfolk organizations, Barangay Fisheries and Aquatic Resources Management Councils (BFARMC), and recognized livelihood associations get priority.
+- **Individual borrowers:** Registered fishpond operators who hold a Fisherfolk Registration (FishR) card can borrow handheld test meters or pumps if their Barangay Captain endorses them.
+- **Custody and care agreement:** You sign an Equipment Custody Receipt agreeing to handle the equipment with care, supply your own fuel and motor oil, and return it clean and in working condition within the agreed period (usually 1 to 5 days).
+
+---
+
+## How to Borrow, Step by Step
+
+:::steps
+
+### Check that the equipment is available
+
+Ask at the Municipal Agriculture Office at the Municipal Hall in Brgy. Paliwas. Staff confirm that the equipment you need is in stock and working.
+
+### Submit a request at least 3 working days ahead
+
+Hand in a Borrowing Request Form at least 3 working days before the date you need the equipment. Attach:
+
+- Barangay endorsement
+- Valid government ID
+- Copy of your FishR card
+
+### Test and receive the equipment
+
+The MAO property officer tests the equipment with you to make sure it works. You sign the Property Custody and Equipment Acknowledgement Receipt and get a briefing on how to use it safely.
+
+### Return it on or before the due date
+
+Bring the equipment back cleaned and drained of excess water. The officer inspects it and signs off on your return clearance.
+
+:::
 
 ---
 
@@ -57,5 +62,5 @@ Officer signs off on return clearance.
 
 - **Office:** Municipal Agriculture Office (MAO)
 - **Address:** 2nd Floor, Obando Municipal Hall, J.P. Rizal St., Brgy. Paliwas, Obando, Bulacan 3021
-- **Service Hours:** Monday to Friday, 8:00 AM – 5:00 PM
-- **Municipal Trunkline:** (02) 8292-2043
+- **Office hours:** Monday to Friday, 8:00 AM – 5:00 PM
+- **Municipal trunkline:** (02) 8292-2043

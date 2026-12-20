@@ -1,92 +1,93 @@
-# Hospital Referral, Emergency Confinement, and In-Patient Care for Obando Residents
+# Hospital Referrals, Emergency Care, and Confinement for Obando Residents
 
-> Guide on public hospital referrals, nearest emergency facilities, PhilHealth No Balance Billing (NBB), and 24/7 medical transport from Obando, Bulacan.
+> Where to go for hospital care, how to reach the nearest emergency room, how PhilHealth No Balance Billing (NBB) works, and how to get 24/7 ambulance transport from Obando, Bulacan.
 
 ---
 
 ## Overview
 
-The Municipality of Obando operates a primary-level **Rural Health Unit (RHU)** in Brgy. Paliwas providing outpatient care, basic laboratory services, and preventive health.
+The **Obando Rural Health Unit (RHU)** in Brgy. Paliwas is a primary-level facility. It provides outpatient care, basic lab services, and preventive health care.
 
-For medical conditions requiring **emergency surgery, intensive care, trauma resuscitation, advanced diagnostics (CT scan, MRI), or hospital confinement**, Obando residents are referred to designated government district and provincial hospitals located in nearby cities, as well as adjacent tertiary medical centers.
+If you need **emergency surgery, intensive care, trauma resuscitation, advanced diagnostic tests (CT scan, MRI), or hospital confinement**, you will be referred to a government district or provincial hospital in a nearby city, or to a tertiary medical center close to Obando.
 
-The Obando Municipal Disaster Risk Reduction and Management Office (MDRRMO) provides **24/7 free emergency ambulance transport** for urgent cases and hospital transfers.
+The Obando Municipal Disaster Risk Reduction and Management Office (MDRRMO) provides **free 24/7 emergency ambulance transport** for urgent cases and hospital transfers.
 
 ---
 
 ## Nearest Government Referral Hospitals
 
-### 1. Valenzuela Medical Center (VMC)
+### Valenzuela Medical Center (VMC)
 
-- **Status:** DOH Tertiary Level III Government Training Hospital (Closest tertiary public hospital to Obando).
-- **Location:** Padrigal St., Karuhatan, Valenzuela City (approx. 5 to 7 km from Obando boundary via Panghulo/Polo).
-- **Emergency Services:** 24/7 Trauma and Emergency Room, Intensive Care Units (ICU, NICU, PICU), Hemodialysis, Blood Bank, Surgery, Malasakit Center.
-- **Emergency Trunkline:** (02) 8294-6711 to 16
+- **Type:** Department of Health (DOH) Level III tertiary government training hospital, and the closest public tertiary hospital to Obando
+- **Location:** Padrigal St., Karuhatan, Valenzuela City (about 5 to 7 km from the Obando boundary via Panghulo/Polo)
+- **Emergency services:** 24/7 trauma and emergency room, intensive care units (ICU, NICU, PICU), hemodialysis, blood bank, surgery, and a Malasakit Center
+- **Emergency trunkline:** (02) 8294-6711 to 16
 
-### 2. Meycauayan General Hospital (Bulacan Provincial Hospital - Meycauayan)
+### Meycauayan General Hospital (Bulacan Provincial Hospital – Meycauayan)
 
-- **Status:** Bulacan Provincial Government District Hospital.
-- **Location:** Malhacan / Iba, Meycauayan City, Bulacan (adjacent municipality to the north of Obando).
-- **Services:** Emergency care, general inpatient ward confinement, minor surgery, pediatric ward, obstetrics, Malasakit Center desk.
+- **Type:** Bulacan Provincial Government district hospital
+- **Location:** Malhacan / Iba, Meycauayan City, Bulacan (Obando's neighbor to the north)
+- **Services:** emergency care, general ward confinement, minor surgery, pediatric ward, obstetrics, and a Malasakit Center desk
 - **Contact:** (044) 769-1422
 
-### 3. Bulacan Medical Center (BMC)
+### Bulacan Medical Center (BMC)
 
-- **Status:** Provincial Tertiary Referral Hospital of Bulacan.
-- **Location:** Mojon, City of Malolos, Bulacan.
-- **Services:** Comprehensive tertiary medical and surgical subspecialties, oncology referral, regional trauma center.
+- **Type:** Bulacan's provincial tertiary referral hospital
+- **Location:** Mojon, City of Malolos, Bulacan
+- **Services:** tertiary medical and surgical subspecialties, oncology referrals, and a regional trauma center
 - **Contact:** (044) 791-0630
 
 ---
 
-## What to Do During a Medical Emergency in Obando
+## What to Do in a Medical Emergency
 
-```
-[1. Call Obando Rescue Hotline]
-Dial Obando MDRRMO Emergency Operations Center: (02) 8281-5816 or (02) 8292-2043.
-Provide caller's name, patient's condition, and exact address/landmark.
-       ↓
-[2. Dispatch of 24/7 Municipal Ambulance]
-Paramedics provide on-scene stabilization, oxygen support, and vital signs monitoring.
-       ↓
-[3. Direct Transport to Appropriate Hospital]
-Ambulance transports patient directly to the nearest receiving ER
-(typically Valenzuela Medical Center or Meycauayan General Hospital).
-```
+:::steps
 
----
+### Call the Obando rescue hotline
 
-## What Documents to Bring for Hospital Admission
+Call the Obando MDRRMO Emergency Operations Center at (02) 8281-5816 or (02) 8292-2043. Give your name, the patient's condition, and the exact address or nearest landmark.
 
-When proceeding to the hospital emergency department or admission desk, bring the following if immediately available (do not delay emergency transport for missing papers):
+### Wait for the municipal ambulance
 
-- [ ] **Valid Government-Issued Photo ID** (PhilSys National ID, Driver's License, Voter's ID, or Postal ID).
-- [ ] **PhilHealth ID Number / Member Data Record (MDR)**:
-  - Direct contributors (employed, self-paying, OFW).
-  - Indirect contributors (senior citizens, indigent sponsored members, 4Ps beneficiaries).
-- [ ] **RHU Referral Slip / Clinical Summary** (if endorsed by the Obando Municipal Health Officer).
-- [ ] **Previous Medical Records**: Diagnostic lab results, maintenance medications, allergy tags, or previous discharge summaries.
-- [ ] **Personal Necessities**: Clothing, basic toiletries, and infant essentials if for maternity confinement.
+A 24/7 municipal ambulance is sent to you. Paramedics stabilize the patient on the scene, provide oxygen support, and monitor vital signs.
+
+### Go straight to the nearest emergency room
+
+The ambulance takes the patient directly to the nearest receiving emergency room, usually Valenzuela Medical Center or Meycauayan General Hospital.
+
+:::
 
 ---
 
-## Hospital Bill Assistance and the Malasakit Center
+## What to Bring to the Hospital
 
-All public referral hospitals serving Obando (including Valenzuela Medical Center, Meycauayan General Hospital, and Bulacan Medical Center) host a one-stop **Malasakit Center** that consolidates financial assistance desks:
+Bring these to the emergency room or admission desk if you have them on hand. **Don't delay emergency transport because of missing papers.**
 
-1. **PhilHealth No Balance Billing (NBB) Policy:**
-   - Under DOH and PhilHealth regulations, qualified indigent patients, sponsored members, 4Ps beneficiaries, and senior citizens confined in ward-type accommodations in government hospitals are covered under the **No Balance Billing** policy. No out-of-pocket charges should be billed beyond the PhilHealth package rate.
-2. **Medical Assistance for Indigent Patients (MAIP / MAIFIP):**
-   - Covers non-formulary medications, surgical implants, laboratory procedures, and specialized treatments not covered by basic PhilHealth.
-3. **DSWD and LGU AICS Desk:**
-   - Financial guarantees for medical supplies, prosthetics, and post-discharge medications.
-   - Obando residents can also request a Certificate of Indigency from their Barangay Captain and visit the Obando **Municipal Social Welfare and Development Office (MSWDO)** in Paliwas for local financial medical assistance.
+- [ ] **Valid government-issued photo ID** (PhilSys National ID, Driver's License, Voter's ID, or Postal ID)
+- [ ] **PhilHealth ID number or Member Data Record (MDR)**, whether you are a:
+  - direct contributor (employed, self-paying, or an overseas Filipino worker, OFW), or
+  - indirect contributor (senior citizen, indigent sponsored member, or beneficiary of the Pantawid Pamilyang Pilipino Program, 4Ps)
+- [ ] **RHU referral slip or clinical summary**, if the Obando Municipal Health Officer referred you
+- [ ] **Previous medical records:** diagnostic lab results, maintenance medicines, allergy tags, or past discharge summaries
+- [ ] **Personal items:** clothes, basic toiletries, and baby essentials if you are being admitted to give birth
 
 ---
 
-## Emergency Health Hotlines
+## Help with Hospital Bills at the Malasakit Center
 
-- **Obando MDRRMO Rescue 24/7 Hotline:** **(02) 8281-5816**
+Every public referral hospital serving Obando, including Valenzuela Medical Center, Meycauayan General Hospital, and Bulacan Medical Center, has a **Malasakit Center**. It is a one-stop office that brings the financial assistance desks together:
+
+- **PhilHealth No Balance Billing (NBB) policy.** Under DOH and PhilHealth rules, qualified indigent patients, sponsored members, 4Ps beneficiaries, and senior citizens confined in ward-type rooms in government hospitals are covered by No Balance Billing. You should not be billed any out-of-pocket charges beyond the PhilHealth package rate.
+- **Medical Assistance for Indigent Patients (MAIP / MAIFIP).** Covers non-formulary medicines, surgical implants, lab procedures, and specialized treatments that basic PhilHealth does not cover.
+- **DSWD and local government AICS desk.** The Department of Social Welfare and Development (DSWD) and the local government's Assistance to Individuals in Crisis Situations (AICS) desk provide financial guarantees for medical supplies, prosthetics, and medicines after discharge.
+
+You can also get a Certificate of Indigency from your Barangay Captain and visit the Obando **Municipal Social Welfare and Development Office (MSWDO)** in Paliwas for local medical financial assistance.
+
+---
+
+## Emergency Hotlines
+
+- **Obando MDRRMO Rescue 24/7 hotline:** **(02) 8281-5816**
 - **Obando Rural Health Unit (Paliwas):** (02) 8332-2744
-- **Obando Municipal Police Station (PNP):** (02) 8292-2043
+- **Obando Municipal Police Station (Philippine National Police, PNP):** (02) 8292-2043
 - **Bureau of Fire Protection (BFP Obando):** (02) 8299-7996
