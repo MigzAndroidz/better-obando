@@ -1,79 +1,83 @@
 # Veterinary Services, Livestock Care, and Pet Vaccination in Obando
 
-> Free anti-rabies vaccination, livestock health monitoring, and veterinary assistance from the Obando Municipal Agriculture and Veterinary Desk.
+> Free anti-rabies shots for your dogs and cats, health care for livestock and backyard poultry, and veterinary help from the Obando Municipal Agriculture and Veterinary Desk.
 
 ---
 
 ## Overview
 
-The **Municipal Agriculture Office (MAO)** of Obando, in coordination with the **Bulacan Provincial Veterinary Office (PVO)** and the Bureau of Animal Industry (BAI), provides veterinary health services to protect livestock, small backyard poultry, and companion animals throughout the municipality.
+The **Municipal Agriculture Office (MAO)** of Obando works with the **Bulacan Provincial Veterinary Office (PVO)** and the Bureau of Animal Industry (BAI) to keep livestock, backyard poultry, and pets across the municipality healthy.
 
-Maintaining animal health is vital to preventing zoonotic disease outbreaks such as rabies, avian influenza, and swine fever, thereby ensuring both food biosecurity and community safety in Obando.
-
----
-
-## Veterinary Services Offered
-
-### 1. Free Community Anti-Rabies Vaccination for Dogs and Cats
-
-- Under Republic Act 9482 (Anti-Rabies Act of 2007), all pet owners must register and have their dogs and cats vaccinated annually against rabies starting at 3 months of age.
-- **Mass Vaccination Campaigns:** Conducted door-to-door or in designated barangay covered courts in all 11 barangays during Rabies Awareness Month (March) and World Rabies Day (September).
-- **Walk-In Pet Vaccination:** Available at the Municipal Agriculture Office on designated veterinary clinic days.
-- **Rabies Certificate & Dog Tag:** Issued free upon successful vaccination.
-
-### 2. Livestock & Backyard Poultry Care
-
-- **Deworming and Vitamin Supplementation:** For backyard swine, goats, and ducks/poultry.
-- **Disease Surveillance and Quarantine:** Regular testing and biosecurity inspections for African Swine Fever (ASF) and Avian Flu to protect smallholder raisers.
-- **Veterinary Consultation & Prescription:** Diagnostic evaluation of sick farm animals with advice on medication and quarantine management.
-
-### 3. Spay and Neuter (Kapon) Outreach Programs
-
-- Periodic free or low-cost mass spaying and neutering for dogs and cats to humanely manage the stray animal population and prevent animal-bite incidents.
-- Coordinated with the Provincial Veterinary Office and partner animal welfare veterinary missions.
+Healthy animals mean fewer outbreaks of diseases such as rabies, avian influenza (bird flu), and swine fever. That protects Obando's food supply and keeps the whole community safe.
 
 ---
 
-## Documentary Requirements and Pet Preparation
+## Veterinary Services
 
-### For Dog and Cat Vaccination:
+### Free Anti-Rabies Vaccination for Dogs and Cats
 
-- The animal must be at least **3 months old**.
-- The animal must be healthy, active, and free from fever, cough, or severe skin mange on the day of vaccination.
-- Female animals must not be pregnant or actively nursing.
-- Bring the pet's existing **Pet Vaccination Card / Health Record** if available.
-- Dogs must be leashed or muzzled; cats must be placed inside a secure carrier, net, or pillowcase to prevent escapes and scratching.
+- Under Republic Act 9482 (Anti-Rabies Act of 2007), every pet owner must register their dogs and cats and have them vaccinated against rabies every year, starting at 3 months of age.
+- **Mass vaccination drives:** Held door to door or at designated barangay covered courts in all 11 barangays during Rabies Awareness Month (March) and World Rabies Day (September).
+- **Walk-in vaccination:** Available at the Municipal Agriculture Office on its veterinary clinic days.
+- **Rabies certificate and dog tag:** Given free once your pet is vaccinated.
 
-### For Livestock Consultation:
+### Livestock and Backyard Poultry Care
 
-- Proof of Obando residency (Barangay Clearance or Valid ID).
-- Exact location of backyard pens or piggery/poultry facility.
+- **Deworming and vitamins:** For backyard pigs, goats, ducks, and other poultry.
+- **Disease surveillance and quarantine:** Regular testing and biosecurity inspections for African Swine Fever (ASF) and avian flu, to protect small-scale raisers.
+- **Consultation and prescriptions:** A veterinarian examines your sick farm animals and advises you on medicines and how to quarantine them.
 
----
+### Spay and Neuter (Kapon) Outreach
 
-## Step-by-Step Procedure
-
-```
-[Step 1: Check Clinic Schedule or Barangay Visit]
-Inquire at the Municipal Agriculture Office or follow barangay bulletin announcements.
-       ↓
-[Step 2: Animal Registration & Vitals Check]
-Pet or animal details logged in the municipal rabies / veterinary registry.
-Attending veterinarian checks temperature and general health status.
-       ↓
-[Step 3: Administration of Vaccine or Treatment]
-Vaccine or dewormer administered by licensed provincial/municipal veterinarian.
-       ↓
-[Step 4: Certificate Issuance]
-Owner receives an official Rabies Vaccination Certificate indicating vaccine batch
-and expiration date. Keep this certificate safely for travel and bite emergencies!
-```
+- Free or low-cost mass spaying and neutering for dogs and cats, held from time to time. It helps control the stray animal population humanely and prevents animal bites.
+- Run together with the Provincial Veterinary Office and partner animal welfare veterinary missions.
 
 ---
 
-## Frontline Contact Information
+## What to Bring and How to Prepare Your Animal
+
+### For Dog and Cat Vaccination
+
+- Your pet must be at least **3 months old**.
+- It must be healthy and active on vaccination day, with no fever, cough, or severe skin mange.
+- Female animals must not be pregnant or nursing.
+- Bring your pet's **vaccination card or health record**, if it has one.
+- Keep dogs on a leash or muzzled. Bring cats in a secure carrier, net, or pillowcase so they can't escape or scratch anyone.
+
+### For Livestock Consultations
+
+- [ ] Proof that you live in Obando (Barangay Clearance or a valid ID)
+- [ ] The exact location of your backyard pens, piggery, or poultry facility
+
+---
+
+## How It Works, Step by Step
+
+:::steps
+
+### Check the clinic or barangay visit schedule
+
+Ask at the Municipal Agriculture Office, or watch for announcements on your barangay bulletin board.
+
+### Register your animal for a health check
+
+Your pet's or animal's details go into the municipal rabies and veterinary registry. The attending veterinarian then checks its temperature and general health.
+
+### Get the vaccine or treatment
+
+A licensed provincial or municipal veterinarian gives the vaccine or dewormer.
+
+### Keep your vaccination certificate
+
+You'll receive an official Rabies Vaccination Certificate showing the vaccine batch and expiry date. Keep it somewhere safe: you'll need it when you travel with your pet or if it ever bites someone.
+
+:::
+
+---
+
+## Contact Information
 
 - **Office:** Municipal Agriculture Office / Veterinary Services Desk
 - **Location:** 2nd Floor, Obando Municipal Hall, J.P. Rizal St., Brgy. Paliwas, Obando, Bulacan 3021
-- **Service Hours:** Monday to Friday, 8:00 AM – 5:00 PM
-- **Municipal Office Line:** (02) 8292-2043
+- **Office hours:** Monday to Friday, 8:00 AM – 5:00 PM
+- **Municipal office line:** (02) 8292-2043

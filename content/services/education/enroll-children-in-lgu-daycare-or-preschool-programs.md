@@ -1,32 +1,32 @@
-# Enroll Children in LGU Daycare Centers and Preschool Programs in Obando
+# Enroll Your Child in Daycare and Preschool Programs in Obando
 
-> Procedures for enrolling young children aged 3 to 5 in Obando's Barangay Child Development Centers (Daycare) and public kindergarten schools.
+> How to enroll children aged 3 to 5 in Obando's barangay Child Development Centers (daycare) and public kindergarten schools.
 
 ---
 
 ## Overview
 
-The **Municipal Social Welfare and Development Office (MSWDO)** of Obando oversees the operation of **Child Development Centers (CDCs)**—formerly known as Barangay Daycare Centers—in all 11 barangays of Obando.
+The **Municipal Social Welfare and Development Office (MSWDO)** oversees Obando's **Child Development Centers (CDCs)**, formerly called Barangay Daycare Centers, in all 11 barangays.
 
-These early childhood centers provide community-based learning, social interaction, moral development, basic numeracy/alphabet foundations, and nutritional monitoring for children aged **3 to 4 years old** before they enter formal DepEd kindergarten at age 5.
+The centers give children aged **3 to 4** a community-based start before they enter formal kindergarten with the Department of Education (DepEd) at age 5. Children learn to get along with others, build good values, and pick up the basics of letters and numbers, and their nutrition is monitored.
 
-All LGU Child Development Centers are **free of tuition**, funded through municipal and barangay development budgets.
+**There is no tuition fee** at any Child Development Center. The centers are funded through municipal and barangay development budgets.
 
 ---
 
-## 1. Barangay Child Development Centers (Daycare - Ages 3 to 4)
+## Barangay Child Development Centers (Daycare, Ages 3 to 4)
 
-### Curriculum Focus:
+### What the Program Covers
 
-- Play-based socialization, sharing, and peer interaction.
-- Language acquisition in Filipino and Mother Tongue, storytelling, and singing.
-- Basic fine motor development (holding crayons, drawing, tracing shapes).
-- Values formation, personal hygiene (proper handwashing, tooth brushing), and road safety.
-- Daily supplementary feeding meals provided in partnership with the Municipal Nutrition Action Officer.
+- Learning through play, sharing, and getting along with other children
+- Language in Filipino and their Mother Tongue, through storytelling and singing
+- Fine motor skills, like holding crayons, drawing, and tracing shapes
+- Good values, personal hygiene (proper handwashing and tooth brushing), and road safety
+- A daily supplementary meal, provided with the Municipal Nutrition Action Officer
 
-### Locations of Child Development Centers:
+### Where to Find a Center
 
-Every barangay in Obando maintains at least one Child Development Center managed by an accredited Child Development Worker (CDW):
+Every barangay in Obando has at least one Child Development Center, run by an accredited Child Development Worker (CDW):
 
 - **Binuangan CDC:** Brgy. Binuangan
 - **Catanghalan CDC:** Brgy. Catanghalan
@@ -40,27 +40,51 @@ Every barangay in Obando maintains at least one Child Development Center managed
 - **San Pascual CDC:** Brgy. San Pascual
 - **Tawiran CDC:** Brgy. Tawiran
 
-### Age Requirements:
+### Age Requirements
 
-- **Pre-Kinder 1 (Nursery):** Children who are at least 3 years old by the opening of classes.
-- **Pre-Kinder 2 (Pre-K):** Children who are 4 years old.
+- **Pre-Kinder 1 (Nursery):** your child is at least 3 years old by the opening of classes
+- **Pre-Kinder 2 (Pre-K):** your child is 4 years old
 
-### Documentary Requirements for Daycare:
+### What to Bring
 
-1. Child's **PSA Birth Certificate** (or Local Civil Registrar certified copy from Obando Civil Registry).
-2. Child's **ECCD Health Card / Immunization Record** showing completed vaccines.
-3. **Barangay Certificate of Residency** of parent or legal guardian.
-4. Two (2) recent 1x1 ID pictures of the child.
-5. 1x1 photo of the parent or authorized guardian permitted to pick up the child.
-6. Accomplished Early Childhood Care and Development Enrollment Form.
+- [ ] Your child's **PSA Birth Certificate** from the Philippine Statistics Authority (or a Local Civil Registrar certified copy from the Obando Civil Registry)
+- [ ] Your child's **Early Childhood Care and Development (ECCD) Health Card or Immunization Record**, showing completed vaccines
+- [ ] **Barangay Certificate of Residency** of the parent or legal guardian
+- [ ] Two (2) recent 1x1 ID photos of your child
+- [ ] A 1x1 photo of the parent or authorized guardian allowed to pick up your child
+- [ ] Completed Early Childhood Care and Development Enrollment Form
 
 ---
 
-## 2. Public Elementary Kindergarten (DepEd - Age 5)
+## How to Enroll Your Child in Daycare
 
-Under Republic Act 10157 (Kindergarten Education Act), universal kindergarten is compulsory and mandatory for all 5-year-old children before admission to Grade 1.
+:::steps
 
-### Public Schools Offering Kindergarten in Obando:
+### Visit your barangay hall or Child Development Center
+
+Go during the enrollment period (April–June) and meet your barangay's Child Development Worker (CDW).
+
+### Submit your documents
+
+Hand in the birth certificate, immunization record, residency certificate, and photos. You will also complete your child's developmental intake profile.
+
+### Have your child's health and nutrition checked
+
+Your child's height and weight are recorded as a baseline for their nutritional status. Their childhood vaccines are verified with the Barangay Health Station.
+
+### Attend the parents' orientation
+
+Go to the mandatory General Assembly orientation for parents. You will get your child's class assignment and session schedule: morning (8:00 AM – 10:00 AM) or afternoon (1:00 PM – 3:00 PM).
+
+:::
+
+---
+
+## Public Kindergarten (DepEd, Age 5)
+
+Under Republic Act 10157 (the Kindergarten Education Act), kindergarten is compulsory for all 5-year-old children before they can enter Grade 1.
+
+### Public Schools with Kindergarten in Obando
 
 - Obando Central School
 - Obando National High School (Elementary Annex)
@@ -73,39 +97,17 @@ Under Republic Act 10157 (Kindergarten Education Act), universal kindergarten is
 - San Pascual Elementary School
 - Tawiran Elementary School
 
-### DepEd Kindergarten Requirements:
+### Kindergarten Requirements
 
-- Age requirement: The child must turn **5 years old** on or before October 31 of the school year.
-- PSA Birth Certificate (original presented, photocopy submitted).
-- Basic Education Enrollment Form (BEEF) provided during DepEd Early Registration (typically held in January-February).
-
----
-
-## Step-by-Step Enrollment Flow for Daycare
-
-```
-[Step 1: Inquire at Host Barangay Hall]
-Visit your Barangay Hall or Child Development Center during enrollment period (April–June).
-Meet the Barangay Child Development Worker (CDW).
-       ↓
-[Step 2: Submit Documents]
-Submit birth certificate, immunization record, residency certificate, and photos.
-Complete child's developmental intake profile.
-       ↓
-[Step 3: Health Screening & Nutrition Baseline]
-Child's height and weight recorded for baseline nutritional status.
-Verification of childhood vaccines with the Barangay Health Station.
-       ↓
-[Step 4: Orientation & Class Assignment]
-Attend mandatory General Assembly orientation for parents.
-Receive session schedule (Morning Session: 8:00 AM – 10:00 AM, or Afternoon: 1:00 PM – 3:00 PM).
-```
+- **Age:** your child must turn **5 years old** on or before October 31 of the school year.
+- **PSA Birth Certificate:** show the original and submit a photocopy.
+- **Basic Education Enrollment Form (BEEF):** given out during DepEd Early Registration, usually held in January–February.
 
 ---
 
-## Frontline Contacts
+## Contact
 
-- **Supervising Department:** Municipal Social Welfare and Development Office (MSWDO)
+- **Office:** Municipal Social Welfare and Development Office (MSWDO)
 - **Location:** Ground Floor, Obando Municipal Hall, Brgy. Paliwas, Obando, Bulacan 3021
-- **Service Hours:** Monday to Friday, 8:00 AM – 5:00 PM
-- **Municipal Trunkline:** (02) 8292-2043
+- **Hours:** Monday to Friday, 8:00 AM – 5:00 PM
+- **Municipal trunkline:** (02) 8292-2043

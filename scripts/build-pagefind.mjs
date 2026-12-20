@@ -18,6 +18,8 @@ function mdToText(markdown) {
   return markdown
     .replace(/^#\s+.+$/m, ' ')
     .replace(/```[\s\S]*?```/g, ' ')
+    .replace(/^:::\w*[ \t]*$/gm, ' ')
+    .replace(/^\s*[-*] \[[ xX]\]\s+/gm, ' ')
     .replace(/!\[[^\]]*]\([^)]*\)/g, ' ')
     .replace(/\[([^\]]+)]\([^)]*\)/g, '$1')
     .replace(/^#{1,6}\s+/gm, '')

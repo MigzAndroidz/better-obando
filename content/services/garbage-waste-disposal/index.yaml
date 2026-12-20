@@ -4,16 +4,16 @@
 pages:
   - name: 'Check garbage collection schedules and request pickup'
     slug: 'check-garbage-collection-schedules-and-request-pickup'
-    description: 'Information about garbage collection schedules and how to request special garbage pickup services.'
+    description: 'Collection routes, truck schedules, coastal barge pickups, and bulk waste rules.'
     
   - name: 'Learn proper waste segregation and disposal methods'
     slug: 'learn-proper-waste-segregation-and-disposal-methods'
-    description: 'Guidelines for proper waste segregation and disposal methods in your area.'
+    description: 'How to sort household, business, and aquaculture waste into the four bins.'
     
   - name: 'Request special waste collection (hazardous materials, electronics)'
     slug: 'request-special-waste-collection-hazardous-materials-electronics'
-    description: 'How to request special collection services for hazardous materials and electronic waste.'
+    description: 'Safely hand over batteries, lamps, chemicals, electronics, and sharps to MENRO.'
     
   - name: 'Report illegal dumping or waste management violations'
     slug: 'report-illegal-dumping-or-waste-management-violations'
-    description: 'How to report illegal dumping activities and waste management violations in your area.'
+    description: 'Report illegal dumping, open burning, and business waste violations to MENRO or the PNP.'

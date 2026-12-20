@@ -367,41 +367,243 @@ h3,
   }
 }
 
-.task-list-item {
-  @apply text-base text-muted leading-relaxed relative flex items-start gap-3 font-sans rounded-md mb-5 transition-all duration-200 border border-transparent cursor-pointer items-center;
-}
-
-.sticky-table {
-  min-width: max-content;
-}
-
-.sticky-table th:first-child,
-.sticky-table td:first-child {
-  position: sticky;
-  left: 0;
-  z-index: 10;
-  width: var(--first-col-width, 12rem);
-  min-width: var(--first-col-width, 12rem);
-  background-color: var(--foam);
-  border-right: 2px solid var(--net);
-}
-
-.sticky-table thead th:first-child {
-  background-color: var(--shore);
-}
-
-.sticky-table tbody tr:hover td:first-child {
-  background-color: var(--shore);
-}
-
 .markdown-content {
   color: var(--ink);
   font-size: 1.0625rem;
   line-height: 1.7;
+  overflow-wrap: break-word;
 }
 
 .markdown-content a {
   color: var(--link);
+}
+
+/*
+  Markdown body. These rules stay unlayered so they win over the utility
+  margins the typography theme puts on nested paragraphs.
+*/
+.md-ul,
+.md-ol,
+.md-checklist {
+  display: grid;
+  gap: 0.55rem;
+  margin: 0 0 1.5rem;
+  padding: 0;
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+.md-ul,
+.md-checklist {
+  list-style: none;
+}
+
+.md-ol {
+  list-style: decimal outside;
+  padding-left: 1.6rem;
+}
+
+.md-ol > li::marker {
+  color: var(--lagoon);
+  font-weight: 700;
+}
+
+.md-ul > li {
+  position: relative;
+  padding-left: 1.35rem;
+}
+
+.md-ul > li::before {
+  content: '';
+  position: absolute;
+  left: 0.25rem;
+  top: 0.68em;
+  width: 0.42rem;
+  height: 0.42rem;
+  border-radius: 9999px;
+  background: var(--lagoon);
+}
+
+.md-li > p,
+.md-checklist-item > p {
+  margin-bottom: 0.35rem;
+}
+
+.md-li > :is(.md-ul, .md-ol),
+.md-checklist-item > :is(.md-ul, .md-ol) {
+  margin: 0.5rem 0 0.25rem;
+}
+
+.md-checklist-item {
+  position: relative;
+  padding-left: 2rem;
+}
+
+.md-checkbox {
+  position: absolute;
+  left: 0;
+  top: 0.2rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.2rem;
+  height: 1.2rem;
+  border-radius: 0.35rem;
+  border: 2px solid var(--lagoon);
+  background: var(--foam);
+  color: var(--lagoon);
+}
+
+.md-callout > :last-child {
+  margin-bottom: 0;
+}
+
+/* Numbered vertical stepper for `:::steps` blocks */
+.md-steps {
+  --badge: 2.25rem;
+  --gap: 0.85rem;
+  display: grid;
+  gap: 1rem;
+  margin: 1.25rem 0 2rem;
+  padding: 0;
+  list-style: none;
+}
+
+.md-step {
+  position: relative;
+  display: grid;
+  grid-template-columns: var(--badge) minmax(0, 1fr);
+  column-gap: var(--gap);
+  align-items: start;
+}
+
+.md-step:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  left: calc(var(--badge) / 2 - 1px);
+  top: calc(var(--badge) + 0.85rem);
+  bottom: -1.35rem;
+  width: 2px;
+  border-radius: 2px;
+  background: color-mix(in srgb, var(--lagoon) 28%, var(--net));
+}
+
+.md-step-badge {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--badge);
+  height: var(--badge);
+  margin-top: 0.6rem;
+  border-radius: 9999px;
+  background: var(--lagoon);
+  color: #fff;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 600;
+  line-height: 1;
+  box-shadow: 0 0 0 4px var(--foam);
+}
+
+.md-step-card {
+  min-width: 0;
+  border: 1px solid var(--net);
+  border-radius: 1rem;
+  background: var(--sand);
+  padding: 0.9rem 1rem 1rem;
+  overflow-wrap: anywhere;
+}
+
+.md-step-title,
+.md-card-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--ink);
+  text-wrap: balance;
+}
+
+.md-step-body,
+.md-card-body {
+  margin-top: 0.4rem;
+  font-size: 1rem;
+}
+
+.md-step-body > :last-child,
+.md-card-body > :last-child,
+.md-step-body p:last-child,
+.md-card-body p:last-child {
+  margin-bottom: 0;
+}
+
+.md-step-body p,
+.md-card-body p {
+  margin-bottom: 0.5rem;
+}
+
+.md-step-body :is(.md-ul, .md-ol, .md-checklist),
+.md-card-body :is(.md-ul, .md-ol, .md-checklist) {
+  gap: 0.35rem;
+  margin: 0.5rem 0 0.85rem;
+}
+
+.md-step-body h4,
+.md-card-body h4 {
+  margin: 1rem 0 0.35rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--link);
+}
+
+@media (min-width: 640px) {
+  .md-steps {
+    --badge: 2.5rem;
+    --gap: 1.1rem;
+  }
+
+  .md-step-card {
+    padding: 1.05rem 1.35rem 1.15rem;
+  }
+
+  .md-step-title,
+  .md-card-title {
+    font-size: 1.2rem;
+  }
+}
+
+/* Responsive card grid for `:::cards` blocks */
+.md-cards {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13.5rem), 1fr));
+  margin: 1.25rem 0 2rem;
+}
+
+.md-card {
+  min-width: 0;
+  border: 1px solid var(--net);
+  border-top: 4px solid var(--lagoon);
+  border-radius: 1rem;
+  background: var(--sand);
+  padding: 1rem 1.15rem 1.1rem;
+  overflow-wrap: anywhere;
+}
+
+@media print {
+  .md-step,
+  .md-card {
+    break-inside: avoid;
+  }
+
+  .md-step-badge {
+    box-shadow: none;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

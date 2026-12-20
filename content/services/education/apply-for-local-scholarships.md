@@ -1,6 +1,6 @@
 # Apply for Local Scholarships and Educational Financial Assistance in Obando
 
-> Complete guide on the Obando Municipal Scholarship Program, Bulacan Provincial Scholarships, CHED programs, and financial grants for Obando students.
+> A guide to the Obando Municipal Scholarship Program, Bulacan Provincial Scholarships, CHED programs, and other financial grants for Obando students.
 
 ---
 

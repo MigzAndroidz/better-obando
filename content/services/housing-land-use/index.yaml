@@ -4,12 +4,12 @@
 pages:
   - name: 'Apply for socialized housing or relocation projects'
     slug: 'apply-for-socialized-housing-or-relocation-projects'
-    description: 'Information about applying for socialized housing and relocation projects from your local government.'
+    description: 'Get profiled as a housing beneficiary and apply for NHA resettlement programs.'
     
   - name: 'Request zoning, land use, or building permits'
     slug: 'request-zoning-land-use-or-building-permits'
-    description: 'How to request zoning, land use, and building permits from your local government.'
+    description: 'Get your Locational Clearance from the MPDO and your Building Permit from the MEO.'
     
   - name: 'Ask about available relocation sites in case of demolition'
     slug: 'ask-about-available-relocation-sites-in-case-of-demolition'
-    description: 'Information about available relocation sites in case of demolition or displacement.'
+    description: 'Your rights and where to get help if your family faces clearing or eviction.'

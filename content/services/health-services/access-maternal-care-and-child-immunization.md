@@ -1,6 +1,6 @@
 # Access Maternal Care & Child Immunization in Obando
 
-> Guidelines for prenatal care, post-natal checkups, family planning counseling, and the Expanded Program on Immunization (EPI) in the Municipality of Obando.
+> Prenatal and postnatal checkups, family planning counseling, and free childhood vaccines under the Expanded Program on Immunization (EPI) in Obando.
 
 ---
 

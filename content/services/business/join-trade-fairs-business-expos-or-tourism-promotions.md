@@ -1,88 +1,90 @@
-# Participate in Local Trade Fairs, Business Expos, and Tourism Promotion Activities in Obando
+# Join Local Trade Fairs, Business Expos, and Tourism Promotions in Obando
 
-> How local entrepreneurs, artisans, and aquaculture producers can showcase products and participate in municipal and provincial trade events.
+> How Obando entrepreneurs, artisans, and fishpond and aquaculture producers can show and sell their products at municipal and provincial trade events.
 
 ---
 
 ## Overview
 
-The **Municipality of Obando**, in collaboration with the **Bulacan Provincial Tourism and Cultural Affairs Office**, **Department of Trade and Industry (DTI) Bulacan Provincial Office**, and local civic organizations, regularly organizes and sponsors trade fairs, agricultural and seafood bazaars, and cultural exhibitions.
+The **Municipality of Obando** works with the **Bulacan Provincial Tourism and Cultural Affairs Office**, the **Department of Trade and Industry (DTI) Bulacan Provincial Office**, and local civic groups to organize and sponsor trade fairs, farm and seafood bazaars, and cultural exhibits.
 
-These events provide local Micro, Small, and Medium Enterprises (MSMEs), cooperative producers, handicraft makers, food processors, and aquaculture farmers with direct market access, buyer matching, and promotional exposure.
+These events give local micro, small, and medium enterprises (MSMEs), cooperatives, handicraft makers, food processors, and aquaculture farmers a direct way to reach buyers, meet business partners, and promote their products.
 
-Major annual platforms include:
+The main yearly events are:
 
-- **Obando Fertility Dance Festival Cultural Fair (May 17-19):** Attracts tens of thousands of pilgrims, cultural visitors, and tourists to the Sanctuary of San Pascual Baylon and Nuestra Señora de Salambao.
-- **Bulacan Singkaban Festival Trade Fair:** Provincial trade showcase held at the Malolos Capitol grounds each September, featuring Obando delegations.
-- **Negosyo Center Obando MSME Bazaars:** Periodic seasonal fairs featuring processed fishery products (tinapa, bagoong, dried fish), agricultural produce, and native crafts.
+- **Obando Fertility Dance Festival Cultural Fair (May 17–19):** Draws tens of thousands of pilgrims, cultural visitors, and tourists to the Sanctuary of San Pascual Baylon and Nuestra Señora de Salambao.
+- **Bulacan Singkaban Festival Trade Fair:** The provincial trade showcase at the Malolos Capitol grounds every September, with Obando delegations.
+- **Negosyo Center Obando MSME Bazaars:** Seasonal fairs featuring processed fish products (tinapa, bagoong, dried fish), farm produce, and native crafts.
 
 ---
 
-## Eligible Participants
-
-Participation is open to:
+## Who Can Join
 
 - **Registered Obando MSMEs:** Sole proprietorships, partnerships, or corporations with an active Obando Mayor's Permit.
-- **Aquaculture & Fisherfolk Associations:** Producers of fresh bangus, tilapia, crabs, and processed seafood delicacies.
-- **Food & Delicacy Processors:** Local producers of native sweets, pastillas, kakanin, and condiments complying with basic food hygiene standards.
-- **Handicraft & Artisan Creators:** Producers of religious souvenirs, fiesta keepsakes, woven goods, and upcycled items.
-- **LGU-Recognized Cooperatives and Women's Livelihood Groups:** Community associations endorsed by the Obando Municipal Social Welfare and Development Office (MSWDO) or Municipal Agriculture Office.
+- **Aquaculture and fisherfolk associations:** Producers of fresh bangus, tilapia, crabs, and processed seafood delicacies.
+- **Food and delicacy makers:** Local producers of native sweets, pastillas, kakanin, and condiments who meet basic food hygiene standards.
+- **Handicraft makers and artisans:** Makers of religious souvenirs, fiesta keepsakes, woven goods, and upcycled items.
+- **LGU-recognized cooperatives and women's livelihood groups:** Community associations endorsed by the Obando Municipal Social Welfare and Development Office (MSWDO) or the Municipal Agriculture Office.
 
 ---
 
-## Steps to Join a Trade Fair or Expo
+## How to Join a Trade Fair or Expo
 
-### Step 1: Inquire About the Municipal Trade Calendar
+:::steps
 
-Check upcoming trade fairs and booth allocation schedules through:
+### Check the trade fair calendar
 
-- **Municipal Tourism & Cultural Affairs Desk** (Obando Municipal Hall, Paliwas)
-- **DTI Negosyo Center Obando**
+Find out about upcoming fairs and booth schedules from:
+
+- The **Municipal Tourism and Cultural Affairs Desk** (Obando Municipal Hall, Paliwas)
+- The **DTI Negosyo Center Obando**
 - Official municipal notices and barangay bulletin boards
 
-### Step 2: Submit an Expression of Interest / Application
+### Send in your application
 
-Fill out the **MSME Trade Fair Participation Application Form** and submit the following documentary attachments:
+Fill out the **MSME Trade Fair Participation Application Form** and attach:
 
-1. Copy of valid government-issued ID of the business owner.
-2. DTI Certificate of Business Name Registration (or CDA Certificate for cooperatives).
-3. Current Obando Mayor's Business Permit or Barangay Livelihood Endorsement.
-4. Product Catalog or clear photographs of products intended for display, including retail price list.
-5. For food products: Proof of Sanitary Permit or FDA Certificate of Product Registration (CPR) / License to Operate (LTO) if commercially packaged.
+- A copy of the business owner's valid government-issued ID
+- Your DTI Certificate of Business Name Registration (or CDA Certificate for cooperatives)
+- Your current Obando Mayor's Business Permit or a Barangay Livelihood Endorsement
+- A product catalog or clear photos of the products you'll display, with a retail price list
+- For food products: your Sanitary Permit, or an FDA Certificate of Product Registration (CPR) / License to Operate (LTO) if the product is commercially packaged
 
-### Step 3: Screening and Curation
+### Go through screening
 
-The Municipal Screening Committee evaluates applicants based on:
+The Municipal Screening Committee reviews each application for:
 
-- **Product Authenticity & Quality:** Distinctive Obando craftsmanship or agricultural/aquaculture origin.
-- **Packaging & Labeling:** Clean, attractive packaging with clear expiry dates and ingredient declarations.
-- **Production Capacity:** Ability to maintain stock for the full duration of the event.
+- **Authenticity and quality:** Distinctive Obando craftsmanship or local farm and aquaculture origin
+- **Packaging and labels:** Clean, attractive packaging with clear expiry dates and ingredient lists
+- **Production capacity:** Enough stock to last the whole event
 
-### Step 4: Pre-Fair Briefing & Booth Assignment
+### Attend the briefing and get your booth
 
-Qualified exhibitors attend a mandatory orientation covering:
+Exhibitors who qualify attend a required orientation on:
 
-- Booth dimensions, ingress/egress schedules, electrical load allowances, and fire safety guidelines.
-- Zero single-use plastic policy and waste segregation rules (in compliance with Obando MENRO standards).
-- Digital payment readiness (cashless QR Ph, GCash, or Maya setups encouraged for visitor convenience).
+- Booth size, move-in and move-out schedules, electrical load limits, and fire safety
+- The zero single-use plastic policy and waste segregation rules, following Obando MENRO standards
+- Digital payments (cashless QR Ph, GCash, or Maya setups are encouraged for visitors' convenience)
 
-### Step 5: Post-Fair Reporting
+### Report your sales after the fair
 
-Exhibitors submit a brief post-event sales summary sheet to the Negosyo Center. This data helps the LGU assess economic impact and qualify participants for larger regional expos (such as the Central Luzon Trade Fair or Manila FAME).
+Send a short post-event sales summary to the Negosyo Center. The LGU uses it to measure the event's economic impact and to qualify exhibitors for bigger regional expos, such as the Central Luzon Trade Fair or Manila FAME.
+
+:::
 
 ---
 
-## Program Support and Incentives
+## Support for Exhibitors
 
-- **Subsidized or Free Booth Spaces:** Registered local MSMEs generally receive free or heavily subsidized booths for municipal-sponsored events.
-- **Packaging and Design Assistance:** Free consultations from DTI Bulacan for label redesign, nutritional labeling, and brand enhancement.
-- **Financial Literacy & Digital Marketing Seminars:** Free training sessions hosted by the Negosyo Center on bookkeeping, e-commerce, and social media marketing.
+- **Free or subsidized booths:** Registered local MSMEs usually get free or heavily subsidized booths at municipal-sponsored events.
+- **Packaging and design help:** Free consultations from DTI Bulacan on label redesign, nutrition labels, and branding.
+- **Financial literacy and digital marketing seminars:** Free Negosyo Center sessions on bookkeeping, e-commerce, and social media marketing.
 
 ---
 
 ## Contact and Inquiries
 
-- **Office:** Municipal Tourism & Information Office / DTI Negosyo Center Obando
+- **Office:** Municipal Tourism and Information Office / DTI Negosyo Center Obando
 - **Address:** Ground Floor, Obando Municipal Hall, J.P. Rizal St., Brgy. Paliwas, Obando, Bulacan 3021
-- **Office Hours:** Monday to Friday, 8:00 AM – 5:00 PM
-- **Emergency & Municipal Inquiries:** (02) 8292-2043
+- **Office hours:** Monday to Friday, 8:00 AM – 5:00 PM
+- **Emergency and municipal inquiries:** (02) 8292-2043

@@ -4,16 +4,16 @@
 pages:
   - name: "Apply for barangay clearance and mayor's business permits"
     slug: 'apply-for-barangay-clearance-and-mayors-business-permits'
-    description: "Step-by-step guide to applying for barangay clearance and mayor's business permits for your business."
+    description: "Register a new business, from your business name to your Mayor's Permit and BIR registration."
     
   - name: 'Renew permits and pay local business taxes'
     slug: 'renew-permits-and-pay-local-business-taxes'
-    description: 'Information about renewing business permits and paying local business taxes to your local government.'
+    description: 'Renew your business permit each year and pay your local business taxes at the BOSS.'
     
   - name: 'Rent stalls in public markets'
     slug: 'rent-stalls-in-public-markets'
-    description: 'How to rent stalls in local government public markets for your business.'
+    description: 'Apply for, lease, and run a stall at the Obando Public Market.'
     
   - name: 'Join trade fairs, business expos, or tourism promotions'
     slug: 'join-trade-fairs-business-expos-or-tourism-promotions'
-    description: 'Participate in local trade fairs, business expos, and tourism promotion activities.'
+    description: 'Show and sell your products at municipal and provincial trade fairs and expos.'

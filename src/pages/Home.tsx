@@ -296,7 +296,7 @@ export default function Home() {
                 <span className="block truncate text-xs font-semibold text-link">
                   {t(`home.barangays.kind.${b.classification.split(' ')[0]}`)}
                 </span>
-                <span className="block truncate font-display text-base font-semibold text-ink">
+                <span className="block font-display text-base font-semibold leading-snug text-ink [overflow-wrap:anywhere]">
                   {b.name}
                 </span>
                 <span className="mt-1 block truncate text-xs text-muted">

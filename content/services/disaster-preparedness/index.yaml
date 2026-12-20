@@ -4,12 +4,12 @@
 pages:
   - name: 'Join disaster drills and evacuation planning'
     slug: 'join-disaster-drills-and-evacuation-planning'
-    description: 'Information about participating in disaster drills and evacuation planning activities.'
+    description: 'Join community drills for storm surges, river flooding, and earthquakes run by the MDRRMO.'
     
   - name: 'Learn about emergency response procedures and evacuation routes'
     slug: 'learn-about-emergency-response-procedures-and-evacuation-routes'
-    description: 'Details about emergency response procedures and evacuation routes in your area.'
+    description: 'Find your evacuation center, learn the flood warning levels, and know who to call.'
     
   - name: 'Access disaster preparedness information and early warning systems'
     slug: 'access-disaster-preparedness-information-and-early-warning-systems'
-    description: 'How to access disaster preparedness information and early warning systems.'
+    description: 'Tide forecasts, PAGASA bulletins, river gauges, and siren warnings from the MDRRMO.'

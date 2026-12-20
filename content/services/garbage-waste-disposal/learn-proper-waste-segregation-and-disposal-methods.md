@@ -1,73 +1,97 @@
 # Guidelines for Proper Waste Segregation and Disposal in Obando
 
-> Household, commercial, and aquaculture waste management rules under Republic Act 9003 and the Obando Solid Waste Management Code.
+> How to sort and dispose of household, business, and aquaculture waste under Republic Act 9003 and the Obando Solid Waste Management Code.
 
 ---
 
 ## Overview
 
-In coastal and low-lying communities like the **Municipality of Obando**, improper waste disposal poses a direct threat to public health and safety. Loose plastic waste, uncollected garbage, and discarded refuse choke drainage waterways, clog tidal gates, aggravate seasonal flooding, and harm fishpond ecosystems in the Obando River and Manila Bay estuaries.
+In a coastal, low-lying town like **Obando**, garbage that isn't disposed of properly is a direct threat to public health and safety. Loose plastic, uncollected garbage, and other trash choke drainage waterways, clog tidal gates, worsen seasonal flooding, and harm fishponds in the Obando River and Manila Bay estuaries.
 
-Under **Republic Act 9003 (Ecological Solid Waste Management Act)** and the **Obando Municipal Solid Waste Management Ordinance**, all households, commercial establishments, institutions, and fishpond operators are legally mandated to practice segregation at source.
-
----
-
-## The Four Standard Waste Categories
-
-Every residence and business must maintain clearly labeled, separate containers:
-
-```
-┌─────────────────┐   ┌─────────────────┐   ┌─────────────────┐   ┌─────────────────┐
-│  BIODEGRADABLE  │   │   RECYCLABLE    │   │    RESIDUAL     │   │SPECIAL/HAZARDOUS│
-│ (Nabubulok)     │   │ (Naireresiklo)  │   │(Di-nabubulok)   │   │(Mapanganib)     │
-│                 │   │                 │   │                 │   │                 │
-│ • Food scraps   │   │ • Plastic bottle│   │ • Used diapers  │   │ • Batteries     │
-│ • Fish entrails │   │ • Cardboard/box │   │ • Sachet packs  │   │ • Fluorescent   │
-│ • Fruit peels   │   │ • Aluminum cans │   │ • Worn slippers │   │ • Expired meds  │
-│ • Garden waste  │   │ • Glass bottles │   │ • Candy wrapper │   │ • Paints/solv   │
-└─────────────────┘   └─────────────────┘   └─────────────────┘   └─────────────────┘
-```
-
-### 1. Biodegradable (Nabubulok)
-
-- **Items:** Leftover food, rice, vegetable and fruit peelings, fish entrails and scales from household prep, eggshells, garden leaves, coffee grounds.
-- **Disposal:** Keep in covered green receptacles or biodegradable bags. Where yard space permits, residents are encouraged to practice home backyard composting or pit composting. Can also be surrendered to Barangay MRFs with organic composting pits.
-
-### 2. Recyclable (Naireresiklo)
-
-- **Items:** Clean plastic PET beverage bottles, milk jugs, tin and aluminum cans, glass bottles and jars, cardboard boxes, newspapers, old books, scrap iron/copper/aluminum.
-- **Preparation:** Rinse containers with used greywater to remove sweet residue and food smell; dry and flatten boxes to conserve space.
-- **Disposal:** Drop off at the **Barangay Materials Recovery Facility (MRF)** or sell directly to accredited community junk shops.
-
-### 3. Residual Waste (Di-Nabubulok na Walang Halagang Pang-ekonomiya)
-
-- **Items:** Single-use plastic sachets (shampoo, coffee, seasoning packets), snack wrappers, worn-out rubber or leather footwear, sanitary napkins, used disposable baby and adult diapers, styrofoam food containers, broken ceramics.
-- **Disposal:** Place in durable black trash bags, securely tied. Hand over to the municipal compactor truck on scheduled residual waste collection days.
-
-### 4. Special and Household Hazardous Waste (Mapanganib)
-
-- **Items:** Spent dry cell and lead-acid batteries, fluorescent lamp tubes (CFL/tubes containing mercury), empty paint cans, pesticide bottles, motor oil containers, electronic scrap (busted mobile phones, chargers, appliances), expired pharmaceutical drugs.
-- **Disposal:** **Never mix with everyday household trash.** Store separately in a sturdy box and turn over to scheduled Barangay Hazardous/E-Waste Collection Drives or coordinate directly with Obando MENRO.
+Under **Republic Act 9003 (Ecological Solid Waste Management Act)** and the **Obando Municipal Solid Waste Management Ordinance**, every household, business, institution, and fishpond operator must sort waste at the source.
 
 ---
 
-## Prohibited Acts and Violations
+## The Four Types of Waste
 
-The following practices are strictly unlawful in the Municipality of Obando:
+Keep a separate, clearly labeled container for each type, at home or at your business:
 
-- **Open Burning ("Pagsisiga"):** Burning leaves, plastics, paper, tires, or refuse in yards, streets, or dikes is strictly prohibited by RA 9003 and Republic Act 8749 (Philippine Clean Air Act). It releases toxic dioxins, harms neighbors with asthma, and presents a severe fire hazard in dense communities.
-- **Dumping in Waterways and Fishponds:** Discarding trash into riverbanks, canals, estuarine dikes, mangroves, or Manila Bay is penalized with heavy fines, community service, and police citation.
-- **Bringing Garbage Out Off-Schedule:** Leaving trash bags on sidewalks or dikes outside of designated collection hours. High tides and stray animals will scatter the bags, creating sanitary hazards.
+:::cards
+
+### Biodegradable (Nabubulok)
+
+- Food scraps
+- Fish entrails
+- Fruit peels
+- Garden waste
+
+### Recyclable (Naireresiklo)
+
+- Plastic bottles
+- Cardboard boxes
+- Aluminum cans
+- Glass bottles
+
+### Residual (Di-nabubulok)
+
+- Used diapers
+- Sachet packs
+- Worn slippers
+- Candy wrappers
+
+### Special and hazardous (Mapanganib)
+
+- Batteries
+- Fluorescent lamps
+- Expired medicines
+- Paints and solvents
+
+:::
 
 ---
 
-## Penalties for Non-Compliance
+## How to Handle Each Type
 
-Pursuant to municipal ordinances:
+### Biodegradable (Nabubulok)
 
-- **First Offense:** Reprimand, mandatory attendance in a 2-hour solid waste management seminar, or fine of ₱500.
-- **Second Offense:** Fine of ₱1,000 and/or 1 to 3 days of mandatory community service (drainage canal cleaning or street sweeping).
-- **Third and Subsequent Offenses:** Fine of up to ₱2,500 and/or imprisonment of 1 to 30 days, or revocation of Mayor's Business Permit for commercial establishments.
+- **What goes here:** leftover food and rice, vegetable and fruit peelings, fish entrails and scales from cooking at home, eggshells, garden leaves, and coffee grounds.
+- **How to dispose of it:** Keep it in a covered green container or a biodegradable bag. If you have yard space, try backyard or pit composting. You can also bring it to a Barangay Materials Recovery Facility (MRF) that has an organic composting pit.
+
+### Recyclable (Naireresiklo)
+
+- **What goes here:** clean plastic (PET) drink bottles, milk jugs, tin and aluminum cans, glass bottles and jars, cardboard boxes, newspapers, old books, and scrap iron, copper, or aluminum.
+- **How to prepare it:** Rinse containers with used washing water (greywater) to remove sticky residue and food smells. Dry and flatten boxes to save space.
+- **How to dispose of it:** Drop it off at your **Barangay Materials Recovery Facility (MRF)** or sell it directly to an accredited community junk shop.
+
+### Residual (Di-Nabubulok na Walang Halagang Pang-ekonomiya)
+
+- **What goes here:** single-use plastic sachets (shampoo, coffee, seasoning), snack wrappers, worn-out rubber or leather footwear, sanitary napkins, used disposable baby and adult diapers, styrofoam food containers, and broken ceramics.
+- **How to dispose of it:** Put it in a sturdy black trash bag and tie it securely. Hand it to the municipal compactor truck on scheduled residual waste collection days.
+
+### Special and Household Hazardous Waste (Mapanganib)
+
+- **What goes here:** used dry-cell and lead-acid batteries, fluorescent tubes and compact fluorescent lamps (CFLs) that contain mercury, empty paint cans, pesticide bottles, motor oil containers, electronic scrap (broken mobile phones, chargers, appliances), and expired medicines.
+- **How to dispose of it:** **Never mix it with everyday household trash.** Store it separately in a sturdy box and hand it over during a scheduled Barangay Hazardous/E-Waste Collection Drive, or arrange disposal directly with the Obando Municipal Environment and Natural Resources Office (MENRO).
+
+---
+
+## What Is Not Allowed
+
+These practices are illegal in Obando:
+
+- **Open burning ("pagsisiga"):** Burning leaves, plastic, paper, tires, or other trash in yards, streets, or on dikes is prohibited by RA 9003 and Republic Act 8749 (Philippine Clean Air Act). It releases toxic dioxins, harms neighbors with asthma, and is a serious fire hazard in crowded neighborhoods.
+- **Dumping in waterways and fishponds:** Throwing trash onto riverbanks or into canals, estuarine dikes, mangroves, or Manila Bay is punished with heavy fines, community service, and a police citation.
+- **Putting garbage out off-schedule:** Don't leave trash bags on sidewalks or dikes outside collection hours. High tides and stray animals scatter the bags and create sanitation hazards.
+
+---
+
+## Penalties
+
+Under municipal ordinances:
+
+- **First offense:** a reprimand, a required 2-hour solid waste management seminar, or a ₱500 fine.
+- **Second offense:** a ₱1,000 fine and/or 1 to 3 days of required community service (cleaning drainage canals or sweeping streets).
+- **Third and later offenses:** a fine of up to ₱2,500 and/or 1 to 30 days in jail. Businesses may have their Mayor's Business Permit revoked.
 
 ---
 
@@ -75,5 +99,5 @@ Pursuant to municipal ordinances:
 
 - **Office:** Obando Municipal Environment and Natural Resources Office (MENRO)
 - **Location:** Ground Floor, Obando Municipal Hall, Brgy. Paliwas, Obando, Bulacan 3021
-- **Service Line:** (02) 8292-2043
-- **Report Environmental Violations:** (02) 8292-2043 (MENRO) / (02) 8292-2043 (PNP)
+- **MENRO service line (including reports of violations):** (02) 8292-2043
+- **Police:** You can also report environmental violations to the Obando Municipal Police Station (Philippine National Police, PNP).

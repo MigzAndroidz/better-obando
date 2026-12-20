@@ -1,6 +1,6 @@
 # Community Health Programs: Nutrition, Dengue Control, and TB Treatment in Obando
 
-> Public health initiatives, community nutrition monitoring, TB-DOTS cure program, and mosquito control measures implemented by the Obando Municipal Health Office.
+> Community nutrition monitoring, the TB-DOTS treatment program, and mosquito and dengue control from the Obando Municipal Health Office.
 
 ---
 

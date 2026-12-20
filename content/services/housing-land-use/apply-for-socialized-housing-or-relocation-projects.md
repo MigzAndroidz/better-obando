@@ -1,82 +1,85 @@
 # Apply for Socialized Housing and Relocation Programs in Obando
 
-> Housing beneficiary profiling, National Housing Authority (NHA) resettlement, and socialized housing programs in the Municipality of Obando.
+> How to get profiled as a housing beneficiary and apply for National Housing Authority (NHA) resettlement and socialized housing programs in Obando.
 
 ---
 
 ## Overview
 
-Due to its estuarine river geography and high risk of tidal storm surges, the **Municipality of Obando**, through the **Local Housing Board (LHB)**, the **Municipal Social Welfare and Development Office (MSWDO)**, and the **Municipal Planning and Development Office (MPDO)**, actively coordinates socialized housing programs and safe relocation initiatives for informal settler families (ISFs) living along danger zones.
+Obando sits on river estuaries and is often hit by tidal storm surges, and many informal settler families (ISFs) live in danger zones along its rivers and dikes. The **Municipality of Obando** helps these families move to safe, permanent homes through the **Local Housing Board (LHB)**, the **Municipal Social Welfare and Development Office (MSWDO)**, and the **Municipal Planning and Development Office (MPDO)**.
 
-In partnership with the **National Housing Authority (NHA)**, the **Department of Human Settlements and Urban Development (DHSUD)**, and national socialized housing initiatives (such as the 4PH - Pambansang Pabahay para sa Pilipino Program), the LGU facilitates secure, permanent housing with basic utilities for vulnerable Obando residents.
-
----
-
-## Priority Beneficiary Categories
-
-Under Republic Act 7279 (Urban Development and Housing Act of 1992):
-
-- **Families in Danger Zones:** Households residing along riverbank easements (within the 3-meter to 10-meter river legal easement), estuarine dikes, and floodway channels of the Obando and Binuangan rivers.
-- **Displaced Families by Infrastructure Projects:** Families affected by government flood control dike construction, bridge expansions, or river dredging operations.
-- **Low-Income and Indigent Families:** Bona fide residents living in rented, makeshift, or shared dwellings with no legal land tenure or real property registered in their name.
+The municipality works with the **National Housing Authority (NHA)**, the **Department of Human Settlements and Urban Development (DHSUD)**, and national socialized housing programs such as the **Pambansang Pabahay para sa Pilipino (4PH) Program**. Together they help vulnerable Obando residents get secure, permanent housing with basic utilities.
 
 ---
 
-## Qualification Criteria for Socialized Housing
+## Who Gets Priority
 
-To qualify for municipal socialized housing or resettlement endorsement:
+Under Republic Act 7279 (Urban Development and Housing Act of 1992), these families come first:
 
-1. Must be a Filipino citizen of legal age (or head of family).
-2. Must be a bona fide resident of the Municipality of Obando, Bulacan (proven through census tagging, barangay residency, or voter's record).
-3. Must **not** own any other residential land or housing unit anywhere in the Philippines.
-4. Must **not** be a professional squatter or member of a squatting syndicate (as defined by law).
-5. Must have a monthly family income within the statutory low-income housing threshold.
+- **Families in danger zones:** households living along riverbank easements (within the 3-meter to 10-meter legal river easement), estuarine dikes, and floodway channels of the Obando and Binuangan rivers.
+- **Families displaced by infrastructure projects:** families affected by government flood-control dike construction, bridge expansion, or river dredging.
+- **Low-income and indigent families:** people who actually live in Obando in rented, makeshift, or shared homes, with no legal land tenure and no real property registered in their name.
 
 ---
 
-## Documentary Requirements
+## Who Qualifies
 
-Prepare two (2) sets of the following documents:
+To be endorsed by the municipality for socialized housing or resettlement:
 
-- [ ] Accomplished **Socialized Housing Beneficiary Application Form**.
-- [ ] Copy of valid government ID of applicant and spouse.
-- [ ] **Barangay Certificate of Residency & Indigency** confirming actual duration of residence and lack of real property ownership.
-- [ ] Copy of **PSA Marriage Certificate** (if married) or PSA Birth Certificates of dependent children.
-- [ ] Proof of income: Certificate of Employment with compensation, latest ITR, or Barangay Certificate of Low Income / Self-Employment (e.g., fisherfolk, tricycle driver, vendor).
-- [ ] **Official Tagging / Census Slip** issued during LGU / NHA household surveys along danger zones (if applicable).
-- [ ] Sworn Affidavit of Non-Land Ownership executed before a notary public.
+- You are a Filipino citizen of legal age, or the head of your family.
+- You actually live in Obando, Bulacan, as shown by census tagging, barangay residency records, or your voter's record.
+- You do **not** own any other residential land or housing unit anywhere in the Philippines.
+- You are **not** a professional squatter or a member of a squatting syndicate, as defined by law.
+- Your monthly family income is within the low-income limit for socialized housing set by law.
 
 ---
 
-## Application and Verification Flow
+## What to Bring
 
-```
-[Step 1: Census Tagging & Beneficiary Profiling]
-LGU Local Housing Board conducts tagging and socio-economic survey in target barangays.
-Eligible household heads receive official tagging stencils and control numbers.
-       ↓
-[Step 2: Document Submission & Social Case Intake]
-Applicant submits documentary packet to the MSWDO / Local Housing Desk in Paliwas.
-A registered social worker evaluates family needs and verifies eligibility.
-       ↓
-[Step 3: Verification with Registry of Deeds (RD)]
-Verification conducted to confirm applicant does not hold titled property in Bulacan or Metro Manila.
-       ↓
-[Step 4: Housing Pre-Qualification & Site Matching]
-Qualified beneficiaries are pre-screened for available NHA relocation communities
-or national socialized housing development projects in Bulacan.
-       ↓
-[Step 5: Pre-Relocation Orientation & Awarding]
-Beneficiaries attend mandatory social preparation and financial literacy seminars
-prior to signing housing amortizations and receiving unit keys.
-```
+Prepare **two sets** of these documents:
+
+- [ ] Completed **Socialized Housing Beneficiary Application Form**
+- [ ] Copy of a valid government ID for you and your spouse
+- [ ] **Barangay Certificate of Residency & Indigency** confirming how long you have actually lived there and that you own no real property
+- [ ] Copy of your **PSA Marriage Certificate** (if married) or the PSA Birth Certificates of your dependent children (PSA is the Philippine Statistics Authority)
+- [ ] Proof of income: a Certificate of Employment showing your pay, your latest Income Tax Return (ITR), or a Barangay Certificate of Low Income / Self-Employment (for example, if you are a fisherfolk, tricycle driver, or vendor)
+- [ ] **Official Tagging / Census Slip** from a municipal or NHA household survey in a danger zone (if you have one)
+- [ ] Sworn **Affidavit of Non-Land Ownership**, signed before a notary public
 
 ---
 
-## Housing Desk Information
+## How to Apply
+
+:::steps
+
+### Get tagged and profiled in your barangay
+
+The Local Housing Board runs census tagging and a socio-economic survey in target barangays. If your household is eligible, the household head receives an official tagging stencil and a control number.
+
+### Submit your documents
+
+Bring your documents to the MSWDO / Local Housing Desk in Paliwas. A registered social worker reviews your family's needs and confirms that you are eligible.
+
+### Property check with the Registry of Deeds
+
+The office checks with the Registry of Deeds (RD) to confirm that you don't hold titled property in Bulacan or Metro Manila.
+
+### Pre-qualification and site matching
+
+If you qualify, you are pre-screened for available NHA relocation communities or national socialized housing projects in Bulacan.
+
+### Attend orientation and receive your unit
+
+Before you sign your housing amortization and receive your unit keys, you must attend the required social preparation and financial literacy seminars.
+
+:::
+
+---
+
+## Housing Desk
 
 - **Office:** Local Housing Board / Municipal Planning and Development Office (MPDO)
-- **Co-Lead:** Municipal Social Welfare and Development Office (MSWDO)
+- **Co-lead:** Municipal Social Welfare and Development Office (MSWDO)
 - **Location:** Obando Municipal Hall, J.P. Rizal St., Brgy. Paliwas, Obando, Bulacan 3021
-- **Service Hours:** Monday to Friday, 8:00 AM – 5:00 PM
-- **Municipal Trunkline:** (02) 8292-2043
+- **Office hours:** Monday to Friday, 8:00 AM – 5:00 PM
+- **Municipal trunkline:** (02) 8292-2043
