@@ -588,14 +588,16 @@ export default function Barangays() {
                           className="mt-0.5 h-3.5 w-3.5 shrink-0 text-link"
                           aria-hidden
                         />
-                        <span className="truncate">{barangay.hallAddress}</span>
+                        <span className="min-w-0 [overflow-wrap:anywhere]">
+                          {barangay.hallAddress}
+                        </span>
                       </li>
                       <li className="flex items-start gap-2">
                         <Shield
                           className="mt-0.5 h-3.5 w-3.5 shrink-0 text-link"
                           aria-hidden
                         />
-                        <span className="truncate">
+                        <span className="min-w-0 [overflow-wrap:anywhere]">
                           {pick({ en: 'Evacuation:', fil: 'Evacuation:' })}{' '}
                           {barangay.evacuationCenter}
                         </span>
