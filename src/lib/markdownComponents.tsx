@@ -66,8 +66,12 @@ export function createMarkdownComponents(theme: TypographyTheme): Components {
     ),
     input: ({ type, checked }: Props<'input'>) =>
       type === 'checkbox' ? (
-        <span className={c.checkbox} aria-hidden="true">
-          {checked && <Check className="h-3.5 w-3.5" strokeWidth={3} />}
+        <span
+          className={c.checkbox}
+          data-checked={checked ? 'true' : undefined}
+          aria-hidden="true"
+        >
+          <Check className="h-3.5 w-3.5" strokeWidth={3} />
         </span>
       ) : null,
     blockquote: styled('blockquote', c.blockquote),

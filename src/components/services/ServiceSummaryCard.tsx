@@ -14,10 +14,12 @@ import {
   ExternalLink,
   Phone,
   MapPin,
-  FileCheck,
+  ClipboardList,
+  type LucideIcon,
 } from 'lucide-react';
 
 const COPY = {
+  glance: { en: 'At a glance', fil: 'Sa isang tingin' },
   kicker: {
     en: "Citizen's Charter summary",
     fil: "Buod mula sa Citizen's Charter",
@@ -25,6 +27,7 @@ const COPY = {
   fallbackTitle: { en: 'Service summary', fil: 'Buod ng serbisyo' },
   section: { en: 'Section', fil: 'Seksiyon' },
   office: { en: 'Office in charge', fil: 'Opisinang namamahala' },
+  where: { en: 'Where to go', fil: 'Saan pupunta' },
   time: { en: 'Processing time', fil: 'Tagal ng proseso' },
   fee: { en: 'Fee', fil: 'Bayad' },
   receipt: {
@@ -58,6 +61,40 @@ const STATUS: Record<VerificationStatus, Bi> = {
   'NOT YET VERIFIED': { en: 'Not yet verified', fil: 'Hindi pa beripikado' },
 };
 
+function Fact({
+  icon: Icon,
+  label,
+  children,
+  note,
+}: {
+  icon: LucideIcon;
+  label: string;
+  children: React.ReactNode;
+  note?: React.ReactNode;
+}) {
+  return (
+    <div className="flex min-w-0 gap-3 p-4 sm:p-5">
+      <span
+        className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-royal-soft text-royal"
+        aria-hidden
+      >
+        <Icon className="h-[1.125rem] w-[1.125rem]" />
+      </span>
+      <div className="min-w-0">
+        <dt className="text-xs font-semibold uppercase tracking-wider text-muted">
+          {label}
+        </dt>
+        <dd className="mt-0.5 text-sm font-bold leading-snug text-ink [overflow-wrap:anywhere]">
+          {children}
+        </dd>
+        {note && (
+          <dd className="mt-1 text-xs leading-snug text-muted">{note}</dd>
+        )}
+      </div>
+    </div>
+  );
+}
+
 interface ServiceSummaryCardProps {
   metadata: ServiceMetadata;
 }
@@ -70,144 +107,121 @@ export const ServiceSummaryCard: React.FC<ServiceSummaryCardProps> = ({
   const status = STATUS[metadata.verificationStatus];
 
   return (
-    <div className="mb-8 rounded-2xl border border-net bg-foam p-5 sm:p-7 shadow-sm transition-all hover:border-lagoon">
-      {/* Top Header Row: Category / ARTA Label and Verification Badge */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-5 border-b border-net">
-        <div className="flex items-center gap-2.5">
-          <div className="p-2 rounded-xl bg-shore text-link">
-            <FileCheck className="h-5 w-5" />
-          </div>
-          <div>
-            <span className="text-[11px] font-bold uppercase tracking-wider text-link block">
-              {pick(COPY.kicker)}
-            </span>
-            <h3 className="text-sm font-bold text-ink">
+    <section
+      aria-label={pick(COPY.glance)}
+      className="mb-8 overflow-hidden rounded-2xl border border-line bg-surface shadow-sm"
+    >
+      <div className="h-1 bg-sun" aria-hidden />
+      <div className="flex flex-col gap-3 border-b border-line px-4 py-4 sm:flex-row sm:items-center sm:justify-between sm:px-6">
+        <div className="flex min-w-0 items-start gap-3">
+          <span
+            className="icon-tile icon-tile-sun h-10 w-10 rounded-lg"
+            aria-hidden
+          >
+            <ClipboardList className="h-5 w-5" />
+          </span>
+          <div className="min-w-0">
+            <p className="text-xs font-bold uppercase tracking-wider text-royal">
+              {pick(COPY.glance)}
+              <span className="font-semibold text-muted">
+                {' · '}
+                {pick(COPY.kicker)}
+              </span>
+            </p>
+            <h2 className="mt-0.5 font-display text-base font-bold leading-snug text-ink sm:text-lg">
               {metadata.officialTitle || pick(COPY.fallbackTitle)}
-            </h3>
+            </h2>
           </div>
         </div>
 
-        <div className="flex items-center gap-2">
+        <div className="flex shrink-0 flex-wrap items-center gap-2">
           <span
-            className={`inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold border ${
+            className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-semibold ${
               isVerified
-                ? 'bg-emerald-50 text-emerald-800 border-emerald-200'
-                : 'bg-amber-50 text-amber-800 border-amber-200'
+                ? 'border-emerald-200 bg-emerald-50 text-emerald-800'
+                : 'chip-wait border-sun'
             }`}
           >
             {isVerified ? (
-              <CheckCircle className="h-3.5 w-3.5 text-emerald-600" />
+              <CheckCircle className="h-3.5 w-3.5 text-emerald-700" />
             ) : (
-              <AlertCircle className="h-3.5 w-3.5 text-amber-600" />
+              <AlertCircle className="h-3.5 w-3.5 text-sun-ink" />
             )}
             {status ? pick(status) : metadata.verificationStatus}
           </span>
           {metadata.charterSection && (
-            <span className="text-xs font-mono text-muted bg-shore px-2.5 py-1 rounded-md hidden sm:inline-block">
+            <span className="rounded-md border border-line bg-subtle px-2.5 py-1 font-mono text-xs text-muted">
               {pick(COPY.section)} {metadata.charterSection}
             </span>
           )}
         </div>
       </div>
 
-      {/* 4-Box Key Metrics Grid */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 py-5">
-        {/* Office & Location */}
-        <div className="rounded-xl bg-shore p-4 border border-net flex flex-col justify-between">
-          <div>
-            <div className="flex items-center gap-1.5 text-xs font-semibold text-muted uppercase tracking-wider mb-1.5">
-              <Building2 className="h-4 w-4 text-link shrink-0" />
-              {pick(COPY.office)}
-            </div>
-            <p className="text-sm font-bold text-ink leading-snug">
-              {metadata.responsibleOffice}
-            </p>
-          </div>
-          <div className="mt-3 pt-2.5 border-t border-net/60 text-xs text-muted space-y-1">
-            <div className="flex items-start gap-1.5">
-              <MapPin className="h-3.5 w-3.5 text-link shrink-0 mt-0.5" />
-              <span>{metadata.officeLocation}</span>
-            </div>
-            {metadata.hotline && (
-              <div className="flex items-center gap-1.5">
-                <Phone className="h-3.5 w-3.5 text-link shrink-0" />
-                <span className="font-mono text-[11px] font-medium text-link">
-                  {metadata.hotline}
-                </span>
-              </div>
-            )}
-          </div>
-        </div>
-
-        {/* Statutory Processing Time */}
-        <div className="rounded-xl bg-shore p-4 border border-net flex flex-col justify-between">
-          <div>
-            <div className="flex items-center gap-1.5 text-xs font-semibold text-muted uppercase tracking-wider mb-1.5">
-              <Clock className="h-4 w-4 text-link shrink-0" />
-              {pick(COPY.time)}
-            </div>
-            <p className="text-sm font-bold text-ink leading-snug">
-              {metadata.processingTime}
-            </p>
-          </div>
-          <div className="mt-3 pt-2.5 border-t border-net/60">
-            <span className="inline-block text-[11px] font-semibold text-link bg-shore px-2 py-0.5 rounded-md">
+      <dl className="grid grid-cols-1 divide-y divide-line border-b border-line sm:grid-cols-3 sm:divide-x sm:divide-y-0">
+        <Fact icon={Coins} label={pick(COPY.fee)} note={pick(COPY.receipt)}>
+          {metadata.officialFee}
+        </Fact>
+        <Fact
+          icon={Clock}
+          label={pick(COPY.time)}
+          note={
+            <span className="inline-block rounded bg-royal-soft px-1.5 py-0.5 font-semibold text-royal">
               {metadata.transactionType}
             </span>
-          </div>
-        </div>
+          }
+        >
+          {metadata.processingTime}
+        </Fact>
+        <Fact icon={Building2} label={pick(COPY.office)}>
+          {metadata.responsibleOffice}
+        </Fact>
+      </dl>
 
-        {/* Official Fee */}
-        <div className="rounded-xl bg-shore p-4 border border-net flex flex-col justify-between">
-          <div>
-            <div className="flex items-center gap-1.5 text-xs font-semibold text-muted uppercase tracking-wider mb-1.5">
-              <Coins className="h-4 w-4 text-amber-600 shrink-0" />
-              {pick(COPY.fee)}
-            </div>
-            <p className="text-sm font-bold text-ink leading-snug">
-              {metadata.officialFee}
+      <div className="grid gap-4 bg-canvas px-4 py-4 text-sm sm:grid-cols-2 sm:px-6">
+        <div className="min-w-0">
+          <p className="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-muted">
+            <MapPin className="h-3.5 w-3.5 text-royal" aria-hidden />
+            {pick(COPY.where)}
+          </p>
+          <p className="mt-1 text-ink">{metadata.officeLocation}</p>
+          {metadata.hotline && (
+            <p className="mt-1 flex items-start gap-1.5 font-semibold tabular-nums text-link">
+              <Phone className="mt-0.5 h-3.5 w-3.5 shrink-0" aria-hidden />
+              {metadata.hotline}
             </p>
-          </div>
-          <div className="mt-3 pt-2.5 border-t border-net/60 text-[11px] text-muted">
-            {pick(COPY.receipt)}
-          </div>
+          )}
         </div>
-
-        {/* Legal & Regulatory Basis */}
-        <div className="rounded-xl bg-shore p-4 border border-net flex flex-col justify-between">
-          <div>
-            <div className="flex items-center gap-1.5 text-xs font-semibold text-muted uppercase tracking-wider mb-1.5">
-              <Scale className="h-4 w-4 text-link shrink-0" />
-              {pick(COPY.legal)}
-            </div>
-            <p className="text-xs font-medium text-ink leading-relaxed">
-              {metadata.legalBasis}
-            </p>
-          </div>
+        <div className="min-w-0">
+          <p className="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-muted">
+            <Scale className="h-3.5 w-3.5 text-royal" aria-hidden />
+            {pick(COPY.legal)}
+          </p>
+          <p className="mt-1 text-ink [overflow-wrap:anywhere]">
+            {metadata.legalBasis}
+          </p>
           {metadata.sourceUrl && (
-            <div className="mt-3 pt-2.5 border-t border-net/60">
-              <a
-                href={metadata.sourceUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1 text-xs font-semibold text-link hover:text-link hover:underline"
-              >
-                <span>{metadata.sourceName || pick(COPY.source)}</span>
-                <ExternalLink className="h-3 w-3" />
-              </a>
-            </div>
+            <a
+              href={metadata.sourceUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-1 inline-flex items-center gap-1 font-semibold text-link hover:underline"
+            >
+              <span>{metadata.sourceName || pick(COPY.source)}</span>
+              <ExternalLink className="h-3.5 w-3.5" aria-hidden />
+            </a>
           )}
         </div>
       </div>
 
-      {/* Footer Audit Trail Notice */}
-      <div className="pt-3 border-t border-net flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2 text-[11px] text-muted">
-        <div>
+      <div className="flex flex-col items-start justify-between gap-1 border-t border-line px-4 py-3 text-xs text-muted sm:flex-row sm:items-center sm:px-6">
+        <p>
           {pick(COPY.checked)}{' '}
-          <strong className="text-muted">{metadata.lastVerified}</strong>
-        </div>
-        <div>{pick(COPY.law)}</div>
+          <strong className="font-semibold text-ink">
+            {metadata.lastVerified}
+          </strong>
+        </p>
+        <p>{pick(COPY.law)}</p>
       </div>
-    </div>
+    </section>
   );
 };
