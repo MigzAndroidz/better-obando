@@ -6,17 +6,17 @@
 
 ## Overview
 
-Access to clean, safe, and potable drinking water is essential for public health. In the **Municipality of Obando**, piped potable water distribution is primarily serviced by **Maynilad Water Services** (West Zone concessionaire) across mainland barangays, complemented by **Barangay Level II Water Systems** (communal faucets) and deep-well public tap stands in outlying coastal and island settlements like **Brgy. Binuangan** and **Brgy. Salambao**.
+In **Obando**, most mainland barangays get piped drinking water from **Maynilad Water Services**, the West Zone concessionaire. Coastal and island communities such as **Brgy. Binuangan** and **Brgy. Salambao** rely on **Barangay Level II Water Systems** (communal faucets) and deep-well public tap stands.
 
-The **Municipal Health Office (RHU Sanitation Division)** and the **Municipal Engineering Office (MEO)** monitor drinking water quality, bacteriological safety, and communal water infrastructure across the town.
+The **Municipal Health Office (RHU Sanitation Division)** and the **Municipal Engineering Office (MEO)** check drinking water quality and bacteriological safety, and look after communal water facilities across the town.
 
 ---
 
-## 1. Applying for a New Piped Water Connection (Maynilad)
+## Applying for a New Piped Water Connection (Maynilad)
 
-Residents in mainland Obando barangays (Paliwas, Panghulo, Catanghalan, Paco, Lawa, San Pascual, Tawiran, Hulo, Pag-asa) can apply for individual residential water service:
+Residents in mainland Obando barangays (Paliwas, Panghulo, Catanghalan, Paco, Lawa, San Pascual, Tawiran, Hulo, Pag-asa) can apply for their own household water connection.
 
-### Documentary Requirements:
+### What to bring
 
 - [ ] Duly accomplished **Maynilad Water Service Application Form**.
 - [ ] Proof of Ownership or Right of Occupancy:
@@ -26,18 +26,33 @@ Residents in mainland Obando barangays (Paliwas, Panghulo, Catanghalan, Paco, La
 - [ ] **Excavation Permit** issued by the Obando Municipal Engineering Office (if installation requires cutting concrete road pavement or sidewalk).
 - [ ] Two (2) valid government-issued IDs of the applicant.
 
-### Application Procedure:
+### How to apply
 
-1. Visit the nearest Maynilad Business Area Office or apply online via the Maynilad portal.
-2. An engineering technician conducts a line inspection to determine mainline proximity, water pressure, and excavation needs.
-3. Pay connection fees and meter deposit.
-4. Meter installation and water service activation typically completed within 7 to 10 working days after permit approval.
+:::steps
+
+### Apply with Maynilad
+
+Visit the nearest Maynilad Business Area Office, or apply online through the Maynilad portal.
+
+### Wait for the line inspection
+
+An engineering technician inspects your line to check how close the main line is, the water pressure, and whether any digging is needed.
+
+### Pay the connection fee and meter deposit
+
+Settle the connection fees and the meter deposit.
+
+### Get your meter installed
+
+Your meter is usually installed and your water turned on within 7 to 10 working days after your permit is approved.
+
+:::
 
 ---
 
-## 2. Communal Water Tap Stands & Deep-Well Access in Coastal Areas
+## Communal Tap Stands and Deep Wells in Coastal Areas
 
-In coastal island communities (such as Binuangan and Salambao) where deep saline groundwater is brackish and piped mainland connections are geographically constrained:
+In coastal island communities such as Binuangan and Salambao, the groundwater is brackish and piped connections from the mainland are hard to reach, so water comes from:
 
 - **Barangay Desalination / Communal Filtration Stations:** The LGU and partner agencies maintain solar-assisted reverse osmosis (RO) filtration systems or communal rainwater harvesting storage tanks.
 - **Potable Water Barge Deliveries:** During dry summer months or when local storage is depleted, the municipal government coordinates clean drinking water deliveries via watercraft to community storage reservoirs.
@@ -45,7 +60,7 @@ In coastal island communities (such as Binuangan and Salambao) where deep saline
 
 ---
 
-## 3. Water Quality and Bacteriological Testing
+## Water Quality Testing
 
 To prevent waterborne diseases such as cholera, typhoid, and acute gastroenteritis:
 
