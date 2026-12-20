@@ -16,7 +16,9 @@ export interface TypographyTheme {
     ul?: string;
     ol?: string;
     li?: string;
-    'li.ordered'?: string; // Special styling for ordered list items
+    checklist?: string;
+    checklistItem?: string;
+    checkbox?: string;
     blockquote?: string;
     code?: string;
     pre?: string;
@@ -37,34 +39,34 @@ export interface TypographyTheme {
 export const defaultTheme: TypographyTheme = {
   name: 'default',
   components: {
-    h1: 'font-display text-3xl font-semibold text-ink mb-6 mt-2',
-    h2: 'font-display text-2xl font-semibold text-ink mb-4 mt-10',
-    h3: 'text-2xl font-medium text-ink mb-4 mt-6 ',
-    h4: 'text-xl text-ink mb-3 mt-5 ',
-    h5: 'text-lg text-ink mb-3 mt-4 ',
-    h6: 'text-base text-ink mb-3 mt-4 ',
-    p: 'text-base text-muted mb-4 leading-relaxed ',
-    small: 'text-sm text-muted mb-3 ',
-    ul: 'list-none mb-6 space-y-4 pl-0',
-    ol: 'list-none mb-6 space-y-4 pl-0',
-    li: 'text-base text-muted leading-relaxed relative pl-6 mb-2 before:content-["•"] before:absolute before:left-0 before:text-muted before:font-bold before:text-lg ',
-    'li.ordered':
-      'text-base text-muted leading-relaxed relative pl-8 mb-2 before:content-[counter(list-item)] before:absolute before:left-0 before:text-muted before:font-bold before:text-base before:counter-increment-[list-item] ',
+    h1: 'font-display text-[1.75rem] sm:text-3xl leading-tight font-semibold text-ink mb-5 mt-1 text-balance',
+    h2: 'font-display text-[1.375rem] sm:text-2xl leading-snug font-semibold text-ink mb-4 mt-10 text-balance',
+    h3: 'font-display text-lg sm:text-xl leading-snug font-semibold text-ink mb-3 mt-8',
+    h4: 'text-lg font-semibold text-ink mb-2 mt-6',
+    h5: 'text-base font-semibold text-ink mb-2 mt-5',
+    h6: 'text-base font-semibold text-muted mb-2 mt-4',
+    p: 'text-base text-muted mb-4 leading-relaxed',
+    small: 'text-sm text-muted mb-3',
+    ul: 'md-ul',
+    ol: 'md-ol',
+    li: 'md-li',
+    checklist: 'md-checklist',
+    checklistItem: 'md-checklist-item',
+    checkbox: 'md-checkbox',
     blockquote:
-      'border-l-4 border-lagoon pl-6 py-4 mb-6 bg-shore text-muted text-base leading-relaxed ',
-    code: 'bg-shore text-ink px-2 py-1 rounded text-sm font-mono border',
-    pre: 'bg-gray-900 text-gray-100 p-4 rounded-lg overflow-x-auto mb-6 border font-mono text-sm leading-relaxed',
-    a: 'text-link hover:underline font-semibold',
-    strong: 'font-bold text-ink ',
-    em: 'italic text-muted ',
-    hr: 'border-t-2 border-net my-8',
-    table:
-      'w-full border-collapse border border-net rounded-lg overflow-hidden min-w-max',
+      'md-callout border-l-4 border-lagoon rounded-r-xl bg-shore/70 px-5 py-4 mb-6 text-muted text-base leading-relaxed',
+    code: 'rounded-md border border-net bg-shore px-1.5 py-0.5 font-mono text-[0.875em] text-ink [overflow-wrap:anywhere]',
+    pre: 'mb-6 overflow-x-auto whitespace-pre-wrap break-words rounded-xl border border-net bg-shore/60 p-4 font-mono text-sm leading-relaxed text-ink',
+    a: 'text-link underline decoration-link/30 underline-offset-2 hover:decoration-link font-semibold [overflow-wrap:anywhere]',
+    strong: 'font-semibold text-ink',
+    em: 'italic text-muted',
+    hr: 'border-t border-net my-8',
+    table: 'w-full border-collapse text-left',
     thead: 'bg-shore',
     tbody: '',
-    tr: 'border-b border-net hover:bg-shore transition-colors [&:hover_td:first-child]:bg-shore',
-    th: 'text-left py-4 px-6 font-semibold text-ink border-r border-net text-base ',
-    td: 'py-4 px-6 text-muted border-r border-net text-base ',
+    tr: 'border-b border-net last:border-b-0 align-top',
+    th: 'px-4 py-3 text-sm font-semibold text-ink min-w-[8rem]',
+    td: 'px-4 py-3 text-[0.95rem] leading-relaxed text-muted',
   },
 };
 

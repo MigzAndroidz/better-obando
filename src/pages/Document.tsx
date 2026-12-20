@@ -4,14 +4,13 @@ import { Heading } from '../components/ui/Heading';
 import { Text } from '../components/ui/Text';
 import { Banner } from '@bettergov/kapwa/banner';
 import { useParams, Link } from 'react-router';
-import { useEffect, useState } from 'react';
-import ReactMarkdown from 'react-markdown';
-import remarkGfm from 'remark-gfm';
+import { useEffect, useMemo, useState } from 'react';
 import {
   loadMarkdownContent,
   type MarkdownContent,
 } from '../lib/markdownLoader';
 import { createMarkdownComponents } from '../lib/markdownComponents';
+import { MarkdownBody } from '../components/markdown/MarkdownBody';
 import { Card, CardContent, CardHeader } from '@bettergov/kapwa/card';
 import { getTypographyTheme } from '../lib/typographyThemes';
 import {
@@ -43,8 +42,9 @@ export default function Document({
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
 
-  const markdownComponents = createMarkdownComponents(
-    getTypographyTheme(initialTheme)
+  const markdownComponents = useMemo(
+    () => createMarkdownComponents(getTypographyTheme(initialTheme)),
+    [initialTheme]
   );
 
   const [breadcrumbs, setBreadcrumbs] = useState([
@@ -298,13 +298,11 @@ export default function Document({
         {serviceMetadata && <ServiceSummaryCard metadata={serviceMetadata} />}
 
         <Card className="border border-net bg-foam shadow-sm markdown-content">
-          <CardHeader className="p-6 sm:p-8">
-            <ReactMarkdown
-              remarkPlugins={[remarkGfm]}
+          <CardHeader className="p-5 sm:p-8 lg:px-10">
+            <MarkdownBody
+              content={markdownContent.content}
               components={markdownComponents}
-            >
-              {markdownContent.content}
-            </ReactMarkdown>
+            />
           </CardHeader>
         </Card>
 

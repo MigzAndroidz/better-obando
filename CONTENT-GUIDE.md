@@ -101,20 +101,17 @@ Brief, clear description of what this service is and who it's for.
 
 ## How to Apply
 
-### Step 1: [Action]
+:::steps
 
-- [Specific instruction]
-- [What to bring/prepare]
+### [Short action, e.g. "Submit your documents"]
 
-### Step 2: [Action]
+[What you do, where you go, and what to bring.]
 
-- [Specific instruction]
-- [Where to go/contact]
+### [Next action]
 
-### Step 3: [Action]
+[What happens next and how long it takes.]
 
-- [Specific instruction]
-- [What happens next]
+:::
 
 ---
 
@@ -206,6 +203,36 @@ Use numbered lists for steps, bullet points for options:
 - Option 2: In-person application
 - Option 3: Mail-in application
 ```
+
+#### Step-by-step flows and card grids
+
+Never draw a process or a chart inside a code block (` ``` `). Code blocks
+render as monospace text that runs off the screen on phones, and arrows such as
+`↓` or `[Step 1: ...]` read like leftover template text. Use a `:::steps` block
+instead. Every `###` heading inside it becomes a numbered step card:
+
+```markdown
+:::steps
+
+### Register at the triage counter
+
+Show a valid ID. A health worker checks your blood pressure and opens your
+Family Health Folder.
+
+### See the doctor
+
+The Municipal Health Officer examines you and writes your prescription.
+
+:::
+```
+
+For side-by-side categories (for example, the four waste bins), use `:::cards`
+with the same `###` structure. Each heading becomes a card in a grid that
+stacks into one column on phones.
+
+Keep step and card titles short and plain (no bold, links, or numbers; the
+numbers are added automatically). The body under each title can use any normal
+Markdown, including bullet lists and links.
 
 #### Headings
 
