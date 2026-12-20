@@ -429,7 +429,8 @@ h3,
   margin-bottom: 0.35rem;
 }
 
-.md-li > :is(.md-ul, .md-ol) {
+.md-li > :is(.md-ul, .md-ol),
+.md-checklist-item > :is(.md-ul, .md-ol) {
   margin: 0.5rem 0 0.25rem;
 }
 
