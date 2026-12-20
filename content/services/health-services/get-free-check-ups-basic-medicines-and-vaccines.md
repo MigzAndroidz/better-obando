@@ -1,84 +1,85 @@
 # Free Medical Check-ups, Basic Medicines, and Vaccines in Obando
 
-> How residents can avail themselves of primary healthcare consultations, essential prescription medicines, and routine vaccines through the Obando Rural Health Unit (RHU) and Barangay Health Stations.
+> Where to get a free consultation, essential medicines, and routine vaccines at the Obando Rural Health Unit (RHU) and your Barangay Health Station.
 
 ---
 
 ## Overview
 
-The **Municipality of Obando**, through the **Municipal Health Office / Obando Rural Health Unit (RHU)** and the network of **Barangay Health Stations (BHS)** in all 11 barangays, provides comprehensive primary health care to residents.
+The **Municipal Health Office** runs the **Obando Rural Health Unit (RHU)** in Paliwas and supports a **Barangay Health Station (BHS)** in each of the 11 barangays. Together they provide everyday primary care for residents.
 
-Services are funded through local municipal health allocations, the Department of Health (DOH), and the Universal Health Care (UHC) program. Consultations, primary examinations, and basic maintenance medicines are provided **free of charge** to bona fide residents of Obando.
-
----
-
-## 1. Free Medical Check-ups and Consultations
-
-| Service                                                                     | Facility                                                    | Schedule                                                         | Requirements                                                                                                              |
-| --------------------------------------------------------------------------- | ----------------------------------------------------------- | ---------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
-| **General Outpatient Consultation**                                         | Obando Rural Health Unit (RHU Main, Brgy. Paliwas)          | Monday to Friday, 8:00 AM – 5:00 PM                              | Valid ID with Obando address, PhilHealth ID (if available), Patient Record / Family Health Folder (issued on first visit) |
-| **Barangay Health Station Clinic**                                          | Respective Barangay Health Stations across all 11 barangays | Scheduled clinic days (typically 1–2 days per week per barangay) | Barangay residency, valid ID                                                                                              |
-| **Basic Diagnostic Services** (Urinalysis, CBC, Blood Glucose, Sputum Test) | RHU Laboratory (Brgy. Paliwas)                              | Monday to Thursday, 8:00 AM – 11:30 AM (Laboratory intake)       | Doctor's lab request from the RHU physician                                                                               |
+Consultations, basic examinations, and maintenance medicines are **free for Obando residents**. The services are funded by the municipality, the Department of Health (DOH), and the Universal Health Care (UHC) program.
 
 ---
 
-## 2. Free Essential Medicines (Botika sa Bayan / RHU Pharmacy)
+## Free Check-ups and Consultations
 
-Residents who undergo medical consultation at the Obando RHU or present an accredited government physician's prescription are entitled to free essential medicines from the municipal pharmacy stock, subject to availability:
-
-- **Maintenance Medicines for Hypertension and Diabetes:** Amlodipine, Losartan, Metformin (provided through the DOH Hypertension and Diabetes Club).
-- **Common Antibiotics and Analgesics:** Amoxicillin, Cefalexin, Co-Amoxiclav, Paracetamol, Ibuprofen, Mefenamic Acid.
-- **Pediatric Suspensions:** Paracetamol syrup, oral rehydration salts (ORS), Zinc supplements, Multivitamins.
-- **Cough and Cold Preparations:** Salbutamol nebulizing solutions, Cetirizine, Ambroxol.
-
-### How to Claim Medicines:
-
-1. Complete consultation with the RHU Municipal Health Officer or attending physician.
-2. Present the written prescription to the **RHU Pharmacy Window**.
-3. The dispensing pharmacist verifies patient identity, records the prescription in the patient ledger, and dispenses the medications with clear dosage instructions.
+| Service                                                         | Where                                              | When                                                   | What to bring                                                                                                                 |
+| --------------------------------------------------------------- | -------------------------------------------------- | ------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------- |
+| **General outpatient consultation**                             | Obando Rural Health Unit (RHU Main, Brgy. Paliwas) | Monday to Friday, 8:00 AM – 5:00 PM                    | Valid ID with your Obando address, PhilHealth ID (if you have one), and your Family Health Folder (given on your first visit) |
+| **Barangay Health Station clinic**                              | Your Barangay Health Station (all 11 barangays)    | Clinic days, usually 1–2 days a week in each barangay  | Proof that you live in the barangay and a valid ID                                                                            |
+| **Basic lab tests** (urinalysis, CBC, blood sugar, sputum test) | RHU Laboratory (Brgy. Paliwas)                     | Monday to Thursday, 8:00 AM – 11:30 AM (sample intake) | A lab request from the RHU doctor                                                                                             |
 
 ---
 
-## 3. Routine Child and Adult Immunizations
+## Free Essential Medicines (Botika sa Bayan / RHU Pharmacy)
 
-Vaccination services follow the Department of Health's National Immunization Program (NIP) and are administered free of charge:
+If you were seen at the Obando RHU, or you have a prescription from an accredited government doctor, you can get free essential medicines from the municipal pharmacy while stocks last:
 
-| Beneficiary Group                    | Vaccine Provided                                                                                                                            | Location                                          | Schedule                                                      |
-| ------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------- | ------------------------------------------------------------- |
-| **Infants & Toddlers (0–12 months)** | BCG, Hepatitis B, Pentavalent (DPT-HepB-HiB), Oral Polio (OPV), Inactivated Polio (IPV), Measles-Rubella (MR), Pneumococcal Conjugate (PCV) | Barangay Health Stations & RHU Paliwas            | Every Wednesday (Regular Immunization Day), 8:00 AM – 3:00 PM |
-| **Pregnant Women**                   | Tetanus-Diphtheria (Td) Toxoid vaccines                                                                                                     | RHU Prenatal Clinic & Barangay Health Stations    | Scheduled prenatal clinic days                                |
-| **Senior Citizens (60+ yrs)**        | Pneumococcal Polysaccharide Vaccine & Annual Seasonal Flu Vaccine                                                                           | Obando RHU / OSCA Scheduled Vaccination Drives    | Scheduled campaigns announced per barangay                    |
-| **Animal Bite Patients**             | Anti-Rabies Vaccine (Post-Exposure Prophylaxis / PEP)                                                                                       | Obando Animal Bite Treatment Center (RHU Paliwas) | Monday to Friday clinic hours                                 |
+- **Maintenance medicines for high blood pressure and diabetes:** Amlodipine, Losartan, and Metformin, given through the DOH Hypertension and Diabetes Club.
+- **Common antibiotics and pain relievers:** Amoxicillin, Cefalexin, Co-Amoxiclav, Paracetamol, Ibuprofen, and Mefenamic Acid.
+- **Medicines for children:** Paracetamol syrup, oral rehydration salts (ORS), zinc supplements, and multivitamins.
+- **Cough and cold medicines:** Salbutamol nebulizing solution, Cetirizine, and Ambroxol.
 
----
+### How to claim your medicines
 
-## Step-by-Step Clinic Flow at Obando RHU
-
-```
-[Step 1: Triage & Registration]
-Present valid ID at the Triage Counter (Paliwas).
-Vitals recorded (Blood pressure, temperature, weight, pulse).
-Family Health Folder retrieved or newly created.
-       ↓
-[Step 2: Medical Consultation]
-Physician examination by the Municipal Health Officer (MHO) or Medical Officer.
-Diagnosis, counseling, and issuance of prescription / lab requests.
-       ↓
-[Step 3: Laboratory / Diagnostic Testing] (If required)
-Proceed to RHU Laboratory for blood or urine analysis.
-Results released to physician for treatment decision.
-       ↓
-[Step 4: Pharmacy Dispensing]
-Submit prescription to the RHU Pharmacy Window.
-Claim free medicines and instructions.
-```
+1. Finish your consultation with the Municipal Health Officer or the attending doctor.
+2. Hand your written prescription to the **RHU Pharmacy Window**.
+3. The pharmacist confirms who you are, records the prescription in your patient record, and gives you the medicines with clear instructions on how to take them.
 
 ---
 
-## Important Health Hotlines & Locations
+## Routine Vaccines for Children and Adults
+
+Vaccines follow the Department of Health's National Immunization Program (NIP) and are free:
+
+| Who                                | Vaccines                                                                                                                                        | Where                                             | When                                                          |
+| ---------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------- | ------------------------------------------------------------- |
+| **Babies (0–12 months)**           | BCG, Hepatitis B, Pentavalent (DPT-HepB-HiB), Oral Polio (OPV), Inactivated Polio (IPV), Measles-Rubella (MR), and Pneumococcal Conjugate (PCV) | Barangay Health Stations and RHU Paliwas          | Every Wednesday (regular immunization day), 8:00 AM – 3:00 PM |
+| **Pregnant women**                 | Tetanus-Diphtheria (Td) vaccine                                                                                                                 | RHU Prenatal Clinic and Barangay Health Stations  | On prenatal clinic days                                       |
+| **Senior citizens (60 and older)** | Pneumococcal Polysaccharide Vaccine and the yearly flu vaccine                                                                                  | Obando RHU and OSCA vaccination drives            | Announced per barangay                                        |
+| **Animal bite patients**           | Anti-rabies vaccine (post-exposure prophylaxis, PEP)                                                                                            | Obando Animal Bite Treatment Center (RHU Paliwas) | Monday to Friday, during clinic hours                         |
+
+---
+
+## Your Visit to the Obando RHU, Step by Step
+
+:::steps
+
+### Register at the triage counter
+
+Show a valid ID at the triage counter in Paliwas. A health worker checks your blood pressure, temperature, weight, and pulse, then pulls up your Family Health Folder. If this is your first visit, they open a new one for you.
+
+### See the doctor
+
+The Municipal Health Officer (MHO) or a Medical Officer examines you, explains what they find, and gives advice. You leave with a prescription, a lab request, or both.
+
+### Get lab tests, if the doctor asks for them
+
+Bring your lab request to the RHU Laboratory for blood or urine tests. The results go straight to the doctor, who uses them to decide on your treatment.
+
+### Claim your free medicines
+
+Hand your prescription to the RHU Pharmacy Window. You'll get your medicines along with instructions on how to take them.
+
+:::
+
+---
+
+## Contact and Location
 
 - **Facility:** Obando Rural Health Unit (RHU Main)
-- **Address:** J.P. Rizal St., Brgy. Paliwas, Obando, Bulacan 3021 (Beside the Municipal Hall)
-- **RHU Contact Number:** (02) 8332-2744
-- **Obando MDRRMO Ambulance & Rescue (24/7):** (02) 8281-5816
-- **Barangay Health Stations:** Located in Binuangan, Catanghalan, Hulo, Lawa, Paco, Pag-asa, Paliwas, Panghulo, Salambao, San Pascual, and Tawiran.
+- **Address:** J.P. Rizal St., Brgy. Paliwas, Obando, Bulacan 3021 (beside the Municipal Hall)
+- **RHU contact number:** (02) 8332-2744
+- **Obando MDRRMO ambulance and rescue (24/7):** (02) 8281-5816
+- **Barangay Health Stations:** Binuangan, Catanghalan, Hulo, Lawa, Paco, Pag-asa, Paliwas, Panghulo, Salambao, San Pascual, and Tawiran.
