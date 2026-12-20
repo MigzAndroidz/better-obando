@@ -42,7 +42,7 @@ The Obando Municipal Disaster Risk Reduction and Management Office (MDRRMO) issu
 
 The tide is projected to rise above 1.4 meters, or monsoon rains are forecast.
 
-Follow MDRRMO radio announcements and social media bulletins, and check your household Go-Bag.
+Follow MDRRMO radio announcements and social bulletins, and check your household Go-Bag.
 
 ### Alert Level 2 — Preparation (orange)
 
