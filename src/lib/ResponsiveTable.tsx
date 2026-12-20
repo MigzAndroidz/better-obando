@@ -53,7 +53,7 @@ export function ResponsiveTable({
 
   return (
     <div className="mb-6">
-      <div className="hidden overflow-x-auto rounded-xl border border-net sm:block print:block">
+      <div className="hidden overflow-x-auto rounded-xl border border-line bg-surface sm:block print:block">
         <table className={theme.components.table}>{children}</table>
       </div>
 
@@ -63,9 +63,9 @@ export function ResponsiveTable({
           return (
             <li
               key={rowIndex}
-              className="rounded-xl border border-net bg-sand/70 p-4 [overflow-wrap:anywhere]"
+              className="rounded-xl border border-line border-l-[3px] border-l-royal bg-surface p-4 shadow-[var(--shadow-card)] [overflow-wrap:anywhere]"
             >
-              <p className="font-display text-[1.05rem] font-semibold leading-snug text-ink">
+              <p className="font-display text-[1.05rem] font-bold leading-snug text-ink">
                 {first?.props.children}
               </p>
               <dl className="mt-3 grid gap-3">

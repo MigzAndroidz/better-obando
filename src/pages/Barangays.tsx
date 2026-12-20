@@ -12,7 +12,6 @@ import {
   Search,
   Shield,
   Users,
-  Waves,
 } from 'lucide-react';
 import { OBANDO_BARANGAYS, type Barangay } from '../data/barangays';
 import {
@@ -93,7 +92,7 @@ export default function Barangays() {
               fil: 'Walang barangay sa address na ito.',
             })}
           </PageHeader>
-          <Link to="/barangays" className="btn btn-foam">
+          <Link to="/barangays" className="btn btn-outline">
             <ArrowLeft className="h-4 w-4" aria-hidden />
             {pick({ en: 'All 11 barangays', fil: 'Lahat ng 11 barangay' })}
           </Link>
@@ -142,7 +141,7 @@ export default function Barangays() {
                 )}{' '}
                 · PSGC {barangay.psgcCode}
               </p>
-              <h1 className="font-display text-[2rem] font-semibold leading-tight tracking-tight text-ink sm:text-4xl">
+              <h1 className="font-display text-[2rem] font-bold leading-tight tracking-tight text-ink sm:text-4xl">
                 Barangay {barangay.name}
               </h1>
               <span
@@ -158,7 +157,7 @@ export default function Barangays() {
                   <dt className="text-xs font-semibold text-muted">
                     {pick({ en: 'Population, 2024', fil: 'Populasyon, 2024' })}
                   </dt>
-                  <dd className="mt-1 font-display text-2xl font-semibold tabular-nums text-ink">
+                  <dd className="mt-1 font-display text-2xl font-bold tabular-nums text-ink">
                     {now?.total != null ? fmt(now.total) : '—'}
                   </dd>
                 </div>
@@ -166,7 +165,7 @@ export default function Barangays() {
                   <dt className="text-xs font-semibold text-muted">
                     {pick({ en: 'Households, 2024', fil: 'Sambahayan, 2024' })}
                   </dt>
-                  <dd className="mt-1 font-display text-2xl font-semibold tabular-nums text-ink">
+                  <dd className="mt-1 font-display text-2xl font-bold tabular-nums text-ink">
                     {now?.households != null ? fmt(now.households) : '—'}
                   </dd>
                 </div>
@@ -174,7 +173,7 @@ export default function Barangays() {
                   <dt className="text-xs font-semibold text-muted">
                     {pick({ en: 'Since 2020', fil: 'Mula 2020' })}
                   </dt>
-                  <dd className="mt-1 font-display text-2xl font-semibold tabular-nums text-ink">
+                  <dd className="mt-1 font-display text-2xl font-bold tabular-nums text-ink">
                     {change != null
                       ? `${change >= 0 ? '+' : ''}${change.toFixed(1)}%`
                       : '—'}
@@ -223,16 +222,17 @@ export default function Barangays() {
                   ))}
                 </div>
               ) : (
-                <div className="on-bay relative flex aspect-[4/3] flex-col justify-end overflow-hidden rounded-2xl bg-bay p-6 text-on-bay">
-                  <div className="salambao pointer-events-none absolute inset-0" />
-                  <Waves
-                    className="relative mb-3 h-8 w-8 text-sun"
+                <div className="relative flex aspect-[4/3] flex-col justify-end overflow-hidden rounded-2xl border border-line bg-royal-soft p-6 text-ink">
+                  <span
+                    className="mb-3 inline-flex h-12 w-12 items-center justify-center rounded-full border-2 border-sun bg-surface text-royal"
                     aria-hidden
-                  />
-                  <p className="relative font-display text-2xl font-semibold">
+                  >
+                    <MapPin className="h-6 w-6" />
+                  </span>
+                  <p className="font-display text-2xl font-bold">
                     {barangay.name}
                   </p>
-                  <p className="relative mt-1 text-sm text-on-bay/80">
+                  <p className="mt-1 text-sm text-muted">
                     {pick({
                       en: 'No openly licensed photo of this barangay yet. Have one? Upload it to Wikimedia Commons.',
                       fil: 'Wala pang larawang may bukas na lisensiya ng barangay na ito. Mayroon ka? I-upload sa Wikimedia Commons.',
@@ -300,7 +300,7 @@ export default function Barangays() {
                     <li key={place.id}>
                       <Link
                         to="/discover#landmarks"
-                        className="card-lift flex items-center gap-3 rounded-xl border border-net bg-shore/50 p-3"
+                        className="card-lift flex items-center gap-3 rounded-xl border border-line bg-subtle/50 p-3"
                       >
                         <img
                           src={PHOTOS[place.photo].srcSmall}
@@ -330,7 +330,7 @@ export default function Barangays() {
               {barangay.landmarks.length > 0 && (
                 <ul className="mt-4 flex flex-wrap gap-2">
                   {barangay.landmarks.map(landmark => (
-                    <li key={landmark} className="pill bg-shore text-ink">
+                    <li key={landmark} className="pill bg-subtle text-ink">
                       {landmark}
                     </li>
                   ))}
@@ -341,7 +341,7 @@ export default function Barangays() {
 
           <div className="card mt-6 p-5 sm:p-6">
             <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
-              <h2 className="font-display text-xl font-semibold text-ink">
+              <h2 className="font-display text-xl font-bold text-ink">
                 {t('census.heading', { year: census.data.year })}
               </h2>
               <DataNotice
@@ -371,7 +371,7 @@ export default function Barangays() {
             </p>
           </div>
 
-          <Link to="/barangays" className="btn btn-foam mt-8">
+          <Link to="/barangays" className="btn btn-outline mt-8">
             <ArrowLeft className="h-4 w-4" aria-hidden />
             {pick({ en: 'All 11 barangays', fil: 'Lahat ng 11 barangay' })}
           </Link>
@@ -520,7 +520,7 @@ export default function Barangays() {
             return (
               <li key={barangay.slug}>
                 <article className="card card-lift relative flex h-full flex-col overflow-hidden">
-                  <div className="relative aspect-[16/9] overflow-hidden bg-bay">
+                  <div className="relative aspect-[16/9] overflow-hidden bg-royal-soft">
                     {photo ? (
                       <img
                         src={photo.srcSmall}
@@ -532,15 +532,16 @@ export default function Barangays() {
                         className="h-full w-full object-cover"
                       />
                     ) : (
-                      <div className="on-bay flex h-full items-end p-4 text-on-bay">
-                        <div className="salambao pointer-events-none absolute inset-0" />
-                        <Waves
-                          className="relative h-6 w-6 text-sun"
+                      <div className="flex h-full items-center justify-center">
+                        <span
+                          className="inline-flex h-14 w-14 items-center justify-center rounded-full border-2 border-sun bg-surface text-royal"
                           aria-hidden
-                        />
+                        >
+                          <MapPin className="h-7 w-7" />
+                        </span>
                       </div>
                     )}
-                    <span className="pill absolute left-3 top-3 bg-foam/95 text-link shadow-sm">
+                    <span className="pill absolute left-3 top-3 bg-surface/95 text-link shadow-sm">
                       {pick(
                         CLASSIFICATION_LABELS[barangay.classification] ?? {
                           en: barangay.classification,
@@ -550,7 +551,7 @@ export default function Barangays() {
                     </span>
                   </div>
                   <div className="flex flex-1 flex-col p-5">
-                    <h2 className="font-display text-xl font-semibold text-ink">
+                    <h2 className="font-display text-xl font-bold text-ink">
                       <Link
                         to={`/barangays/${barangay.slug}`}
                         className="after:absolute after:inset-0 hover:text-link"
@@ -561,7 +562,7 @@ export default function Barangays() {
                     <p className="mt-2 line-clamp-3 flex-1 text-sm leading-relaxed text-muted">
                       {profile ? pick(profile.blurb) : barangay.description}
                     </p>
-                    <dl className="mt-4 grid grid-cols-2 gap-2 border-t border-net pt-4 text-sm">
+                    <dl className="mt-4 grid grid-cols-2 gap-2 border-t border-line pt-4 text-sm">
                       <div>
                         <dt className="text-xs text-muted">
                           {pick({
@@ -617,7 +618,7 @@ export default function Barangays() {
           })}
         </ul>
 
-        <p className="mt-8 border-t border-net pt-4 text-xs text-muted">
+        <p className="mt-8 border-t border-line pt-4 text-xs text-muted">
           {pick({
             en: 'Population: PSA 2024 Census of Population (POPCEN), via BetterGov Statistics. Municipality of Obando PSGC 0301414000.',
             fil: 'Populasyon: PSA 2024 Census of Population (POPCEN), sa BetterGov Statistics. PSGC ng Bayan ng Obando: 0301414000.',

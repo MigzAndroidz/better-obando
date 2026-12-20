@@ -15,15 +15,15 @@ export default function CensusBreakdown({
 }) {
   const { t } = useTranslation('common');
   const ages = [
-    { key: 'age0', value: row.age0to14, className: 'bg-lagoon' },
-    { key: 'age15', value: row.age15to64, className: 'bg-bay' },
+    { key: 'age0', value: row.age0to14, className: 'bg-royal' },
+    { key: 'age15', value: row.age15to64, className: 'bg-royal-mid' },
     { key: 'age65', value: row.age65plus, className: 'bg-sun' },
   ];
 
   return (
     <div className="grid gap-6 md:grid-cols-2">
       <div>
-        <h3 className="font-display text-lg font-semibold text-ink">
+        <h3 className="font-display text-lg font-bold text-ink">
           {t('census.sex')}
         </h3>
         <div
@@ -35,7 +35,7 @@ export default function CensusBreakdown({
           })}
         >
           <div
-            className="bg-lagoon"
+            className="bg-royal"
             style={{ width: percent(row.male, row.total) }}
           />
           <div
@@ -65,7 +65,7 @@ export default function CensusBreakdown({
         </dl>
       </div>
       <div>
-        <h3 className="font-display text-lg font-semibold text-ink">
+        <h3 className="font-display text-lg font-bold text-ink">
           {t('census.age')}
         </h3>
         <div
@@ -90,7 +90,7 @@ export default function CensusBreakdown({
               </dd>
             </div>
           ))}
-          <div className="flex justify-between gap-3 border-t border-net pt-1.5">
+          <div className="flex justify-between gap-3 border-t border-line pt-1.5">
             <dt className="text-muted">{t('census.median')}</dt>
             <dd className="font-semibold text-ink">
               {t('census.years', { age: row.medianAge })}

@@ -65,8 +65,8 @@ const CATEGORY_ICONS: Record<InfraCategory, typeof Droplets> = {
 };
 
 const CATEGORY_BARS: Record<InfraCategory, string> = {
-  flood: 'bg-lagoon',
-  buildings: 'bg-bay',
+  flood: 'bg-royal',
+  buildings: 'bg-royal-mid',
   roads: 'bg-sun',
   other: 'bg-muted/60',
 };
@@ -74,8 +74,8 @@ const CATEGORY_BARS: Record<InfraCategory, string> = {
 const STATUS_PILLS: Record<InfraStatus, string> = {
   completed: 'chip-ok',
   ongoing: 'chip-wait',
-  procurement: 'bg-shore text-ink',
-  other: 'bg-shore text-muted',
+  procurement: 'bg-subtle text-ink',
+  other: 'bg-subtle text-muted',
 };
 
 function isCategory(value: string | null): value is InfraCategory {
@@ -351,9 +351,9 @@ export default function InfrastructureDashboard({
 
   return (
     <div className="space-y-6">
-      <div className="flex gap-3 rounded-2xl border border-sun/50 bg-[#fbf3dc] p-4 text-sm leading-relaxed text-ink">
+      <div className="flex gap-3 rounded-2xl border border-sun bg-sun-soft p-4 text-sm leading-relaxed text-ink">
         <AlertCircle
-          className="mt-0.5 h-5 w-5 shrink-0 text-[#8a5a00]"
+          className="mt-0.5 h-5 w-5 shrink-0 text-sun-ink"
           aria-hidden
         />
         <p>
@@ -370,7 +370,7 @@ export default function InfrastructureDashboard({
             <dt className="text-xs font-semibold uppercase tracking-wider text-muted">
               {card.label}
             </dt>
-            <dd className="mt-1 font-display text-2xl font-semibold tabular-nums text-ink">
+            <dd className="mt-1 font-display text-2xl font-bold tabular-nums text-ink">
               {card.value}
             </dd>
           </div>
@@ -380,10 +380,10 @@ export default function InfrastructureDashboard({
       <section className="card p-4 sm:p-6" aria-labelledby="infra-viz-title">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="flex items-center gap-2">
-            <BarChart3 className="h-5 w-5 text-lagoon" aria-hidden />
+            <BarChart3 className="h-5 w-5 text-royal" aria-hidden />
             <h3
               id="infra-viz-title"
-              className="font-display text-lg font-semibold text-ink"
+              className="font-display text-lg font-bold text-ink"
             >
               {t('infra.viz.title')}
             </h3>
@@ -409,7 +409,7 @@ export default function InfrastructureDashboard({
             )}
             <button
               type="button"
-              className="btn btn-foam min-h-9 px-3 text-sm"
+              className="btn btn-outline min-h-9 px-3 text-sm"
               aria-expanded={showCharts}
               onClick={() => setShowCharts(value => !value)}
             >
@@ -445,7 +445,7 @@ export default function InfrastructureDashboard({
                             'w-full rounded-t-lg transition-colors',
                             active
                               ? 'bg-sun'
-                              : 'bg-lagoon/80 group-hover:bg-lagoon'
+                              : 'bg-royal/80 group-hover:bg-royal'
                           )}
                           style={{
                             height: `${Math.max(4, (row.budget / viz.maxYear) * 100)}%`,
@@ -482,21 +482,21 @@ export default function InfrastructureDashboard({
                       }
                       className={cn(
                         'card card-lift p-4 text-left',
-                        active && 'border-lagoon ring-2 ring-lagoon/30'
+                        active && 'border-royal ring-2 ring-royal/30'
                       )}
                     >
                       <span className="flex items-center gap-2 text-sm font-semibold text-ink">
-                        <Icon className="h-4 w-4 text-lagoon" aria-hidden />
+                        <Icon className="h-4 w-4 text-royal" aria-hidden />
                         {categoryLabel(row.key)}
                       </span>
-                      <span className="mt-2 block font-display text-xl font-semibold text-ink">
+                      <span className="mt-2 block font-display text-xl font-bold text-ink">
                         {formatPhp(row.budget)}
                       </span>
                       <span className="text-xs text-muted">
                         {t('infra.projectCount', { count: row.count })} ·{' '}
                         {share.toFixed(1)}%
                       </span>
-                      <span className="mt-3 block h-2 overflow-hidden rounded-full bg-shore">
+                      <span className="mt-3 block h-2 overflow-hidden rounded-full bg-subtle">
                         <span
                           className={cn('block h-full', CATEGORY_BARS[row.key])}
                           style={{ width: `${share}%` }}
@@ -522,18 +522,18 @@ export default function InfrastructureDashboard({
                             update(setBarangay)(active ? 'all' : row.key)
                           }
                           className={cn(
-                            'grid w-full grid-cols-[7.5rem_1fr_auto] items-center gap-3 rounded-xl px-2 py-1.5 text-left text-sm hover:bg-shore sm:grid-cols-[10rem_1fr_auto]',
-                            active && 'bg-shore'
+                            'grid w-full grid-cols-[7.5rem_1fr_auto] items-center gap-3 rounded-xl px-2 py-1.5 text-left text-sm hover:bg-subtle sm:grid-cols-[10rem_1fr_auto]',
+                            active && 'bg-subtle'
                           )}
                         >
                           <span className="truncate font-semibold text-ink">
                             {barangayLabel(row.key)}
                           </span>
-                          <span className="h-3 overflow-hidden rounded-full bg-shore">
+                          <span className="h-3 overflow-hidden rounded-full bg-subtle">
                             <span
                               className={cn(
                                 'block h-full rounded-full',
-                                active ? 'bg-sun' : 'bg-lagoon/80'
+                                active ? 'bg-sun' : 'bg-royal/80'
                               )}
                               style={{
                                 width: `${(row.count / viz.maxBarangay) * 100}%`,
@@ -563,7 +563,7 @@ export default function InfrastructureDashboard({
           <div>
             <h3
               id="infra-list-title"
-              className="font-display text-lg font-semibold text-ink"
+              className="font-display text-lg font-bold text-ink"
             >
               {t('infra.list.title')}
             </h3>
@@ -578,11 +578,11 @@ export default function InfrastructureDashboard({
           <div className="flex flex-wrap items-center gap-2">
             <button
               type="button"
-              className="btn btn-foam min-h-10 px-3 text-sm"
+              className="btn btn-outline min-h-10 px-3 text-sm"
               aria-expanded={showMap}
               onClick={() => setShowMap(value => !value)}
             >
-              <MapIcon className="h-4 w-4 text-lagoon" aria-hidden />
+              <MapIcon className="h-4 w-4 text-royal" aria-hidden />
               {showMap ? t('infra.list.hideMap') : t('infra.list.showMap')}
             </button>
             <div className="seg" role="group" aria-label={t('infra.list.view')}>
@@ -614,7 +614,7 @@ export default function InfrastructureDashboard({
           <div className="mt-4">
             <Suspense
               fallback={
-                <div className="h-80 rounded-2xl border border-net bg-shore sm:h-[26rem]" />
+                <div className="h-80 rounded-2xl border border-line bg-subtle sm:h-[26rem]" />
               }
             >
               <CivicMap
@@ -634,8 +634,8 @@ export default function InfrastructureDashboard({
                   className={cn(
                     'pill min-h-8 border',
                     barangay === name
-                      ? 'border-lagoon bg-lagoon text-white'
-                      : 'border-net bg-foam text-ink hover:border-lagoon'
+                      ? 'border-royal bg-royal text-white'
+                      : 'border-line bg-surface text-ink hover:border-royal'
                   )}
                 >
                   {name === 'all' ? t('infra.filters.allBarangays') : name}
@@ -648,9 +648,9 @@ export default function InfrastructureDashboard({
           </div>
         )}
 
-        <div className="mt-5 grid gap-3 md:grid-cols-2 lg:grid-cols-6">
+        <div className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           <label
-            className="relative block md:col-span-2 lg:col-span-2"
+            className="relative block sm:col-span-2 lg:col-span-4"
             htmlFor={searchId}
           >
             <span className="sr-only">{t('infra.filters.search')}</span>
@@ -738,12 +738,12 @@ export default function InfrastructureDashboard({
 
         <div className="mt-5">
           {visible.length === 0 ? (
-            <div className="rounded-2xl border border-dashed border-net p-8 text-center">
+            <div className="rounded-2xl border border-dashed border-line p-8 text-center">
               <p className="font-semibold text-ink">{t('infra.list.empty')}</p>
               <button
                 type="button"
                 onClick={reset}
-                className="btn btn-foam mt-3"
+                className="btn btn-outline mt-3"
               >
                 {t('infra.filters.reset')}
               </button>
@@ -765,9 +765,9 @@ export default function InfrastructureDashboard({
               ))}
             </ul>
           ) : (
-            <div className="overflow-x-auto rounded-2xl border border-net">
+            <div className="overflow-x-auto rounded-2xl border border-line">
               <table className="w-full min-w-[46rem] text-left text-sm">
-                <thead className="bg-shore/70 text-xs uppercase tracking-wider text-muted">
+                <thead className="bg-subtle/70 text-xs uppercase tracking-wider text-muted">
                   <tr>
                     <th scope="col" className="px-3 py-2.5">
                       {t('infra.table.project')}
@@ -786,9 +786,9 @@ export default function InfrastructureDashboard({
                     </th>
                   </tr>
                 </thead>
-                <tbody className="divide-y divide-net bg-foam">
+                <tbody className="divide-y divide-line bg-surface">
                   {visible.map(project => (
-                    <tr key={project.contractId} className="hover:bg-sand">
+                    <tr key={project.contractId} className="hover:bg-canvas">
                       <td className="max-w-md px-3 py-2.5">
                         <button
                           type="button"
@@ -830,7 +830,7 @@ export default function InfrastructureDashboard({
 
         {filtered.length > 0 && (
           <nav
-            className="mt-5 flex flex-col items-center justify-between gap-3 border-t border-net pt-4 sm:flex-row"
+            className="mt-5 flex flex-col items-center justify-between gap-3 border-t border-line pt-4 sm:flex-row"
             aria-label={t('infra.pagination.label')}
           >
             <FilterSelect
@@ -855,7 +855,7 @@ export default function InfrastructureDashboard({
                   type="button"
                   onClick={() => goToPage(currentPage - 1)}
                   disabled={currentPage === 1}
-                  className="inline-flex h-10 w-9 items-center justify-center rounded-full text-ink hover:bg-shore disabled:opacity-40 sm:w-10"
+                  className="inline-flex h-10 w-9 items-center justify-center rounded-full text-ink hover:bg-subtle disabled:opacity-40 sm:w-10"
                   aria-label={t('infra.pagination.previous')}
                 >
                   <ChevronLeft className="h-5 w-5" aria-hidden />
@@ -878,8 +878,8 @@ export default function InfrastructureDashboard({
                         className={cn(
                           'h-10 min-w-9 rounded-full px-2 text-sm font-semibold tabular-nums sm:min-w-10',
                           item === currentPage
-                            ? 'bg-lagoon text-white'
-                            : 'text-ink hover:bg-shore'
+                            ? 'bg-royal text-white'
+                            : 'text-ink hover:bg-subtle'
                         )}
                       >
                         {item}
@@ -891,7 +891,7 @@ export default function InfrastructureDashboard({
                   type="button"
                   onClick={() => goToPage(currentPage + 1)}
                   disabled={currentPage === totalPages}
-                  className="inline-flex h-10 w-9 items-center justify-center rounded-full text-ink hover:bg-shore disabled:opacity-40 sm:w-10"
+                  className="inline-flex h-10 w-9 items-center justify-center rounded-full text-ink hover:bg-subtle disabled:opacity-40 sm:w-10"
                   aria-label={t('infra.pagination.next')}
                 >
                   <ChevronRight className="h-5 w-5" aria-hidden />
@@ -980,7 +980,7 @@ function ProgressBar({
         </span>
       </div>
       <div
-        className="mt-1 h-2 overflow-hidden rounded-full bg-shore"
+        className="mt-1 h-2 overflow-hidden rounded-full bg-subtle"
         role="progressbar"
         aria-valuemin={0}
         aria-valuemax={100}
@@ -990,7 +990,7 @@ function ProgressBar({
         <div
           className={cn(
             'h-full rounded-full',
-            pct >= 100 ? 'bg-lagoon' : 'bg-sun'
+            pct >= 100 ? 'bg-royal' : 'bg-sun'
           )}
           style={{ width: `${pct}%` }}
         />
@@ -1023,8 +1023,8 @@ function ProjectCard({
         <span className={cn('pill', STATUS_PILLS[project.phase])}>
           {statusLabel}
         </span>
-        <span className="pill bg-sand text-muted">
-          <Icon className="h-3.5 w-3.5 text-lagoon" aria-hidden />
+        <span className="pill bg-canvas text-muted">
+          <Icon className="h-3.5 w-3.5 text-royal" aria-hidden />
           {categoryLabel}
         </span>
         {project.infraYear && (
@@ -1038,24 +1038,24 @@ function ProjectCard({
       </h4>
       <p className="mt-2 flex items-start gap-1.5 text-xs text-muted">
         <MapPin
-          className="mt-0.5 h-3.5 w-3.5 shrink-0 text-lagoon"
+          className="mt-0.5 h-3.5 w-3.5 shrink-0 text-royal"
           aria-hidden
         />
         {project.barangays.join(', ') || townWideLabel}
       </p>
       <div className="mt-auto space-y-3 pt-4">
-        <p className="font-display text-xl font-semibold tabular-nums text-ink">
+        <p className="font-display text-xl font-bold tabular-nums text-ink">
           {formatPhp(project.budget)}
         </p>
         <ProgressBar value={project.progress} label={progressLabel} />
-        <div className="flex items-center justify-between gap-2 border-t border-net pt-3">
+        <div className="flex items-center justify-between gap-2 border-t border-line pt-3">
           <span className="font-mono text-xs text-muted">
             {project.contractId}
           </span>
           <button
             type="button"
             onClick={onOpen}
-            className="inline-flex min-h-9 items-center gap-1 rounded-full px-2 text-sm font-semibold text-link hover:bg-shore"
+            className="inline-flex min-h-9 items-center gap-1 rounded-full px-2 text-sm font-semibold text-link hover:bg-subtle"
           >
             {detailsLabel}
             <ChevronRight className="h-4 w-4" aria-hidden />
@@ -1125,7 +1125,7 @@ function ProjectDrawer({
     <div className="fixed inset-0 z-[60] flex justify-end" role="presentation">
       <button
         type="button"
-        className="absolute inset-0 bg-bay/40"
+        className="absolute inset-0 bg-ink/50"
         aria-label={t('infra.drawer.close')}
         tabIndex={-1}
         onClick={onClose}
@@ -1134,15 +1134,15 @@ function ProjectDrawer({
         role="dialog"
         aria-modal="true"
         aria-labelledby={titleId}
-        className="relative flex h-full w-full max-w-lg flex-col overflow-hidden border-l border-net bg-foam shadow-2xl"
+        className="relative flex h-full w-full max-w-lg flex-col overflow-hidden border-l border-line bg-surface shadow-2xl"
       >
-        <div className="flex items-center justify-between gap-3 border-b border-net bg-sand px-5 py-3">
+        <div className="flex items-center justify-between gap-3 border-b border-line bg-canvas px-5 py-3">
           <p className="kicker">{t('infra.drawer.kicker')}</p>
           <button
             ref={closeRef}
             type="button"
             onClick={onClose}
-            className="inline-flex h-10 w-10 items-center justify-center rounded-full text-ink hover:bg-shore"
+            className="inline-flex h-10 w-10 items-center justify-center rounded-full text-ink hover:bg-subtle"
             aria-label={t('infra.drawer.close')}
           >
             <X className="h-5 w-5" aria-hidden />
@@ -1153,15 +1153,15 @@ function ProjectDrawer({
             <span className={cn('pill', STATUS_PILLS[project.phase])}>
               {statusLabel}
             </span>
-            <span className="pill bg-sand text-muted">{categoryLabel}</span>
+            <span className="pill bg-canvas text-muted">{categoryLabel}</span>
           </div>
           <h3
             id={titleId}
-            className="font-display text-xl font-semibold leading-snug text-ink"
+            className="font-display text-xl font-bold leading-snug text-ink"
           >
             {titleCaseProject(project.description)}
           </h3>
-          <div className="flex items-center justify-between gap-3 rounded-xl border border-net bg-sand px-3 py-2">
+          <div className="flex items-center justify-between gap-3 rounded-xl border border-line bg-canvas px-3 py-2">
             <div>
               <p className="text-xs font-semibold uppercase tracking-wider text-muted">
                 {t('infra.drawer.contractId')}
@@ -1173,11 +1173,11 @@ function ProjectDrawer({
             <button
               type="button"
               onClick={onCopy}
-              className="btn btn-foam min-h-9 px-3 text-sm"
+              className="btn btn-outline min-h-9 px-3 text-sm"
               aria-live="polite"
             >
               {copied ? (
-                <Check className="h-4 w-4 text-lagoon" aria-hidden />
+                <Check className="h-4 w-4 text-royal" aria-hidden />
               ) : (
                 <Copy className="h-4 w-4" aria-hidden />
               )}
@@ -1189,7 +1189,7 @@ function ProjectDrawer({
               <p className="text-xs font-semibold uppercase tracking-wider text-muted">
                 {t('infra.table.budget')}
               </p>
-              <p className="mt-1 font-display text-lg font-semibold tabular-nums text-ink">
+              <p className="mt-1 font-display text-lg font-bold tabular-nums text-ink">
                 {project.budget != null
                   ? new Intl.NumberFormat('en-PH', {
                       style: 'currency',
@@ -1206,7 +1206,7 @@ function ProjectDrawer({
               />
             </div>
           </div>
-          <dl className="divide-y divide-net rounded-xl border border-net">
+          <dl className="divide-y divide-line rounded-xl border border-line">
             {rows.map(([label, value]) => (
               <div
                 key={label}
@@ -1244,7 +1244,7 @@ function ProjectDrawer({
               href={`https://transparency.bettergov.ph/dpwh?q=${encodeURIComponent(project.contractId)}`}
               target="_blank"
               rel="noreferrer"
-              className="btn btn-foam"
+              className="btn btn-outline"
             >
               {t('infra.drawer.bettergov')}
               <ExternalLink className="h-4 w-4" aria-hidden />
@@ -1253,7 +1253,7 @@ function ProjectDrawer({
               href="https://transparency.dpwh.gov.ph/"
               target="_blank"
               rel="noreferrer"
-              className="btn btn-foam"
+              className="btn btn-outline"
             >
               {t('infra.drawer.dpwhPortal')}
               <ExternalLink className="h-4 w-4" aria-hidden />

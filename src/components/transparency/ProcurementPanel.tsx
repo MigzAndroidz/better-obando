@@ -119,7 +119,7 @@ export default function ProcurementPanel({ file }: { file: ProcurementFile }) {
 
   return (
     <div className="space-y-6">
-      <div className="rounded-2xl border border-net bg-shore/60 p-4 text-sm leading-relaxed text-ink">
+      <div className="rounded-2xl border border-line bg-subtle/60 p-4 text-sm leading-relaxed text-ink">
         {t('procurement.scope', { raw: file.rawHits, kept: awards.length })}
       </div>
 
@@ -137,7 +137,7 @@ export default function ProcurementPanel({ file }: { file: ProcurementFile }) {
             <dt className="text-xs font-semibold uppercase tracking-wider text-muted">
               {label}
             </dt>
-            <dd className="mt-1 font-display text-2xl font-semibold tabular-nums text-ink">
+            <dd className="mt-1 font-display text-2xl font-bold tabular-nums text-ink">
               {value}
             </dd>
           </div>
@@ -150,10 +150,10 @@ export default function ProcurementPanel({ file }: { file: ProcurementFile }) {
           aria-labelledby="lgu-awards-title"
         >
           <div className="flex items-center gap-2">
-            <Landmark className="h-5 w-5 text-lagoon" aria-hidden />
+            <Landmark className="h-5 w-5 text-royal" aria-hidden />
             <h3
               id="lgu-awards-title"
-              className="font-display text-lg font-semibold text-ink"
+              className="font-display text-lg font-bold text-ink"
             >
               {t('procurement.lgu.title')}
             </h3>
@@ -165,7 +165,7 @@ export default function ProcurementPanel({ file }: { file: ProcurementFile }) {
             {lguAwards.map(row => (
               <li
                 key={row.id}
-                className="rounded-xl border border-net bg-sand p-3"
+                className="rounded-xl border border-line bg-canvas p-3"
               >
                 <p className="break-words text-sm font-semibold text-ink">
                   {titleCase(row.title)}
@@ -196,7 +196,7 @@ export default function ProcurementPanel({ file }: { file: ProcurementFile }) {
         >
           <h3
             id="entities-title"
-            className="font-display text-lg font-semibold text-ink"
+            className="font-display text-lg font-bold text-ink"
           >
             {t('procurement.entities.title')}
           </h3>
@@ -216,8 +216,8 @@ export default function ProcurementPanel({ file }: { file: ProcurementFile }) {
                       setPage(1);
                     }}
                     className={cn(
-                      'w-full rounded-xl px-2 py-1.5 text-left hover:bg-shore',
-                      active && 'bg-shore'
+                      'w-full rounded-xl px-2 py-1.5 text-left hover:bg-subtle',
+                      active && 'bg-subtle'
                     )}
                   >
                     <span className="flex justify-between gap-3 text-sm">
@@ -228,11 +228,11 @@ export default function ProcurementPanel({ file }: { file: ProcurementFile }) {
                         {row.count} · {formatPhp(row.total)}
                       </span>
                     </span>
-                    <span className="mt-1 block h-2 overflow-hidden rounded-full bg-shore">
+                    <span className="mt-1 block h-2 overflow-hidden rounded-full bg-subtle">
                       <span
                         className={cn(
                           'block h-full rounded-full',
-                          active ? 'bg-sun' : 'bg-lagoon/80'
+                          active ? 'bg-sun' : 'bg-royal/80'
                         )}
                         style={{
                           width: `${(row.count / summary.maxCount) * 100}%`,
@@ -250,7 +250,7 @@ export default function ProcurementPanel({ file }: { file: ProcurementFile }) {
       <section className="card p-4 sm:p-6" aria-labelledby="awards-title">
         <h3
           id="awards-title"
-          className="font-display text-lg font-semibold text-ink"
+          className="font-display text-lg font-bold text-ink"
         >
           {t('procurement.table.title')}
         </h3>
@@ -299,7 +299,7 @@ export default function ProcurementPanel({ file }: { file: ProcurementFile }) {
           {t('procurement.table.showing', { count: filtered.length })}
         </p>
 
-        <ul className="mt-4 divide-y divide-net rounded-2xl border border-net bg-foam">
+        <ul className="mt-4 divide-y divide-line rounded-2xl border border-line bg-surface">
           {visible.map(row => (
             <li
               key={row.id}
@@ -317,7 +317,7 @@ export default function ProcurementPanel({ file }: { file: ProcurementFile }) {
                   <span className="text-ink">{titleCase(row.awardee)}</span>
                 </p>
               </div>
-              <p className="font-display text-lg font-semibold tabular-nums text-ink sm:text-right">
+              <p className="font-display text-lg font-bold tabular-nums text-ink sm:text-right">
                 {formatPhp(row.amount)}
               </p>
             </li>
@@ -338,7 +338,7 @@ export default function ProcurementPanel({ file }: { file: ProcurementFile }) {
               type="button"
               onClick={() => setPage(currentPage - 1)}
               disabled={currentPage === 1}
-              className="inline-flex h-10 w-10 items-center justify-center rounded-full text-ink hover:bg-shore disabled:opacity-40"
+              className="inline-flex h-10 w-10 items-center justify-center rounded-full text-ink hover:bg-subtle disabled:opacity-40"
               aria-label={t('infra.pagination.previous')}
             >
               <ChevronLeft className="h-5 w-5" aria-hidden />
@@ -353,7 +353,7 @@ export default function ProcurementPanel({ file }: { file: ProcurementFile }) {
               type="button"
               onClick={() => setPage(currentPage + 1)}
               disabled={currentPage === totalPages}
-              className="inline-flex h-10 w-10 items-center justify-center rounded-full text-ink hover:bg-shore disabled:opacity-40"
+              className="inline-flex h-10 w-10 items-center justify-center rounded-full text-ink hover:bg-subtle disabled:opacity-40"
               aria-label={t('infra.pagination.next')}
             >
               <ChevronRight className="h-5 w-5" aria-hidden />
@@ -365,7 +365,7 @@ export default function ProcurementPanel({ file }: { file: ProcurementFile }) {
       <section aria-labelledby="procurement-links-title">
         <h3
           id="procurement-links-title"
-          className="font-display text-lg font-semibold text-ink"
+          className="font-display text-lg font-bold text-ink"
         >
           {t('procurement.links.title')}
         </h3>

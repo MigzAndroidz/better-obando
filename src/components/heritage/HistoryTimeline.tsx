@@ -13,7 +13,7 @@ export default function HistoryTimeline({
   return (
     <ol className={cn('relative', className)}>
       <span
-        className="absolute bottom-3 left-[2.6rem] top-3 w-px bg-net sm:left-[3.1rem]"
+        className="absolute bottom-3 left-[2.6rem] top-3 w-px bg-line sm:left-[3.1rem]"
         aria-hidden
       />
       {milestones.map(item => (
@@ -24,10 +24,10 @@ export default function HistoryTimeline({
           <span className="relative z-10 flex items-start justify-center pt-0.5">
             <span
               className={cn(
-                'inline-flex min-w-[4.75rem] justify-center rounded-full px-2.5 py-1 font-display text-sm font-semibold tabular-nums sm:min-w-[5.5rem] sm:text-base',
+                'inline-flex min-w-[4.75rem] justify-center rounded-full px-2.5 py-1 font-display text-sm font-bold tabular-nums sm:min-w-[5.5rem] sm:text-base',
                 item.featured
-                  ? 'bg-lagoon text-white'
-                  : 'border border-net bg-foam text-ink'
+                  ? 'bg-royal text-white'
+                  : 'border border-line bg-surface text-ink'
               )}
             >
               {item.year}

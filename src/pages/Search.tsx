@@ -161,7 +161,7 @@ export default function Search() {
         </form>
 
         {error && (
-          <div className="mt-6 max-w-xl rounded-2xl border border-net bg-foam p-4 text-sm text-ink">
+          <div className="mt-6 max-w-xl rounded-2xl border border-line bg-surface p-4 text-sm text-ink">
             <p>{t('searchPage.unavailable')}</p>
             <button
               type="button"
@@ -184,7 +184,7 @@ export default function Search() {
         )}
 
         {term && !error && !loading && searched && results.length === 0 && (
-          <div className="mt-8 max-w-xl rounded-3xl border border-dashed border-net bg-foam px-6 py-10 text-center">
+          <div className="mt-8 max-w-xl rounded-3xl border border-dashed border-line bg-surface px-6 py-10 text-center">
             <p className="text-base text-ink">
               {t('searchPage.none', { query })}
             </p>
@@ -207,10 +207,10 @@ export default function Search() {
                   <li key={`${href}-${title}`}>
                     <Link
                       to={href}
-                      className="block rounded-2xl border border-net bg-foam p-4 hover:border-lagoon"
+                      className="block rounded-2xl border border-line bg-surface p-4 hover:border-royal"
                     >
                       {hit.meta?.section && (
-                        <span className="inline-flex rounded-full bg-shore px-2.5 py-0.5 text-xs font-semibold text-link">
+                        <span className="inline-flex rounded-full bg-subtle px-2.5 py-0.5 text-xs font-semibold text-link">
                           {hit.meta.section}
                         </span>
                       )}
@@ -232,7 +232,7 @@ export default function Search() {
 
         {!term && (
           <>
-            <h2 className="mb-3 mt-8 font-display text-xl font-semibold text-ink">
+            <h2 className="mb-3 mt-8 font-display text-xl font-bold text-ink">
               {t('searchPage.common')}
             </h2>
             <ul className="grid max-w-xl gap-2">
@@ -240,10 +240,10 @@ export default function Search() {
                 <li key={item.href}>
                   <Link
                     to={item.href}
-                    className="flex min-h-12 items-center justify-between rounded-2xl border border-net bg-foam px-4 text-sm font-semibold text-ink hover:border-lagoon hover:text-link"
+                    className="flex min-h-12 items-center justify-between rounded-2xl border border-line bg-surface px-4 text-sm font-semibold text-ink hover:border-royal hover:text-link"
                   >
                     {t(item.labelKey)}
-                    <ArrowRight className="h-4 w-4 text-lagoon" aria-hidden />
+                    <ArrowRight className="h-4 w-4 text-royal" aria-hidden />
                   </Link>
                 </li>
               ))}

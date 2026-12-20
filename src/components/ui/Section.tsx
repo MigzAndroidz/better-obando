@@ -1,18 +1,18 @@
 import { cn } from '../../lib/utils';
 
-export type SectionTone = 'sand' | 'foam' | 'shore';
+export type SectionTone = 'canvas' | 'surface' | 'subtle';
 
 const TONES: Record<SectionTone, string> = {
-  sand: 'bg-sand',
-  foam: 'bg-foam border-y border-net/70',
-  shore: 'bg-shore/60 border-y border-net/70',
+  canvas: 'bg-canvas',
+  surface: 'bg-surface border-y border-line',
+  subtle: 'bg-subtle border-y border-line',
 };
 
 export default function Section({
   children,
   className,
   id,
-  tone = 'sand',
+  tone = 'canvas',
   labelledBy,
 }: {
   children: React.ReactNode;

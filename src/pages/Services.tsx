@@ -11,10 +11,9 @@ import {
 import * as LucideIcons from 'lucide-react';
 import Breadcrumbs from '../components/ui/Breadcrumbs';
 import SEO from '../components/SEO';
-import { Card, CardContent } from '@bettergov/kapwa/card';
 import { Banner } from '@bettergov/kapwa/banner';
 import { useState, useEffect } from 'react';
-import { Search, ArrowRight, ArrowLeft } from 'lucide-react';
+import { Search, ArrowRight, ArrowLeft, ChevronRight } from 'lucide-react';
 
 interface Category {
   category: string;
@@ -95,12 +94,12 @@ const Services: React.FC = () => {
 
           <div className="flex flex-col md:flex-row justify-between items-start md:items-end gap-4 mb-8">
             <div>
-              <span className="text-xs font-bold uppercase tracking-wider text-link bg-shore px-2.5 py-1 rounded-md border border-net">
+              <span className="text-xs font-bold uppercase tracking-wider text-link bg-subtle px-2.5 py-1 rounded-md border border-line">
                 Frontline Directory
               </span>
               <Heading
                 level={1}
-                className="text-3xl font-display font-semibold text-ink mt-2"
+                className="text-3xl font-display font-bold text-ink mt-2"
               >
                 Municipal Services Directory
               </Heading>
@@ -128,7 +127,7 @@ const Services: React.FC = () => {
           </div>
 
           {searchFilter && (
-            <div className="mb-6 flex items-center justify-between text-xs text-muted bg-shore p-3 rounded-lg border border-net">
+            <div className="mb-6 flex items-center justify-between text-xs text-muted bg-subtle p-3 rounded-lg border border-line">
               <span>
                 Filtering services matching &ldquo;
                 <strong>{searchFilter}</strong>&rdquo; (
@@ -146,41 +145,36 @@ const Services: React.FC = () => {
             </div>
           )}
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-4">
             {filteredCategories.map(cat => (
-              <Card
+              <Link
                 key={cat.slug}
-                hoverable
-                className="border border-net hover:border-lagoon transition-all bg-foam shadow-sm flex flex-col h-full"
+                to={`/services/${cat.slug}`}
+                className="card card-lift group flex h-full items-center gap-4 p-4 text-left sm:flex-col sm:items-stretch sm:p-5"
               >
-                <Link
-                  to={`/services/${cat.slug}`}
-                  className="flex flex-col h-full p-6 text-left group"
-                >
-                  <CardContent className="p-0 flex flex-col h-full">
-                    <div className="flex items-center gap-3 mb-4">
-                      <div className="bg-shore text-link p-2.5 rounded-xl group-hover:bg-lagoon group-hover:text-white transition-colors shrink-0">
-                        {getIcon(cat.icon)}
-                      </div>
-                      <h3 className="text-base font-bold text-ink group-hover:text-link transition-colors">
-                        {cat.category}
-                      </h3>
-                    </div>
-                    <p className="text-xs text-muted leading-relaxed flex-grow line-clamp-3 mb-4">
-                      {cat.description}
-                    </p>
-                    <div className="pt-3 border-t border-net mt-auto flex items-center justify-between text-xs font-semibold text-link group-hover:text-link">
-                      <span>View Category Services</span>
-                      <ArrowRight className="h-4 w-4 group-hover:translate-x-1 transition-transform" />
-                    </div>
-                  </CardContent>
-                </Link>
-              </Card>
+                <div className="icon-tile">{getIcon(cat.icon)}</div>
+                <div className="flex min-w-0 flex-1 flex-col">
+                  <h3 className="font-display text-base font-bold text-ink group-hover:text-link sm:text-lg">
+                    {cat.category}
+                  </h3>
+                  <p className="mt-1 line-clamp-2 flex-grow text-sm leading-relaxed text-muted sm:mt-2 sm:line-clamp-3">
+                    {cat.description}
+                  </p>
+                  <span className="mt-4 hidden items-center justify-between border-t border-line pt-3 text-sm font-semibold text-link sm:flex">
+                    View Category Services
+                    <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+                  </span>
+                </div>
+                <ChevronRight
+                  className="h-5 w-5 shrink-0 text-muted sm:hidden"
+                  aria-hidden
+                />
+              </Link>
             ))}
           </div>
 
           {filteredCategories.length === 0 && (
-            <div className="text-center py-16 bg-foam rounded-xl border border-net p-6">
+            <div className="text-center py-16 bg-surface rounded-xl border border-line p-6">
               <Search className="h-10 w-10 text-gray-300 mx-auto mb-3" />
               <h3 className="text-base font-bold text-ink mb-1">
                 No matching service categories found
@@ -194,7 +188,7 @@ const Services: React.FC = () => {
                   setSearchFilter('');
                   setSearchParams({});
                 }}
-                className="px-4 py-2 bg-lagoon text-white rounded-lg text-xs font-bold hover:bg-lagoon-deep transition-colors"
+                className="px-4 py-2 bg-royal text-white rounded-lg text-xs font-bold hover:bg-royal-dark transition-colors"
               >
                 Reset Filter
               </button>
@@ -239,10 +233,10 @@ const Services: React.FC = () => {
       <Section className="py-10">
         <Breadcrumbs className="mb-6" />
 
-        <div className="bg-foam border border-net rounded-2xl p-6 md:p-8 shadow-sm mb-8">
+        <div className="bg-surface border border-line rounded-2xl p-6 md:p-8 shadow-sm mb-8">
           <div className="flex items-center gap-3 mb-3">
             {Icon && (
-              <div className="p-2.5 rounded-xl bg-shore text-link">
+              <div className="p-2.5 rounded-xl bg-subtle text-link">
                 <Icon className="h-6 w-6" />
               </div>
             )}
@@ -252,7 +246,7 @@ const Services: React.FC = () => {
               </span>
               <Heading
                 level={1}
-                className="text-2xl sm:text-3xl font-display font-semibold text-ink"
+                className="text-2xl sm:text-3xl font-display font-bold text-ink"
               >
                 {categoryData.category}
               </Heading>
@@ -275,35 +269,28 @@ const Services: React.FC = () => {
         {subcategories.length > 0 ? (
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {subcategories.map(sub => (
-              <Card
+              <Link
                 key={sub.slug}
-                hoverable
-                className="border border-net bg-foam hover:border-lagoon transition-all shadow-sm"
+                to={`/services/${category}/${sub.slug}`}
+                className="card card-lift group block p-5 text-left sm:p-6"
               >
-                <Link
-                  to={`/services/${category}/${sub.slug}`}
-                  className="block p-5 sm:p-6 text-left group"
-                >
-                  <CardContent className="p-0">
-                    <h3 className="text-base font-bold text-ink group-hover:text-link transition-colors mb-2">
-                      {sub.name}
-                    </h3>
-                    {sub.description && (
-                      <p className="text-xs text-muted leading-relaxed mb-3">
-                        {sub.description}
-                      </p>
-                    )}
-                    <span className="inline-flex items-center gap-1 text-xs font-semibold text-link group-hover:text-link">
-                      Read requirements & procedures{' '}
-                      <ArrowRight className="h-3.5 w-3.5" />
-                    </span>
-                  </CardContent>
-                </Link>
-              </Card>
+                <h3 className="mb-2 font-display text-base font-bold text-ink group-hover:text-link sm:text-lg">
+                  {sub.name}
+                </h3>
+                {sub.description && (
+                  <p className="mb-3 text-sm leading-relaxed text-muted">
+                    {sub.description}
+                  </p>
+                )}
+                <span className="inline-flex items-center gap-1 text-sm font-semibold text-link">
+                  Read requirements & procedures{' '}
+                  <ArrowRight className="h-4 w-4" />
+                </span>
+              </Link>
             ))}
           </div>
         ) : (
-          <div className="bg-shore border border-net rounded-xl p-8 text-center text-muted text-sm">
+          <div className="bg-subtle border border-line rounded-xl p-8 text-center text-muted text-sm">
             <p className="font-semibold text-ink mb-1">
               Detailed digital guides for this section are currently being
               verified against the official Obando Citizen's Charter.
@@ -315,14 +302,14 @@ const Services: React.FC = () => {
             </p>
             <Link
               to="/forms"
-              className="inline-flex items-center gap-1.5 px-4 py-2 bg-lagoon text-white rounded-lg text-xs font-bold hover:bg-lagoon-deep transition-colors"
+              className="inline-flex items-center gap-1.5 px-4 py-2 bg-royal text-white rounded-lg text-xs font-bold hover:bg-royal-dark transition-colors"
             >
               Browse Application Forms Hub
             </Link>
           </div>
         )}
 
-        <div className="mt-8 pt-6 border-t border-net">
+        <div className="mt-8 pt-6 border-t border-line">
           <Link
             to="/services"
             className="inline-flex items-center gap-2 text-link hover:text-link font-semibold text-xs"

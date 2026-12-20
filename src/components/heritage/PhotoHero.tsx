@@ -2,7 +2,6 @@ import type { ReactNode } from 'react';
 import type { Photo } from '../../data/photos';
 import { useBilingual } from '../../lib/bilingual';
 import { PhotoCredit } from '../ui/PhotoFigure';
-import Wave from '../ui/Wave';
 
 export default function PhotoHero({
   photo,
@@ -19,28 +18,15 @@ export default function PhotoHero({
 }) {
   const { pick } = useBilingual();
   return (
-    <section className="relative overflow-hidden bg-bay on-bay">
-      <img
-        src={photo.src}
-        srcSet={`${photo.srcSmall} 640w, ${photo.src} ${photo.width}w`}
-        sizes="100vw"
-        width={photo.width}
-        height={photo.height}
-        alt={pick(photo.alt)}
-        fetchPriority="high"
-        className="absolute inset-0 h-full w-full object-cover object-[60%_center]"
-      />
-      <div
-        className="absolute inset-0 bg-gradient-to-t from-bay via-bay/80 to-bay/35 lg:bg-gradient-to-r lg:from-bay lg:via-bay/80 lg:to-bay/10"
-        aria-hidden
-      />
-      <div className="relative mx-auto flex min-h-[30rem] max-w-6xl flex-col justify-end px-4 pb-24 pt-16 sm:px-6 lg:min-h-[34rem] lg:justify-center lg:pb-28">
-        <div className="max-w-2xl">
-          <p className="kicker !text-sun">{kicker}</p>
-          <h1 className="mt-3 font-display text-[2.3rem] font-semibold leading-[1.08] tracking-tight text-on-bay sm:text-5xl lg:text-6xl">
+    <section className="border-b border-line bg-surface">
+      <div className="mx-auto grid max-w-6xl grid-cols-1 items-center gap-8 px-4 py-8 sm:px-6 sm:py-12 lg:grid-cols-12 lg:gap-10 lg:py-14">
+        <div className="min-w-0 lg:col-span-6">
+          <p className="kicker">{kicker}</p>
+          <h1 className="mt-3 text-balance font-display text-[2.15rem] font-extrabold leading-[1.1] tracking-tight text-ink sm:text-5xl">
             {title}
           </h1>
-          <p className="mt-4 max-w-xl text-base leading-relaxed text-on-bay/90 sm:text-lg">
+          <span className="sun-rule mt-4" aria-hidden />
+          <p className="mt-4 max-w-xl text-base leading-relaxed text-muted sm:text-lg">
             {subtitle}
           </p>
           {children && (
@@ -49,13 +35,24 @@ export default function PhotoHero({
             </div>
           )}
         </div>
+        <figure className="min-w-0 lg:col-span-6">
+          <div className="aspect-[4/3] overflow-hidden rounded-2xl border border-line bg-subtle shadow-sm">
+            <img
+              src={photo.src}
+              srcSet={`${photo.srcSmall} 640w, ${photo.src} ${photo.width}w`}
+              sizes="(min-width: 1024px) 560px, 92vw"
+              width={photo.width}
+              height={photo.height}
+              alt={pick(photo.alt)}
+              fetchPriority="high"
+              className="h-full w-full object-cover"
+            />
+          </div>
+          <figcaption className="mt-2 text-right text-xs text-muted">
+            <PhotoCredit photo={photo} />
+          </figcaption>
+        </figure>
       </div>
-      <PhotoCredit
-        photo={photo}
-        tone="dark"
-        className="absolute bottom-14 right-4 z-10 max-w-[80%] text-right text-[11px] text-on-bay/80 sm:bottom-16 sm:right-6"
-      />
-      <Wave className="absolute bottom-0 left-0 h-12 w-full sm:h-16" />
     </section>
   );
 }

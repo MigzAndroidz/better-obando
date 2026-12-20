@@ -53,7 +53,7 @@ export default function BetterGovHotlines() {
           </p>
           <h3
             id="bettergov-hotlines-title"
-            className="mt-1 font-display text-lg font-semibold text-ink"
+            className="mt-1 font-display text-lg font-bold text-ink"
           >
             {pick({
               en: 'Nearby hotlines on hotlines.bettergov.ph',
@@ -65,7 +65,7 @@ export default function BetterGovHotlines() {
           href={BETTERGOV_HOTLINES_SITE}
           target="_blank"
           rel="noreferrer"
-          className="btn btn-foam shrink-0"
+          className="btn btn-outline shrink-0"
         >
           {pick({ en: 'Open directory', fil: 'Buksan ang direktoryo' })}
           <ExternalLink className="h-4 w-4" aria-hidden />
@@ -110,7 +110,7 @@ export default function BetterGovHotlines() {
 
 function HotlineRow({ item }: { item: DirectoryHotline }) {
   return (
-    <li className="flex items-center justify-between gap-3 rounded-xl border border-net bg-shore/60 px-3 py-2.5">
+    <li className="flex items-center justify-between gap-3 rounded-xl border border-line bg-subtle/60 px-3 py-2.5">
       <span className="min-w-0 text-sm text-ink">{item.name}</span>
       <span className="flex shrink-0 flex-col items-end gap-0.5">
         <a

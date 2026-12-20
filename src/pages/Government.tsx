@@ -108,7 +108,7 @@ const Government: React.FC = () => {
                   <Card key={subcategory.slug} hoverable>
                     <Link
                       to={`/government/${category}/${subcategory.slug}`}
-                      className="block p-6 hover:bg-shore transition-colors"
+                      className="block p-6 hover:bg-subtle transition-colors"
                     >
                       <CardContent>
                         <Heading level={4} className="mb-2">
@@ -130,7 +130,7 @@ const Government: React.FC = () => {
                   <Card key={subcategory.slug} hoverable>
                     <Link
                       to={`/government/${category}/${subcategory.slug}`}
-                      className="block p-6 hover:bg-shore transition-colors"
+                      className="block p-6 hover:bg-subtle transition-colors"
                     >
                       <CardContent>
                         <Heading level={4} className="mb-2">

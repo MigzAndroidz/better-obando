@@ -564,27 +564,12 @@
   "home": {
     "seoDescription": "Portal ng komunidad para sa Obando, Bulacan: serbisyo, direktoryo ng 11 barangay, abiso sa high tide, bukas na datos ng proyekto at badyet, at gabay sa sayaw tuwing Mayo.",
     "glance": {
-      "kicker": "Sa mga numero",
-      "title": "Ang Obando sa isang tingin",
-      "subtitle": "Apat na numero, bawat isa ay sinuri sa pampublikong pinagmulan nito.",
-      "cta": "Lahat ng estadistika",
       "population": "Residente",
-      "populationNote": "Mula {{value}} noong 2020.",
       "populationSource": "PSA 2024 Census",
       "barangays": "Barangay",
-      "barangaysNote": "Mula sa isla ng Binuangan hanggang sa Panghulo.",
       "barangaysSource": "PSA PSGC",
-      "area": "Lawak ng lupa",
-      "areaNote": "Pinakamaliit na bayan sa Bulacan.",
-      "areaSource": "PSA 2024 Census",
       "revenue": "Kita, CY{{year}}",
-      "revenueNote": "Munisipyong {{klass}} class.",
       "revenueSource": "Taunang ulat ng COA"
-    },
-    "frontline": {
-      "kicker": "Pangunahing serbisyo",
-      "title": "Ang madalas ipunta sa Munisipyo",
-      "subtitle": "Ang pinakahinihinging serbisyo, kasama ang hakbang at form na kailangan mo."
     },
     "advisory": {
       "kicker": "Pampublikong abiso",
@@ -641,6 +626,72 @@
       "procurementTitle": "Procurement",
       "procurementBody": "Mga kontrata sa PhilGEPS na bumabanggit sa Obando.",
       "open": "Buksan"
+    },
+    "hero": {
+      "kicker": "Civic portal ng Obando, Bulacan",
+      "title": "Mga serbisyo ng pamahalaan, malinaw at madali para sa Obando.",
+      "subtitle": "Sunud-sunod na gabay sa mga serbisyong pambayan, ang 11 barangay, live na tide at panahon, at bukas na datos kung paano ginagastos ang pondo ng bayan.",
+      "searchPlaceholder": "Subukan: barangay clearance, libreng check-up sa RHU, proyekto ng DPWH…",
+      "searchButton": "Hanapin",
+      "quickLabel": "Madalas gawin",
+      "quickDocuments": "Mag-apply ng dokumento",
+      "quickRhu": "Libreng check-up sa RHU",
+      "quickBusiness": "Permiso sa negosyo",
+      "quickDpwh": "Proyekto ng DPWH",
+      "quickEvacuation": "Mapa ng evacuation",
+      "discover": "Tuklasin ang Obando",
+      "discoverAria": "Tuklasin ang Obando: pamana, mga pook, at ang pista sa {{dates}}"
+    },
+    "stats": {
+      "heading": "Obando sa mga numero",
+      "dpwh": "Proyekto ng DPWH",
+      "dpwhSource": "DPWH sa BetterGov",
+      "more": "Lahat ng estadistika"
+    },
+    "myBarangay": {
+      "kicker": "Aking Barangay",
+      "title": "Diretso sa iyong barangay",
+      "intro": "Piliin ang iyong barangay para makita ang barangay hall, evacuation center, at mga proyekto ng DPWH. Sa device na ito lang nakatago ang pinili mo.",
+      "select": "Aking barangay",
+      "placeholder": "Piliin ang iyong barangay",
+      "hall": "Barangay hall",
+      "contact": "Numero ng telepono",
+      "evacuation": "Evacuation center",
+      "dpwh": "Proyekto ng DPWH na bumabanggit sa {{name}}",
+      "dpwhNone": "Wala pang kontrata ng DPWH na bumabanggit sa barangay na ito. Nasa dashboard ang mga proyektong pambayan.",
+      "viewPage": "Pahina ng barangay",
+      "viewMap": "Mapa ng evacuation",
+      "viewProjects": "Tingnan ang mga proyekto",
+      "clear": "Alisin",
+      "hintHall": "Address at telepono ng hall",
+      "hintEvacuation": "Pinakamalapit na evacuation center",
+      "hintDpwh": "Lokal na proyekto ng DPWH"
+    },
+    "tasks": {
+      "kicker": "Magsimula rito",
+      "title": "Ano ang kailangan mong gawin ngayon?",
+      "subtitle": "Mga gabay na may bayad, oras ng opisina, mga hakbang, at mga dadalhin.",
+      "explore": "Tingnan"
     }
+  },
+  "strip": {
+    "label": "Tide at panahon sa Obando",
+    "tide": "Tubig sa Manila Bay {{level}} m",
+    "tideShort": "Tubig {{level}} m",
+    "rising": "tumataas",
+    "falling": "bumababa",
+    "weather": "{{temp}}°C Obando",
+    "fallback": "Abiso sa high tide at baha",
+    "checking": "Tinitingnan ang tide…",
+    "source": "Modelo ng Open-Meteo. Buksan ang gabay sa tide para sa detalye.",
+    "language": "Wika"
+  },
+  "hotlineMenu": {
+    "button": "Hotline sa Emerhensiya",
+    "short": "Hotline",
+    "title": "Mga hotline sa emerhensiya ng Obando",
+    "tap": "I-tap ang numero para tumawag.",
+    "all": "Lahat ng hotline at direktoryo ng BetterGov",
+    "close": "Isara ang mga hotline"
   }
 }

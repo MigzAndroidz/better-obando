@@ -36,7 +36,7 @@ export default function DataSources({
           <p className="kicker">{t('dataSources.kicker', 'Read me first')}</p>
           <h2
             id="data-sources-title"
-            className="font-display text-lg font-semibold text-ink"
+            className="font-display text-lg font-bold text-ink"
           >
             {t('dataSources.title', 'Data sources & freshness')}
           </h2>
@@ -49,7 +49,7 @@ export default function DataSources({
           </p>
         </div>
       </div>
-      <ul className="mt-4 divide-y divide-net border-t border-net">
+      <ul className="mt-4 divide-y divide-line border-t border-line">
         {rows.map(row => (
           <li
             key={row.name}

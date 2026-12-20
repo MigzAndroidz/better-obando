@@ -47,6 +47,16 @@ function num(value: unknown): number | null {
   return typeof value === 'number' && Number.isFinite(value) ? value : null;
 }
 
+/**
+ * Open-Meteo returns Asia/Manila wall-clock times without an offset, which
+ * browsers outside the Philippines would read as their own local time.
+ */
+function manilaIso(time: string): string {
+  return /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/.test(time)
+    ? `${time}:00+08:00`
+    : time;
+}
+
 function emptyBundle(): WeatherBundle {
   return {
     updatedAt: new Date().toISOString(),
@@ -108,10 +118,11 @@ export function parseWeather(
   const tide: TidePoint[] = [];
   if (Array.isArray(times) && Array.isArray(levels)) {
     const now = Date.now() - 60 * 60 * 1000;
-    times.forEach((time, index) => {
-      if (typeof time !== 'string') return;
+    times.forEach((raw, index) => {
+      if (typeof raw !== 'string') return;
       const level = num(levels[index]);
       if (level == null) return;
+      const time = manilaIso(raw);
       const stamp = new Date(time).getTime();
       if (!Number.isNaN(stamp) && stamp >= now) {
         tide.push({ time, level });
@@ -129,7 +140,8 @@ export function parseWeather(
     humidity: num(current?.relative_humidity_2m),
     wind: num(current?.wind_speed_10m),
     code: num(current?.weather_code),
-    observedAt: typeof current?.time === 'string' ? current.time : null,
+    observedAt:
+      typeof current?.time === 'string' ? manilaIso(current.time) : null,
     daily: days,
     tide: tide.slice(0, 48),
   };
@@ -155,6 +167,27 @@ export function weatherLabelKey(code: number | null): string {
   if (code >= 80 && code <= 82) return 'showers';
   if (code >= 95) return 'storm';
   return 'cloudy';
+}
+
+/** Modelled sea level for the current hour and whether it is rising. */
+export function currentTide(
+  points: TidePoint[],
+  now = Date.now()
+): { level: number; rising: boolean } | null {
+  if (points.length < 2) return null;
+  let index = points.findIndex(point => new Date(point.time).getTime() > now);
+  if (index === -1) return null;
+  if (index === 0) index = 1;
+  const before = points[index - 1];
+  const after = points[index];
+  const start = new Date(before.time).getTime();
+  const end = new Date(after.time).getTime();
+  const share =
+    end > start ? Math.min(1, Math.max(0, (now - start) / (end - start))) : 0;
+  return {
+    level: before.level + (after.level - before.level) * share,
+    rising: after.level >= before.level,
+  };
 }
 
 export function nextTideExtremes(points: TidePoint[]): {

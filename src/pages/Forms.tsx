@@ -64,12 +64,12 @@ export default function Forms() {
         <Breadcrumbs className="mb-6" />
 
         <div className="mb-8">
-          <div className="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-shore text-link mb-2">
+          <div className="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-subtle text-link mb-2">
             Frontline Resource Center
           </div>
           <Heading
             level={1}
-            className="text-3xl font-display font-semibold text-ink"
+            className="text-3xl font-display font-bold text-ink"
           >
             Application Forms & Permits Hub
           </Heading>
@@ -116,8 +116,8 @@ export default function Forms() {
                 onClick={() => setSelectedOffice(office)}
                 className={`min-h-11 rounded-full px-3 text-sm font-semibold ${
                   selectedOffice === office
-                    ? 'bg-lagoon text-white'
-                    : 'border border-net bg-foam text-ink hover:border-lagoon'
+                    ? 'bg-royal text-white'
+                    : 'border border-line bg-surface text-ink hover:border-royal'
                 }`}
               >
                 {office}
@@ -139,16 +139,16 @@ export default function Forms() {
             return (
               <Card
                 key={form.id}
-                className="border border-net bg-foam shadow-sm hover:border-lagoon transition-all"
+                className="border border-line bg-surface shadow-sm hover:border-royal transition-all"
               >
                 <CardContent className="p-5 sm:p-6">
                   <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-4 mb-3">
                     <div className="space-y-1">
                       <div className="flex flex-wrap items-center gap-2 mb-1.5">
-                        <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-md bg-shore text-link border border-net">
+                        <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-md bg-subtle text-link border border-line">
                           {form.office}
                         </span>
-                        <span className="text-[11px] font-semibold px-2 py-0.5 rounded-md bg-shore text-muted">
+                        <span className="text-[11px] font-semibold px-2 py-0.5 rounded-md bg-subtle text-muted">
                           {form.category}
                         </span>
                         <span
@@ -182,7 +182,7 @@ export default function Forms() {
                           href={form.fileUrl}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-white bg-lagoon hover:bg-lagoon-deep rounded-lg transition-colors shadow-sm"
+                          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-white bg-royal hover:bg-royal-dark rounded-lg transition-colors shadow-sm"
                         >
                           <ExternalLink className="h-3.5 w-3.5" />
                           {form.status === 'National Agency Link'
@@ -192,7 +192,7 @@ export default function Forms() {
                       )}
                       <button
                         onClick={() => toggleExpand(form.id)}
-                        className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-link bg-shore hover:bg-shore rounded-lg transition-colors shrink-0"
+                        className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-link bg-subtle hover:bg-subtle rounded-lg transition-colors shrink-0"
                       >
                         {isExpanded ? (
                           <>
@@ -213,7 +213,7 @@ export default function Forms() {
                     {form.description}
                   </p>
 
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-3 pt-3 border-t border-net text-xs text-muted">
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-3 pt-3 border-t border-line text-xs text-muted">
                     <div className="flex items-start gap-2">
                       <MapPin className="h-4 w-4 text-link shrink-0 mt-0.5" />
                       <div>
@@ -263,7 +263,7 @@ export default function Forms() {
 
                   {/* Expanded Requirements Drawer */}
                   {isExpanded && (
-                    <div className="mt-4 pt-4 border-t border-net bg-shore -mx-5 -mb-5 sm:-mx-6 sm:-mb-6 p-5 sm:p-6 rounded-b-xl space-y-3 animate-fade-in">
+                    <div className="mt-4 pt-4 border-t border-line bg-subtle -mx-5 -mb-5 sm:-mx-6 sm:-mb-6 p-5 sm:p-6 rounded-b-xl space-y-3 animate-fade-in">
                       <h4 className="text-xs font-bold text-ink uppercase tracking-wider flex items-center gap-1.5">
                         <FileText className="h-4 w-4 text-link" />
                         Required Documents for Submission:
@@ -274,13 +274,13 @@ export default function Forms() {
                             key={idx}
                             className="flex items-start gap-2.5 text-xs text-muted leading-relaxed"
                           >
-                            <span className="w-1.5 h-1.5 rounded-full bg-lagoon shrink-0 mt-1.5" />
+                            <span className="w-1.5 h-1.5 rounded-full bg-royal shrink-0 mt-1.5" />
                             <span>{req}</span>
                           </li>
                         ))}
                       </ul>
                       {form.legalBasis && (
-                        <div className="pt-3 border-t border-net/60 text-[11px] text-muted">
+                        <div className="pt-3 border-t border-line/60 text-[11px] text-muted">
                           <span className="font-semibold text-ink">
                             Legal & Regulatory Basis:{' '}
                           </span>
@@ -300,7 +300,7 @@ export default function Forms() {
           })}
 
           {filteredForms.length === 0 && (
-            <div className="text-center py-16 bg-foam rounded-xl border border-net p-6">
+            <div className="text-center py-16 bg-surface rounded-xl border border-line p-6">
               <Building2 className="h-10 w-10 text-gray-300 mx-auto mb-3" />
               <h3 className="text-base font-bold text-ink mb-1">
                 No matching forms found
@@ -315,7 +315,7 @@ export default function Forms() {
                   setSelectedOffice('All');
                   setSearchQuery('');
                 }}
-                className="px-4 py-2 bg-lagoon text-white rounded-lg text-xs font-bold hover:bg-lagoon-deep transition-colors"
+                className="px-4 py-2 bg-royal text-white rounded-lg text-xs font-bold hover:bg-royal-dark transition-colors"
               >
                 Reset Search
               </button>
@@ -324,7 +324,7 @@ export default function Forms() {
         </div>
 
         {/* Authoritative Forms Source Footnote */}
-        <div className="mt-8 pt-4 border-t border-net text-xs text-muted flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2">
+        <div className="mt-8 pt-4 border-t border-line text-xs text-muted flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2">
           <span>
             Application forms and guidelines verified from the{' '}
             <a
