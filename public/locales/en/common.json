@@ -564,27 +564,12 @@
   "home": {
     "seoDescription": "Community portal for Obando, Bulacan: services, 11 barangay directories, high tide advisories, open data on projects and budgets, and a guide to the May fertility dance.",
     "glance": {
-      "kicker": "By the numbers",
-      "title": "Obando at a glance",
-      "subtitle": "Four figures, each checked against its public source.",
-      "cta": "All statistics",
       "population": "Residents",
-      "populationNote": "Up from {{value}} in 2020.",
       "populationSource": "PSA 2024 Census",
       "barangays": "Barangays",
-      "barangaysNote": "From island Binuangan to inland Panghulo.",
       "barangaysSource": "PSA PSGC",
-      "area": "Land area",
-      "areaNote": "Smallest town in Bulacan.",
-      "areaSource": "PSA 2024 Census",
       "revenue": "Revenue, CY{{year}}",
-      "revenueNote": "A {{klass}}-class municipality.",
       "revenueSource": "COA annual report"
-    },
-    "frontline": {
-      "kicker": "Frontline services",
-      "title": "What people come to the Municipal Hall for",
-      "subtitle": "The most requested services, with the steps and forms you need."
     },
     "advisory": {
       "kicker": "Public advisory",
@@ -641,6 +626,72 @@
       "procurementTitle": "Procurement",
       "procurementBody": "PhilGEPS contract awards that mention Obando.",
       "open": "Open"
+    },
+    "hero": {
+      "kicker": "Obando, Bulacan civic portal",
+      "title": "Everyday government services, made clear for Obando.",
+      "subtitle": "Step-by-step guides to municipal services, the 11 barangays, live tide and weather, and open data on how public money is spent.",
+      "searchPlaceholder": "Try: barangay clearance, free RHU check-up, DPWH projects…",
+      "searchButton": "Search",
+      "quickLabel": "Popular tasks",
+      "quickDocuments": "Apply for documents",
+      "quickRhu": "Free RHU check-up",
+      "quickBusiness": "Business permits",
+      "quickDpwh": "DPWH projects",
+      "quickEvacuation": "Evacuation map",
+      "discover": "Discover Obando",
+      "discoverAria": "Discover Obando: heritage, landmarks, and the fiesta on {{dates}}"
+    },
+    "stats": {
+      "heading": "Obando by the numbers",
+      "dpwh": "DPWH Projects",
+      "dpwhSource": "DPWH via BetterGov",
+      "more": "All statistics"
+    },
+    "myBarangay": {
+      "kicker": "My Barangay",
+      "title": "Jump straight to your barangay",
+      "intro": "Pick your barangay to see its hall, evacuation center, and DPWH projects. Your choice stays on this device.",
+      "select": "My barangay",
+      "placeholder": "Choose your barangay",
+      "hall": "Barangay hall",
+      "contact": "Contact number",
+      "evacuation": "Evacuation center",
+      "dpwh": "DPWH projects naming {{name}}",
+      "dpwhNone": "No DPWH contract names this barangay yet. Town-wide projects are on the dashboard.",
+      "viewPage": "Barangay page",
+      "viewMap": "Evacuation map",
+      "viewProjects": "See projects",
+      "clear": "Clear",
+      "hintHall": "Hall address and phone",
+      "hintEvacuation": "Nearest evacuation center",
+      "hintDpwh": "Local DPWH projects"
+    },
+    "tasks": {
+      "kicker": "Start here",
+      "title": "What do you need to do today?",
+      "subtitle": "Task-first guides with the fee, office hours, steps, and what to bring.",
+      "explore": "Explore"
     }
+  },
+  "strip": {
+    "label": "Tide and weather in Obando",
+    "tide": "Manila Bay tide {{level}} m",
+    "tideShort": "Tide {{level}} m",
+    "rising": "rising",
+    "falling": "falling",
+    "weather": "{{temp}}°C Obando",
+    "fallback": "Tide & flood advisory",
+    "checking": "Checking tide…",
+    "source": "Modelled by Open-Meteo. Open the tide guide for details.",
+    "language": "Language"
+  },
+  "hotlineMenu": {
+    "button": "Emergency Hotlines",
+    "short": "Hotlines",
+    "title": "Obando emergency hotlines",
+    "tap": "Tap a number to call.",
+    "all": "All hotlines & BetterGov directory",
+    "close": "Close hotlines"
   }
 }

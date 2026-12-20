@@ -7,4 +7,5 @@ export const LIVE_KEYS = {
   psa: 'psa-popcen-2024-v1',
   hotlines: 'bettergov-hotlines-v1',
   census: 'census-obando',
+  weather: 'open-meteo-obando-v2',
 } as const;
